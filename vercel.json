@@ -18,6 +18,7 @@
     { "source": "/blog/category/:cat", "destination": "/blog/category/:cat.html" }
   ],
   "redirects": [
+    { "source": "/membership", "destination": "/", "permanent": true },
     { "source": "/index.html", "destination": "/", "permanent": true }
   ]
 }

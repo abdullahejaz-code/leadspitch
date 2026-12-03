@@ -6,7 +6,7 @@
 (function () {
   'use strict';
 
-  var LAUNCH_DATE = new Date('2026-12-03T12:00:00Z');
+  var LAUNCH_DATE = new Date('2026-12-10T12:00:00Z');
   var DISMISS_KEY = 'lp-construction-dismissed';
   var BAR_H = 40;
   var ACCENT = '#39FF14';

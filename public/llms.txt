@@ -1,10 +1,9 @@
 # LeadsPitch
-> Verified B2B lead data delivered as CSV. Buy one-time datasets or save with membership across 19+ industry niches.
+> Verified B2B lead data delivered as CSV. Buy one-time datasets across 19+ industry niches.
 
 ## What We Sell
 - [Industry Datasets](https://www.leadspitch.com/industries): Verified business contact data by niche — emails, phone numbers, company details
 - [Bundles](https://www.leadspitch.com/bundles): Multi-niche data packs at discounted rates
-- [Membership](https://www.leadspitch.com/membership): 40% off all datasets with a membership plan
 
 ## Key Facts
 - One-time purchases, no subscription required
@@ -16,7 +15,6 @@
 ## Pricing
 - Individual datasets start from $49
 - Bundle packs save up to 30%
-- Membership saves 40% on all datasets
 
 ## Company
 - [About LeadsPitch](https://www.leadspitch.com/about)

@@ -1265,26 +1265,6 @@ window.LEADSPITCH_SEARCH_DATA = {
       "url": "bundles.html"
     }
   ],
-  "memberships": [
-    {
-      "name": "Basic Membership",
-      "price": "$19.99",
-      "url": "membership.html",
-      "desc": "40% off Events & Leisure, Education & Training, and Construction datasets. Full CSV export."
-    },
-    {
-      "name": "Pro Membership",
-      "price": "$29.99",
-      "url": "membership.html",
-      "desc": "40% off 10 industries including Agencies & Business, Automotive, Logistics, Hotels & Hospitality, Home Services, Legal. Priority support."
-    },
-    {
-      "name": "Max Membership",
-      "price": "$49.99",
-      "url": "membership.html",
-      "desc": "40% off ALL 16 industries and ALL bundles. Bonus leads, priority access to new industries, priority support."
-    }
-  ],
   "pages": [
     {
       "title": "Home",
@@ -1309,12 +1289,6 @@ window.LEADSPITCH_SEARCH_DATA = {
       "url": "bundles.html",
       "desc": "Buy multiple niche datasets together and save. Bundle pricing for 25K and 50K email packages.",
       "keywords": "bundles, save, combo, package, multi-niche"
-    },
-    {
-      "title": "Membership",
-      "url": "membership.html",
-      "desc": "Memberships with 40% off datasets and bundles. Basic, Pro, and Max tiers.",
-      "keywords": "membership, subscribe, 40% off, discount, subscription"
     },
     {
       "title": "FAQ",

@@ -1,7 +1,7 @@
 /* LeadsPitch global site search
    - Injects a search button into the header nav (desktop + mobile)
    - Live search overlay that auto-updates on every keystroke
-   - Searches: niches, datasets/plans, bundles, membership, pages, FAQ
+   - Searches: niches, datasets/plans, bundles, pages, FAQ
    - Highlights matched text and ranks results by relevance
    - Works on root pages and industries/*.html (path-aware)
 */
@@ -55,7 +55,6 @@
           title: p.plan + " — " + n.name,
           subtitle: p.plan + " dataset",
           price: p.price,
-          member: p.member,
           emails: p.emails,
           leads: p.leads,
           url: p.link || n.url,
@@ -63,7 +62,7 @@
           external: /^https?:/.test(p.link || ""),
           _t: (p.plan + " " + n.name).toLowerCase(),
           _k: n.name.toLowerCase() + " " + (n.keywords || []).join(" "),
-          _b: [p.emails, p.leads, p.price, p.member, n.desc].filter(Boolean).join(" ").toLowerCase()
+          _b: [p.emails, p.leads, p.price, n.desc].filter(Boolean).join(" ").toLowerCase()
         });
       });
     });
@@ -74,28 +73,12 @@
         label: "Bundle",
         title: b.name,
         price: b.price5k || b.price25,
-        member: b.price50k || b.price50,
         subtitle: "5K " + (b.price5k || "-") + " / 25K " + (b.price25k || "-") + " / 50K " + (b.price50k || "-") + " · save " + b.save,
         url: BASE + b.url,
         external: false,
         _t: b.name.toLowerCase(),
         _k: (b.includes || []).join(" ").toLowerCase() + " bundle combo save discount",
         _b: b.desc.toLowerCase()
-      });
-    });
-
-    DATA.memberships.forEach(function (m) {
-      records.push({
-        type: "membership",
-        label: "Membership",
-        title: m.name,
-        price: m.price,
-        subtitle: m.price + " · 40% off datasets",
-        url: BASE + m.url,
-        external: false,
-        _t: m.name.toLowerCase(),
-        _k: "membership subscribe 40% off discount subscription",
-        _b: m.desc.toLowerCase()
       });
     });
 
@@ -205,7 +188,7 @@
             '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"></path></svg>' +
           '</button>' +
         '</div>' +
-        '<div class="ls-overlay__hint" hidden>Searching everything \u2014 niches, datasets, prices, bundles, membership, FAQs</div>' +
+        '<div class="ls-overlay__hint" hidden>Searching everything \u2014 niches, datasets, prices, bundles, FAQs</div>' +
         '<div class="ls-overlay__results" role="listbox" aria-label="Search results"></div>' +
         '<div class="ls-overlay__empty" hidden>No results found. Try another term.</div>' +
       '</div>';
@@ -309,16 +292,15 @@
     });
 
     /* ── Live results rendering ───────────────────────────────── */
-    var GROUP_ORDER = ["niche", "plan", "bundle", "membership", "page", "faq"];
+    var GROUP_ORDER = ["niche", "plan", "bundle", "page", "faq"];
     var GROUP_LABELS = {
       niche: "Niches",
       plan: "Datasets & plans",
       bundle: "Bundles",
-      membership: "Membership",
       page: "Pages",
       faq: "FAQ"
     };
-    var GROUP_CAPS = { niche: 8, plan: 8, bundle: 3, membership: 3, page: 6, faq: 6 };
+    var GROUP_CAPS = { niche: 8, plan: 8, bundle: 3, page: 6, faq: 6 };
 
     function render(results, tok) {
       resultsEl.innerHTML = "";
@@ -381,7 +363,6 @@
       var metaBits = [];
       if (rec.group) metaBits.push('<span class="ls-item__group">' + esc(rec.group) + "</span>");
       if (rec.price) metaBits.push('<span class="ls-item__price">' + esc(rec.price) + "</span>");
-      if (rec.member && rec.member !== rec.price) metaBits.push('<span class="ls-item__member">40% off: ' + esc(rec.member) + "</span>");
       if (rec.emails) metaBits.push('<span class="ls-item__meta">' + esc(rec.emails) + " emails</span>");
       if (rec.leads) metaBits.push('<span class="ls-item__meta">' + esc(rec.leads) + " records</span>");
       if (rec.subtitle && rec.subtitle !== "Page") metaBits.push('<span class="ls-item__meta">' + esc(rec.subtitle) + "</span>");

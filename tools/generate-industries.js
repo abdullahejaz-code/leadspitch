@@ -646,7 +646,7 @@ function generatePage(data) {
       : '';
     const memberHtml = soon
       ? `<div class="product-member product-member--soon">Coming soon — request access</div>`
-      : `<div class="product-member">40% off with membership: ${p.member}</div>`;
+      : '';
     const ctaHtml = soon
       ? `<a class="product-cta btn-outline" href="/contact">Request access</a>`
       : `<button class="product-cta btn-primary" data-plan="${p.plan.toLowerCase().replace(/\s+/g, '-')}" type="button">Get now</button>`;
@@ -755,7 +755,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "alternateName": ["Leads Pitch", "Lead Pitch", "leadspitch.com", "leadspitch"],
     "url": "https://www.leadspitch.com",
     "logo": "https://www.leadspitch.com/public/logo.png",
-    "description": "Business data platform offering one-time dataset purchases and membership discounts across 15 industries.",
+    "description": "Business data platform offering one-time dataset purchases across 15 industries.",
     "sameAs": []
   }
   </script>
@@ -1647,7 +1647,7 @@ ${data.faqs.map(f => `      {
     /* Gevora Font */
     @font-face { font-family: "Gevora"; src: url("../public/Gevora font.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
 
-    /* Footer — dark theme (default), matching membership.html */
+    /* Footer — dark theme (default) */
     .site-footer { background: #0f0f0f; color: #a0a0a8; padding: clamp(2.5rem, 5vw, 4rem) 0 0; margin-top: 1rem; border-top: 1px solid var(--border-soft); }
     .footer-top { display: grid; gap: 2rem; grid-template-columns: 1fr; padding-bottom: clamp(2rem, 4vw, 3rem); border-bottom: 1px solid var(--border-soft); }
     @media (min-width: 700px) { .footer-top { grid-template-columns: 26ch 1fr; } }
@@ -1996,7 +1996,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
         </div>
         <a href="/bundles">Bundles</a>
-        <a href="/membership">Membership</a>
         <a href="/faq">FAQs</a>
         <a href="/contact">Contact</a>
         <div class="nav-dropdown">
@@ -2053,7 +2052,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="/industries/restaurants-cafes">Restaurants &amp; Cafes</a>
       </div>
       <a href="/bundles">Bundles</a>
-      <a href="/membership">Membership</a>
       <a href="/faq">FAQs</a>
       <a href="/contact">Contact</a>
       <button class="mobile-dropdown-toggle" type="button" aria-expanded="false">
@@ -2205,7 +2203,7 @@ ${comparisonHtml}
     <div class="wrap footer-top">
       <div class="footer-brand">
         <p class="logo">LeadsPitch</p>
-        <p>Verified B2B lead data, provided as CSV. Subscriptions, one-time purchases, and membership discounts across 16 niches.</p>
+        <p>Verified B2B lead data, provided as CSV. One-time purchases across 16 niches.</p>
         <p class="footer-email"><a href="mailto:contact@leadspitch.com">contact@leadspitch.com</a></p>
       </div>
       <div class="footer-grid">
@@ -2214,7 +2212,6 @@ ${comparisonHtml}
           <a href="/#how-it-works">How it works</a>
           <a href="/industries">Niches</a>
           <a href="/bundles">B2B datasets</a>
-          <a href="/membership">Membership</a>
         </div>
         <div class="footer-col">
           <h4>Company</h4>

@@ -229,14 +229,6 @@
 }
 .ls-item__group { color: var(--ls-faint); }
 .ls-item__price { font-weight: 600; color: var(--ls-text); }
-.ls-item__member {
-  font-size: 0.6875rem;
-  font-weight: 600;
-  color: var(--success, #10b981);
-  background: rgba(16, 185, 129, 0.1);
-  padding: 0.125rem 0.375rem;
-  border-radius: 6px;
-}
 .ls-item__meta { color: var(--ls-faint); }
 .ls-item__arrow {
   flex-shrink: 0;
