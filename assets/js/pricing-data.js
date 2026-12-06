@@ -7,902 +7,634 @@ window.LP_PRICING = {
   "industries": {
     "accounting-finance": {
       "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_Kl8EV5U6fxGXN"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_FZIXCJHW8E0Cz"
-        },
         "professional": {
           "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
+          "vol": "75K+",
+          "price": "$219.99",
           "wasPrice": "",
           "badgeOn": true,
           "badge": "Best Value",
           "badgeTip": "The best per-record price for most dataset sizes.",
           "featured": true,
-          "planId": "plan_XeaKRTtwCqHZc"
+          "planId": "plan_Tz2HUHSl6TWlA"
         },
-        "business": {
-          "name": "Business",
-          "vol": "65K",
-          "price": "$329.99",
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Complete Database",
-          "badgeTip": "Every verified record we currently have for this industry.",
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_wJ4JQ9Sjm8afO"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
           "featured": false,
-          "planId": "plan_HUtmdH3lzvGnn"
+          "planId": "plan_AqbzOBOZN2rwX"
         }
       }
     },
     "agencies-business": {
       "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_nAfRyWgBLPUGR"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_7lQdttPlCVPjT"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_3sP56E6iEeyrP"
-        },
         "business": {
           "name": "Business",
-          "vol": "100K",
-          "price": "$599.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_LDvgfXk9GIy3U"
-        },
-        "scale": {
-          "name": "Scale",
-          "vol": "200k",
-          "price": "$999.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "For Scaling",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_wn6DX7FUgu7CX"
-        },
-        "enterprise": {
-          "name": "Enterprise",
-          "vol": "300K",
-          "price": "$1,499.99",
+          "vol": "130K+",
+          "price": "$249.99",
           "wasPrice": "",
           "badgeOn": true,
           "badge": "Complete Database",
           "badgeTip": "Every verified record we currently have for this industry.",
           "featured": false,
-          "planId": "plan_CkJzlt32zgUCU"
-        }
-      }
-    },
-    "automotive": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_Cu3F9t93BukgK"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_hR7mjOUxc8F6t"
+          "planId": "plan_HZaJ7NdUPOThL"
         },
         "professional": {
           "name": "Professional",
           "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_pBDfqlXAXsXdo"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "100K",
-          "price": "$499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_hu9ZU6e0UECtq"
-        },
-        "scale": {
-          "name": "Scale",
-          "vol": "200k",
-          "price": "$999.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Massive Volume",
-          "badgeTip": "For high-volume data across a wide audience.",
-          "featured": false,
-          "planId": "plan_cym5Kt7UNLrPl"
-        },
-        "enterprise": {
-          "name": "Enterprise",
-          "vol": "300K",
-          "price": "$1,499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Complete Database",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_aEJf73xKt4igl"
-        }
-      }
-    },
-    "beauty-wellness": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_hmiPPHfCuoFES"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_fRYKIPQCp1y7B"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_gvnuFaCL4KARR"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "100K",
-          "price": "$499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_QJBO3labbblD0"
-        },
-        "enterprise": {
-          "name": "Enterprise",
-          "vol": "160K",
-          "price": "$799.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Complete Database",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_bUc6UHgQA9TBT"
-        }
-      }
-    },
-    "clinics": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5,000",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Freelancers",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_UyqaxhhOeZJbG"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25,000",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Agencies & Growing Campaigns",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_ND7Ee33dJFeHu"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50,000",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Sales Teams & Large Campaigns",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_9EReD9jkX2RbA"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "100,000",
-          "price": "$499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Enterprise Outreach",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_cPJy4Q4EsCW8p"
-        }
-      }
-    },
-    "construction": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_4016VESqCmBfG"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_W8waYmfC8Dk5h"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_RTk0RLBUBJ2mE"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "100K",
-          "price": "$499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_GmPSYV2Oetev6"
-        },
-        "scale": {
-          "name": "Scale",
-          "vol": "200K",
-          "price": "$999.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Enterprise Ready",
-          "badgeTip": "Ready for enterprise-scale outreach and integrations.",
-          "featured": false,
-          "planId": "plan_SORdfInzkB3Qt"
-        },
-        "enterprise": {
-          "name": "Enterprise",
-          "vol": "350K",
-          "price": "$1,599.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Complete Database",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_S8REQ5hVMCoxT"
-        }
-      }
-    },
-    "dentists": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Solo outreach",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_ujCgorFTIT12O"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Agencies & marketers",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_nnOkSiUmcaj1B"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Sales teams",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_8vGKTKyWnI3KP"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "100K",
-          "price": "$499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Complete dental database",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_0YBRcmjccogXz"
-        }
-      }
-    },
-    "education": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_kMjdnOSXKhGqD"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_V6HKj416jPjel"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_ErkQqGSiYMD2a"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "100K",
-          "price": "$499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_0vE0wYXnJGXME"
-        },
-        "enterprise": {
-          "name": "Enterprise",
-          "vol": "175K",
-          "price": "$699.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Complete Database",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_o0gy4HHXJvW8s"
-        }
-      }
-    },
-    "events-leisure": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_rQGK7oEwVAUY1"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_Jsdjhlr4EoV0n"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_Ol8Q9Ons3d3bH"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "110K",
-          "price": "$499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_SALSxQPpqpXEZ"
-        }
-      }
-    },
-    "food-beverage": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_lFpGgxKnvWr8b"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_ndKq3UlhuOB6M"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_jwlcTHlCbwphB"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "100K",
-          "price": "$499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_1sCGEBxSkFqZ3"
-        },
-        "enterprise": {
-          "name": "Enterprise",
-          "vol": "170K",
-          "price": "$799.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Complete Database",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_ZnHpu2j2usvzX"
-        }
-      }
-    },
-    "home-services": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_rYOE7Pa1IwtEX"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_fNNqudcMlAfUS"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_VK3Mh1DEZaAJh"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "100K",
-          "price": "$499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_29buO0Nuxi5AY"
-        },
-        "scale": {
-          "name": "Scale",
-          "vol": "200K",
-          "price": "$999.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Growing Enterprise",
-          "badgeTip": "For high-volume data across a wide audience.",
-          "featured": false,
-          "planId": "plan_u7qkytrQyD4O3"
-        },
-        "enterprise": {
-          "name": "Enterprise",
-          "vol": "300K",
-          "price": "$1,499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Enterprise Ready",
-          "badgeTip": "Ready for enterprise-scale outreach and integrations.",
-          "featured": false,
-          "planId": "plan_cSbkrBP0VNNfm"
-        },
-        "complete-database": {
-          "name": "Complete Database",
-          "vol": "430K+",
-          "price": "$1,999.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Complete Coverage",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_FvQ4t6j8p9bxl"
-        }
-      }
-    },
-    "hotels-hospitality": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.98",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_RNOO9E7FfPV3d"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Level Up",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_etAl1Y5sjlREF"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_6ALX0u0p5tZ1H"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "75K",
-          "price": "$329.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Complete Database",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_yoU0XHohrynoD"
-        }
-      }
-    },
-    "legal": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_blFovqQUkQlgO"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_axHYteeaF6X31"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_9PQiFOoZGAMHI"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "100K",
-          "price": "$599.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_0crzreWdanZmf"
-        },
-        "scale": {
-          "name": "Scale",
-          "vol": "200k",
-          "price": "$999.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Covarage",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_o3q9ey76HaitS"
-        },
-        "enterprise": {
-          "name": "Enterprise",
-          "vol": "300K",
-          "price": "$1,429.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Complete Database",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_SHLvXWJZcuRKQ"
-        }
-      }
-    },
-    "logistics": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "5K",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_KnDso3aEfemUP"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_Cl6ge8GnVX7r0"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Best Value",
-          "badgeTip": "The best per-record price for most dataset sizes.",
-          "featured": true,
-          "planId": "plan_sHrsVW9guBIaV"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "85K",
-          "price": "$499.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Complete Database",
-          "badgeTip": "Every verified record we currently have for this industry.",
-          "featured": false,
-          "planId": "plan_aZszGE9qHLc4M"
-        }
-      }
-    },
-    "real-estate": {
-      "plans": {
-        "starter": {
-          "name": "Starter",
-          "vol": "1,000",
-          "price": "$29.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Entry Plan",
-          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
-          "featured": false,
-          "planId": "plan_1xeQn9BxBQy6H"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "2,500",
-          "price": "$49.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Great Value",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_k5KCXjTYEJ5tT"
-        },
-        "professional": {
-          "name": "Professional",
-          "vol": "5,000",
-          "price": "$99.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_1S7ufkiT91vAh"
-        },
-        "business": {
-          "name": "Business",
-          "vol": "10,000",
           "price": "$149.99",
           "wasPrice": "",
           "badgeOn": true,
           "badge": "Best Value",
           "badgeTip": "The best per-record price for most dataset sizes.",
           "featured": true,
-          "planId": "plan_WwQZaGAU9sAwZ"
+          "planId": "plan_phzr68hYX1TpE"
         },
-        "scale": {
-          "name": "Scale",
-          "vol": "25,000",
-          "price": "$259.99",
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_gFmnytXJab25o"
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_DUc5gDvyexo1x"
         },
-        "enterprise": {
-          "name": "Enterprise",
-          "vol": "50,000",
-          "price": "$399.99",
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Complete Coverage",
-          "badgeTip": "Every verified record we currently have for this industry.",
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
           "featured": false,
-          "planId": "plan_i9dflQdPIbgw4"
+          "planId": "plan_hN7BMKr4ZzLwF"
         }
       }
     },
-    "restaurants-cafes": {
+    "automotive": {
       "plans": {
+        "business": {
+          "name": "Business",
+          "vol": "155K+",
+          "price": "$279.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Complete Database",
+          "badgeTip": "Every verified record we currently have for this industry.",
+          "featured": false,
+          "planId": "plan_3AKUCd9S8SSfn"
+        },
+        "professional": {
+          "name": "Professional",
+          "vol": "50K",
+          "price": "$149.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_phNPY0BU00eHj"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_Rey8Fc0HBY13T"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_HaXAQ8e2ndgAA"
+        }
+      }
+    },
+    "beauty-wellness": {
+      "plans": {
+        "business": {
+          "name": "Business",
+          "vol": "170K+",
+          "price": "$299.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Complete Database",
+          "badgeTip": "Every verified record we currently have for this industry.",
+          "featured": false,
+          "planId": "plan_yqDk0javq6MyQ"
+        },
+        "professional": {
+          "name": "Professional",
+          "vol": "50K",
+          "price": "$149.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_KYMajq3eWN0uy"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_se4RZZzN1UXj4"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_aVYQNgC3dJ93q"
+        }
+      }
+    },
+    "clinics": {
+      "plans": {
+        "business": {
+          "name": "Business",
+          "vol": "86K+",
+          "price": "$219.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Complete Database",
+          "badgeTip": "Every verified record we currently have for this industry.",
+          "featured": false,
+          "planId": "plan_EXh4pDegU27oL"
+        },
+        "professional": {
+          "name": "Professional",
+          "vol": "50K",
+          "price": "$149.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_XWmFEDmRGsywp"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_TgPzrmf6C4bNH"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_OGbvHoPDk779P"
+        }
+      }
+    },
+    "construction": {
+      "plans": {
+        "business": {
+          "name": "Business",
+          "vol": "180K+",
+          "price": "$299.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Complete Database",
+          "badgeTip": "Every verified record we currently have for this industry.",
+          "featured": false,
+          "planId": "plan_MciwXID8j08rZ"
+        },
+        "professional": {
+          "name": "Professional",
+          "vol": "50K",
+          "price": "$149.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_VdKNZuqdExKDz"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_xhxE20lLv4xf3"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_GGtHlcfsf4PmQ"
+        }
+      }
+    },
+    "dentists": {
+      "plans": {
+        "professional": {
+          "name": "Professional",
+          "vol": "76K+",
+          "price": "$219.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_sMsfZcAFKMTrr"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_w6nDJkPXPaaYe"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_oRF3P9F6fCVwu"
+        }
+      }
+    },
+    "education": {
+      "plans": {
+        "professional": {
+          "name": "Professional",
+          "vol": "140K+",
+          "price": "$269.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_xuXA8mYkiEHTO"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_F1fHIKyXDfP4Q"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_31iqAyua44aoC"
+        }
+      }
+    },
+    "events-leisure": {
+      "plans": {
+        "professional": {
+          "name": "Professional",
+          "vol": "125K+",
+          "price": "$249.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_eLX1aGpBbNCZZ"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_ls2uFYhvAQP5k"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_ti3xO4hX2v760"
+        }
+      }
+    },
+    "food-restaurants": {
+      "plans": {
+        "business": {
+          "name": "Business",
+          "vol": "100K",
+          "price": "$249.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Complete Database",
+          "badgeTip": "Every verified record we currently have for this industry.",
+          "featured": false,
+          "planId": "plan_G31xS4yEGWg8j"
+        },
+        "professional": {
+          "name": "Professional",
+          "vol": "50K",
+          "price": "$149.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_dQbTMw6L6M2L3"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_eBLPwJFcg9PLi"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_SkchPMkis9L7x"
+        }
+      }
+    },
+    "home-services": {
+      "plans": {
+        "business": {
+          "name": "Business",
+          "vol": "175K+",
+          "price": "$299.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Complete Database",
+          "badgeTip": "Every verified record we currently have for this industry.",
+          "featured": false,
+          "planId": "plan_zoiDt0tYDfTjl"
+        },
+        "professional": {
+          "name": "Professional",
+          "vol": "50K",
+          "price": "$149.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_AeenF39N4XZ61"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_ZoET90ujRv9w3"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_1fHEr0oY9MN3U"
+        }
+      }
+    },
+    "hotels-hospitality": {
+      "plans": {
+        "professional": {
+          "name": "Professional",
+          "vol": "65K+",
+          "price": "$199.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_KCrK0qCN702z1"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_umOzOLdLFhyvC"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_nunSELCkQBTtx"
+        }
+      }
+    },
+    "legal": {
+      "plans": {
+        "professional": {
+          "name": "Professional",
+          "vol": "50K",
+          "price": "$149.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_UiHU9afbhI8eI"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_lCNBBo1GEI8QD"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_0rcOamtsXlR8o"
+        }
+      }
+    },
+    "logistics": {
+      "plans": {
+        "business": {
+          "name": "Business",
+          "vol": "58K",
+          "price": "$169.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Complete Database",
+          "badgeTip": "Every verified record we currently have for this industry.",
+          "featured": false,
+          "planId": "plan_ECAKq7nglqoWc"
+        },
+        "professional": {
+          "name": "Professional",
+          "vol": "50K",
+          "price": "$149.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_YEcX556CxBxqR"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_DoeTrUa3Qiuy2"
+        },
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
+          "featured": false,
+          "planId": "plan_StiMda6skqJCY"
+        }
+      }
+    },
+    "real-estate": {
+      "plans": {
+        "professional": {
+          "name": "Professional",
+          "vol": "50K",
+          "price": "$169.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Best Value",
+          "badgeTip": "The best per-record price for most dataset sizes.",
+          "featured": true,
+          "planId": "plan_K8SHHvvGgwFfP"
+        },
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$99.99",
+          "wasPrice": "",
+          "badgeOn": true,
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_rKVd9wDYDD20q"
+        },
         "starter": {
           "name": "Starter",
           "vol": "5K",
@@ -912,51 +644,44 @@ window.LP_PRICING = {
           "badge": "Entry Plan",
           "badgeTip": "A small, affordable sample to test the quality of the dataset.",
           "featured": false,
-          "planId": "plan_mMF0oShgEGSQ8"
-        },
-        "growth": {
-          "name": "Growth",
-          "vol": "25K",
-          "price": "$179.99",
-          "wasPrice": "",
-          "badgeOn": true,
-          "badge": "Most Popular",
-          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
-          "featured": true,
-          "planId": "plan_KUWsYxK9okQIJ"
-        },
+          "planId": "plan_ZWRAnGMY2cixO"
+        }
+      }
+    },
+    "travel-hospitality": {
+      "plans": {
         "professional": {
           "name": "Professional",
-          "vol": "50K",
-          "price": "$299.99",
+          "vol": "65K+",
+          "price": "$199.99",
           "wasPrice": "",
           "badgeOn": true,
           "badge": "Best Value",
           "badgeTip": "The best per-record price for most dataset sizes.",
           "featured": true,
-          "planId": "plan_fG1BGh7hVvOzP"
+          "planId": "plan_i4inSgHNb8bzQ"
         },
-        "business": {
-          "name": "Business",
-          "vol": "100K",
-          "price": "$499.99",
+        "growth": {
+          "name": "Growth",
+          "vol": "25K",
+          "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "High Volume",
-          "badgeTip": "Built for larger datasets and sustained data volume.",
-          "featured": false,
-          "planId": "plan_luUtDGUArZ6PD"
+          "badge": "Most Popular",
+          "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
+          "featured": true,
+          "planId": "plan_EqX4REbzYQ1Ry"
         },
-        "enterprise": {
-          "name": "Enterprise",
-          "vol": "200K",
-          "price": "$999.99",
+        "starter": {
+          "name": "Starter",
+          "vol": "5K",
+          "price": "$34.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Complete Database",
-          "badgeTip": "Every verified record we currently have for this industry.",
+          "badge": "Entry Plan",
+          "badgeTip": "A small, affordable sample to test the quality of the dataset.",
           "featured": false,
-          "planId": "plan_ocxXLHcwhISGX"
+          "planId": "plan_iF8DTSdLC21Jw"
         }
       }
     }
@@ -1196,11 +921,11 @@ window.LP_PRICING = {
   },
   "home": {
     "single": {
-      "price": "$49",
+      "price": "$34.99",
       "wasPrice": "",
       "unit": "per dataset",
       "badgeOn": true,
-      "badge": "20% OFF"
+      "badge": "One-time"
     },
     "bundles": {
       "price": "Save up to $1,800",

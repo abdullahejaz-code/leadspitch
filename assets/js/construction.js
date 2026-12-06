@@ -26,16 +26,15 @@
 
   var css = [
     '#lp-construction-bar{position:sticky;top:0;z-index:90;display:flex;align-items:center;justify-content:center;gap:.65rem;height:' + BAR_H + 'px;padding:0 .75rem;overflow:hidden;white-space:nowrap;background:' + ACCENT + ';color:#04120a;font-family:var(--font,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif);font-size:13px;font-weight:600;letter-spacing:.01em;line-height:1;}',
-    '#lp-construction-bar b{font-variant-numeric:tabular-nums;font-weight:800;}',
-    '#lp-construction-bar .lp-cb-emoji{margin-right:.35rem;}',
+    '#lp-construction-bar b{font-variant-numeric:tabular-nums;font-weight:700;}',
     '.lp-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}',
     '.lp-cm{position:fixed;inset:0;z-index:9998;display:flex;align-items:center;justify-content:center;padding:1.25rem;background:rgba(0,0,0,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font-family:var(--font,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif);animation:lp-cm-in .22s ease both;}',
     '@keyframes lp-cm-in{from{opacity:0;}to{opacity:1;}}',
-    '.lp-cm-card{position:relative;width:100%;max-width:460px;max-height:calc(100dvh - 2.5rem);overflow-y:auto;padding:clamp(1.5rem,5vw,2.25rem);border:1px solid rgba(57,255,20,.35);border-radius:20px;background:#0b0b0d;color:#f4f4f2;box-shadow:0 40px 90px rgba(0,0,0,.6);animation:lp-cm-rise .28s cubic-bezier(.22,1,.36,1) both;}',
+    '.lp-cm-card{position:relative;width:100%;max-width:460px;max-height:calc(100dvh - 2.5rem);overflow-y:auto;padding:clamp(1.5rem,5vw,2.25rem);border:1px solid rgba(57,255,20,.35);border-radius:16px;background:#0b0b0d;color:#f4f4f2;box-shadow:0 40px 90px rgba(0,0,0,.6);animation:lp-cm-rise .28s cubic-bezier(.22,1,.36,1) both;}',
     '@keyframes lp-cm-rise{from{opacity:0;transform:translateY(14px) scale(.98);}to{opacity:1;transform:none;}}',
     '.lp-cm-x{position:absolute;top:.75rem;right:.75rem;width:40px;height:40px;display:grid;place-items:center;border:0;border-radius:999px;background:transparent;color:#b9b9b3;font-size:24px;line-height:1;cursor:pointer;}',
     '.lp-cm-x:hover,.lp-cm-x:focus-visible{background:rgba(255,255,255,.08);color:#fff;}',
-    '.lp-cm-kicker{margin:0 0 .75rem;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:' + ACCENT + ';}',
+    '.lp-cm-kicker{margin:0 0 .75rem;font-size:13px;font-weight:500;letter-spacing:0;color:#8a8b91;}',
     '.lp-cm-title{margin:0 0 .75rem;font-size:clamp(1.25rem,4vw,1.6rem);line-height:1.25;font-weight:700;letter-spacing:-.02em;color:#fff;}',
     '.lp-cm-desc{margin:0 0 1.5rem;font-size:15px;line-height:1.6;color:#c9c9c4;}',
     '.lp-cm-desc b{color:#fff;font-variant-numeric:tabular-nums;}',
@@ -56,7 +55,7 @@
   var bar = document.createElement('div');
   bar.id = 'lp-construction-bar';
   bar.innerHTML =
-    '<span class="lp-cb-label"><span class="lp-cb-emoji" aria-hidden="true">\uD83D\uDEA7</span>Site under construction</span>' +
+    '<span class="lp-cb-label">Site under construction</span>' +
     '<span class="lp-cb-count"><span class="lp-cb-pre">Full launch in </span><b class="lp-cb-time">--</b></span>' +
     '<span class="lp-sr">Site under construction. Full launch in about seven days.</span>';
   document.body.insertBefore(bar, document.body.firstChild);
@@ -99,7 +98,7 @@
     wrap.innerHTML =
       '<div class="lp-cm-card" role="dialog" aria-modal="true" aria-labelledby="lp-cm-title" aria-describedby="lp-cm-desc">' +
         '<button class="lp-cm-x" type="button" aria-label="Close">&times;</button>' +
-        '<p class="lp-cm-kicker">\uD83D\uDEA7 Under construction</p>' +
+        '<p class="lp-cm-kicker">Under construction</p>' +
         '<h2 class="lp-cm-title no-heading-fall" id="lp-cm-title">We&rsquo;re putting the finishing touches on LeadsPitch.</h2>' +
         '<p class="lp-cm-desc" id="lp-cm-desc">Full launch in <b class="lp-cm-time">about 7 days</b>. You can explore the site right now \u2014 a few pages and prices are still being finalised.</p>' +
         '<button class="lp-cm-go" type="button">Explore the site</button>' +

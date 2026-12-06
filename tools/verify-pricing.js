@@ -14,7 +14,7 @@ function check(name, ok, detail) {
 const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
 const count = (s, re) => (s.match(re) || []).length;
 
-const industryFiles = fs.readdirSync(path.join(root, 'industries')).filter((f) => f.endsWith('.html')).sort();
+const industryFiles = fs.readdirSync(path.join(root, 'industries')).filter((f) => f.endsWith('.html')).filter((f) => { const h = fs.readFileSync(path.join(root, 'industries', f), 'utf8'); return !/http-equiv=["']refresh["']/i.test(h) && !/name=["']robots["'][^>]*noindex/i.test(h); }).sort();
 const allPages = ['index.html', 'bundles.html'].concat(industryFiles.map((f) => 'industries/' + f));
 
 /* ---------- 1. config file ---------- */
@@ -34,7 +34,7 @@ check('16 industries in config', industryCount === 16, 'found ' + industryCount)
 /* ---------- 2. runtime file parses ---------- */
 let applySrc = '';
 try {
-  applySrc = read('pricing-apply.js');
+  applySrc = read('assets/js/pricing-apply.js');
   new Function(applySrc);
   check('pricing-apply.js parses', true);
 } catch (e) {
@@ -68,7 +68,7 @@ check('no public page links to the editor', allPages.every((p) => {
 
 /* ---------- 2c. one-click local helper ---------- */
 let serverSrc = null;
-try { serverSrc = read('pricing-server.js'); } catch (e) { /* missing is a failure below */ }
+try { serverSrc = read('tools/pricing-server.js'); } catch (e) { /* missing is a failure below */ }
 check('pricing-server.js exists', !!serverSrc);
 try {
   if (serverSrc) new Function(serverSrc.replace(/^#![^\n]*\n/, ''));   // strip the shebang
@@ -125,8 +125,8 @@ for (const page of allPages) {
       dataTag[1] + ' / ' + applyTag[1]);
     // target file actually exists relative to the page
     const dir = path.dirname(path.join(root, page));
-    check(page + ': pricing-data.js resolves on disk', fs.existsSync(path.join(dir, dataTag[1])));
-    check(page + ': pricing-apply.js resolves on disk', fs.existsSync(path.join(dir, applyTag[1])));
+    check(page + ': pricing-data.js resolves on disk', fs.existsSync(dataTag[1].startsWith('/') ? path.join(root, dataTag[1].slice(1)) : path.join(dir, dataTag[1])));
+    check(page + ': pricing-apply.js resolves on disk', fs.existsSync(applyTag[1].startsWith('/') ? path.join(root, applyTag[1].slice(1)) : path.join(dir, applyTag[1])));
   } else {
     check(page + ': script tags found', false);
   }
@@ -249,7 +249,7 @@ for (const bk of Object.keys(CFG.bundles)) {
 {
   const before = allPages.map((p) => read(p));
   const cp = require('child_process');
-  const out = cp.execSync('node pricing-install.js', { cwd: root }).toString();
+  const out = cp.execSync('node tools/pricing-install.js', { cwd: root }).toString();
   const after = allPages.map((p) => read(p));
   let changed = 0;
   for (let i = 0; i < before.length; i++) if (before[i] !== after[i]) changed++;

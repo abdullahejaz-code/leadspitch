@@ -1,20 +1,20 @@
 # LeadsPitch
-> Verified B2B lead data delivered as CSV. Buy one-time datasets across 19+ industry niches.
+> Verified B2B business data delivered as CSV. Buy one-time datasets across 16 industry niches.
 
 ## What We Sell
-- [Industry Datasets](https://www.leadspitch.com/industries): Verified business contact data by niche — emails, phone numbers, company details
+- [Industry Datasets](https://www.leadspitch.com/industries): Verified business records by niche, including business name, phone, website, location, and firmographics where available
 - [Bundles](https://www.leadspitch.com/bundles): Multi-niche data packs at discounted rates
 
 ## Key Facts
 - One-time purchases, no subscription required
 - CSV/Excel format, ready to use
-- Verified email addresses included
-- 19+ industry niches: Automotive, Clinics, Construction, Dentists, Education, Real Estate, Legal, Logistics, and more
+- Business records only. Email addresses are not included in any dataset.
+- 16 industry niches: Accounting and Finance, Agencies and Businesses, Automotive, Beauty and Wellness, Clinics, Construction, Dentists, Education and Training, Events and Leisure, Food and Restaurants, Home Services, Hotels and More, Lawyers and Attorneys, Logistics, Real Estate, Travel and Hospitality
 - Direct human support
 
 ## Pricing
-- Individual datasets start from $49
-- Bundle packs save up to 30%
+- Individual datasets start from $34.99
+- Bundle packs save up to 40% with membership
 
 ## Company
 - [About LeadsPitch](https://www.leadspitch.com/about)

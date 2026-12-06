@@ -29,6 +29,7 @@ let upgraded = 0;
 for (const page of pages) {
   const p = path.join(root, page.file);
   let html = fs.readFileSync(p, 'utf8');
+  if (/http-equiv=["']refresh["']/i.test(html) || /name=["']robots["'][^>]*noindex/i.test(html)) continue;
   const original = html;
 
   // 1. <script> tags in <head>

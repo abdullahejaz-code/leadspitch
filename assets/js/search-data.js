@@ -23,7 +23,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
@@ -33,7 +33,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
@@ -42,25 +42,15 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "accounting-finance",
           "plan": "Professional",
           "emails": null,
-          "leads": "50K",
-          "price": "$299.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Accounting & Finance",
-          "slug": "accounting-finance",
-          "plan": "Business",
-          "emails": null,
-          "leads": "65K",
-          "price": "$329.99",
+          "leads": "75K+",
+          "price": "$219.99",
           "member": null,
           "link": null
         }
       ]
     },
     {
-      "name": "Agencies & Business",
+      "name": "Agencies & Businesses",
       "slug": "agencies-business",
       "url": "industries/agencies-business.html",
       "desc": "Businesses that sell to other businesses. SaaS, agencies, consultants, and vendors.",
@@ -75,62 +65,42 @@ window.LEADSPITCH_SEARCH_DATA = {
       ],
       "plans": [
         {
-          "niche": "Agencies & Business",
+          "niche": "Agencies & Businesses",
           "slug": "agencies-business",
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Agencies & Business",
+          "niche": "Agencies & Businesses",
           "slug": "agencies-business",
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Agencies & Business",
+          "niche": "Agencies & Businesses",
           "slug": "agencies-business",
           "plan": "Professional",
           "emails": null,
           "leads": "50K",
-          "price": "$299.99",
+          "price": "$149.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Agencies & Business",
+          "niche": "Agencies & Businesses",
           "slug": "agencies-business",
           "plan": "Business",
           "emails": null,
-          "leads": "100K",
-          "price": "$599.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Agencies & Business",
-          "slug": "agencies-business",
-          "plan": "Scale",
-          "emails": null,
-          "leads": "200k",
-          "price": "$999.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Agencies & Business",
-          "slug": "agencies-business",
-          "plan": "Enterprise",
-          "emails": null,
-          "leads": "300K",
-          "price": "$1,499.99",
+          "leads": "130K+",
+          "price": "$249.99",
           "member": null,
           "link": null
         }
@@ -157,7 +127,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
@@ -167,7 +137,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
@@ -177,7 +147,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Professional",
           "emails": null,
           "leads": "50K",
-          "price": "$299.99",
+          "price": "$149.99",
           "member": null,
           "link": null
         },
@@ -186,28 +156,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "automotive",
           "plan": "Business",
           "emails": null,
-          "leads": "100K",
-          "price": "$499.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Automotive",
-          "slug": "automotive",
-          "plan": "Scale",
-          "emails": null,
-          "leads": "200k",
-          "price": "$999.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Automotive",
-          "slug": "automotive",
-          "plan": "Enterprise",
-          "emails": null,
-          "leads": "300K",
-          "price": "$1,499.99",
+          "leads": "155K+",
+          "price": "$279.99",
           "member": null,
           "link": null
         }
@@ -235,7 +185,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
@@ -245,7 +195,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
@@ -255,7 +205,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Professional",
           "emails": null,
           "leads": "50K",
-          "price": "$299.99",
+          "price": "$149.99",
           "member": null,
           "link": null
         },
@@ -264,18 +214,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "beauty-wellness",
           "plan": "Business",
           "emails": null,
-          "leads": "100K",
-          "price": "$499.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Beauty & Wellness",
-          "slug": "beauty-wellness",
-          "plan": "Enterprise",
-          "emails": null,
-          "leads": "160K",
-          "price": "$799.99",
+          "leads": "170K+",
+          "price": "$299.99",
           "member": null,
           "link": null
         }
@@ -301,8 +241,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "clinics",
           "plan": "Starter",
           "emails": null,
-          "leads": "5,000",
-          "price": "$49.99",
+          "leads": "5K",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
@@ -311,8 +251,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "clinics",
           "plan": "Growth",
           "emails": null,
-          "leads": "25,000",
-          "price": "$179.99",
+          "leads": "25K",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
@@ -321,8 +261,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "clinics",
           "plan": "Professional",
           "emails": null,
-          "leads": "50,000",
-          "price": "$299.99",
+          "leads": "50K",
+          "price": "$149.99",
           "member": null,
           "link": null
         },
@@ -331,8 +271,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "clinics",
           "plan": "Business",
           "emails": null,
-          "leads": "100,000",
-          "price": "$499.99",
+          "leads": "86K+",
+          "price": "$219.99",
           "member": null,
           "link": null
         }
@@ -359,7 +299,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
@@ -369,7 +309,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
@@ -379,7 +319,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Professional",
           "emails": null,
           "leads": "50K",
-          "price": "$299.99",
+          "price": "$149.99",
           "member": null,
           "link": null
         },
@@ -388,28 +328,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "construction",
           "plan": "Business",
           "emails": null,
-          "leads": "100K",
-          "price": "$499.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Construction",
-          "slug": "construction",
-          "plan": "Scale",
-          "emails": null,
-          "leads": "200K",
-          "price": "$999.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Construction",
-          "slug": "construction",
-          "plan": "Enterprise",
-          "emails": null,
-          "leads": "350K",
-          "price": "$1,599.99",
+          "leads": "180K+",
+          "price": "$299.99",
           "member": null,
           "link": null
         }
@@ -435,7 +355,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
@@ -445,7 +365,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
@@ -454,18 +374,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "dentists",
           "plan": "Professional",
           "emails": null,
-          "leads": "50K",
-          "price": "$299.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Dentists",
-          "slug": "dentists",
-          "plan": "Business",
-          "emails": null,
-          "leads": "100K",
-          "price": "$499.99",
+          "leads": "76K+",
+          "price": "$219.99",
           "member": null,
           "link": null
         }
@@ -492,7 +402,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
@@ -502,7 +412,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
@@ -511,28 +421,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "education",
           "plan": "Professional",
           "emails": null,
-          "leads": "50K",
-          "price": "$299.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Education & Training",
-          "slug": "education",
-          "plan": "Business",
-          "emails": null,
-          "leads": "100K",
-          "price": "$499.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Education & Training",
-          "slug": "education",
-          "plan": "Enterprise",
-          "emails": null,
-          "leads": "175K",
-          "price": "$699.99",
+          "leads": "140K+",
+          "price": "$269.99",
           "member": null,
           "link": null
         }
@@ -559,7 +449,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
@@ -569,7 +459,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
@@ -578,85 +468,69 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "events-leisure",
           "plan": "Professional",
           "emails": null,
-          "leads": "50K",
-          "price": "$299.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Events & Leisure",
-          "slug": "events-leisure",
-          "plan": "Business",
-          "emails": null,
-          "leads": "110K",
-          "price": "$499.99",
+          "leads": "125K+",
+          "price": "$249.99",
           "member": null,
           "link": null
         }
       ]
     },
     {
-      "name": "Food & Beverage",
-      "slug": "food-beverage",
-      "url": "industries/food-beverage.html",
-      "desc": "Restaurants, cafes, food trucks, and catering businesses. Verified data for targeted campaigns.",
+      "name": "Food & Restaurants",
+      "slug": "food-restaurants",
+      "url": "industries/food-restaurants.html",
+      "desc": "Restaurants, cafes, bars, food trucks, caterers, and food & beverage suppliers. Verified business data for targeted campaigns.",
       "keywords": [
+        "restaurant",
+        "cafe",
+        "coffee",
+        "bakery",
+        "bar",
+        "catering",
+        "food truck",
         "food",
         "beverage",
-        "restaurant",
         "supplier",
-        "catering",
-        "distributor",
-        "manufacturer"
+        "distributor"
       ],
       "plans": [
         {
-          "niche": "Food & Beverage",
-          "slug": "food-beverage",
+          "niche": "Food & Restaurants",
+          "slug": "food-restaurants",
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Food & Beverage",
-          "slug": "food-beverage",
+          "niche": "Food & Restaurants",
+          "slug": "food-restaurants",
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Food & Beverage",
-          "slug": "food-beverage",
+          "niche": "Food & Restaurants",
+          "slug": "food-restaurants",
           "plan": "Professional",
           "emails": null,
           "leads": "50K",
-          "price": "$299.99",
+          "price": "$149.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Food & Beverage",
-          "slug": "food-beverage",
+          "niche": "Food & Restaurants",
+          "slug": "food-restaurants",
           "plan": "Business",
           "emails": null,
           "leads": "100K",
-          "price": "$499.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Food & Beverage",
-          "slug": "food-beverage",
-          "plan": "Enterprise",
-          "emails": null,
-          "leads": "170K",
-          "price": "$799.99",
+          "price": "$249.99",
           "member": null,
           "link": null
         }
@@ -684,7 +558,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
@@ -694,7 +568,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
@@ -704,7 +578,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Professional",
           "emails": null,
           "leads": "50K",
-          "price": "$299.99",
+          "price": "$149.99",
           "member": null,
           "link": null
         },
@@ -713,45 +587,15 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "home-services",
           "plan": "Business",
           "emails": null,
-          "leads": "100K",
-          "price": "$499.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Home Services",
-          "slug": "home-services",
-          "plan": "Scale",
-          "emails": null,
-          "leads": "200K",
-          "price": "$999.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Home Services",
-          "slug": "home-services",
-          "plan": "Enterprise",
-          "emails": null,
-          "leads": "300K",
-          "price": "$1,499.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Home Services",
-          "slug": "home-services",
-          "plan": "Complete Database",
-          "emails": null,
-          "leads": "430K+",
-          "price": "$1,999.99",
+          "leads": "175K+",
+          "price": "$299.99",
           "member": null,
           "link": null
         }
       ]
     },
     {
-      "name": "Hotels & Hospitality",
+      "name": "Hotels & More",
       "slug": "hotels-hospitality",
       "url": "industries/hotels-hospitality.html",
       "desc": "Hotels, travel agencies, tour operators, and hospitality businesses. Verified contacts.",
@@ -766,49 +610,39 @@ window.LEADSPITCH_SEARCH_DATA = {
       ],
       "plans": [
         {
-          "niche": "Hotels & Hospitality",
+          "niche": "Hotels & More",
           "slug": "hotels-hospitality",
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Hotels & Hospitality",
+          "niche": "Hotels & More",
           "slug": "hotels-hospitality",
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Hotels & Hospitality",
+          "niche": "Hotels & More",
           "slug": "hotels-hospitality",
           "plan": "Professional",
           "emails": null,
-          "leads": "50K",
-          "price": "$299.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Hotels & Hospitality",
-          "slug": "hotels-hospitality",
-          "plan": "Business",
-          "emails": null,
-          "leads": "75K",
-          "price": "$329.99",
+          "leads": "65K+",
+          "price": "$199.99",
           "member": null,
           "link": null
         }
       ]
     },
     {
-      "name": "Legal",
+      "name": "Lawyers & Attorneys",
       "slug": "legal",
       "url": "industries/legal.html",
       "desc": "Law firms, attorneys, paralegals, and legal service providers. Verified data for B2B outreach.",
@@ -822,62 +656,32 @@ window.LEADSPITCH_SEARCH_DATA = {
       ],
       "plans": [
         {
-          "niche": "Legal",
+          "niche": "Lawyers & Attorneys",
           "slug": "legal",
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Legal",
+          "niche": "Lawyers & Attorneys",
           "slug": "legal",
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Legal",
+          "niche": "Lawyers & Attorneys",
           "slug": "legal",
           "plan": "Professional",
           "emails": null,
           "leads": "50K",
-          "price": "$299.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Legal",
-          "slug": "legal",
-          "plan": "Business",
-          "emails": null,
-          "leads": "100K",
-          "price": "$599.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Legal",
-          "slug": "legal",
-          "plan": "Scale",
-          "emails": null,
-          "leads": "200k",
-          "price": "$999.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Legal",
-          "slug": "legal",
-          "plan": "Enterprise",
-          "emails": null,
-          "leads": "300K",
-          "price": "$1,429.99",
+          "price": "$149.99",
           "member": null,
           "link": null
         }
@@ -904,7 +708,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
@@ -914,7 +718,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
@@ -924,7 +728,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "plan": "Professional",
           "emails": null,
           "leads": "50K",
-          "price": "$299.99",
+          "price": "$149.99",
           "member": null,
           "link": null
         },
@@ -933,8 +737,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "logistics",
           "plan": "Business",
           "emails": null,
-          "leads": "85K",
-          "price": "$499.99",
+          "leads": "58K",
+          "price": "$169.99",
           "member": null,
           "link": null
         }
@@ -960,8 +764,8 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "real-estate",
           "plan": "Starter",
           "emails": null,
-          "leads": "1,000",
-          "price": "$29.99",
+          "leads": "5K",
+          "price": "$49.99",
           "member": null,
           "link": null
         },
@@ -970,17 +774,7 @@ window.LEADSPITCH_SEARCH_DATA = {
           "slug": "real-estate",
           "plan": "Growth",
           "emails": null,
-          "leads": "2,500",
-          "price": "$49.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Real Estate",
-          "slug": "real-estate",
-          "plan": "Professional",
-          "emails": null,
-          "leads": "5,000",
+          "leads": "25K",
           "price": "$99.99",
           "member": null,
           "link": null
@@ -988,97 +782,60 @@ window.LEADSPITCH_SEARCH_DATA = {
         {
           "niche": "Real Estate",
           "slug": "real-estate",
-          "plan": "Business",
+          "plan": "Professional",
           "emails": null,
-          "leads": "10,000",
-          "price": "$149.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Real Estate",
-          "slug": "real-estate",
-          "plan": "Scale",
-          "emails": null,
-          "leads": "25,000",
-          "price": "$259.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Real Estate",
-          "slug": "real-estate",
-          "plan": "Enterprise",
-          "emails": null,
-          "leads": "50,000",
-          "price": "$399.99",
+          "leads": "50K",
+          "price": "$169.99",
           "member": null,
           "link": null
         }
       ]
     },
     {
-      "name": "Restaurants & Cafes",
-      "slug": "restaurants-cafes",
-      "url": "industries/restaurants-cafes.html",
-      "desc": "Restaurants, cafes, coffee shops, bakeries, and food businesses. Verified data for targeted campaigns.",
+      "name": "Travel & Hospitality",
+      "slug": "travel-hospitality",
+      "url": "industries/travel-hospitality.html",
+      "desc": "Hotels, resorts, tour operators, travel agencies, and tourism providers. Verified business data for targeted campaigns.",
       "keywords": [
-        "restaurant",
-        "cafe",
-        "coffee",
-        "bakery",
-        "dining",
-        "bar",
-        "catering"
+        "hotel",
+        "resort",
+        "travel",
+        "tourism",
+        "tour operator",
+        "travel agency",
+        "hospitality",
+        "bed and breakfast",
+        "bnb",
+        "vacation rental"
       ],
       "plans": [
         {
-          "niche": "Restaurants & Cafes",
-          "slug": "restaurants-cafes",
+          "niche": "Travel & Hospitality",
+          "slug": "travel-hospitality",
           "plan": "Starter",
           "emails": null,
           "leads": "5K",
-          "price": "$49.99",
+          "price": "$34.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Restaurants & Cafes",
-          "slug": "restaurants-cafes",
+          "niche": "Travel & Hospitality",
+          "slug": "travel-hospitality",
           "plan": "Growth",
           "emails": null,
           "leads": "25K",
-          "price": "$179.99",
+          "price": "$89.99",
           "member": null,
           "link": null
         },
         {
-          "niche": "Restaurants & Cafes",
-          "slug": "restaurants-cafes",
+          "niche": "Travel & Hospitality",
+          "slug": "travel-hospitality",
           "plan": "Professional",
           "emails": null,
-          "leads": "50K",
-          "price": "$299.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Restaurants & Cafes",
-          "slug": "restaurants-cafes",
-          "plan": "Business",
-          "emails": null,
-          "leads": "100K",
-          "price": "$499.99",
-          "member": null,
-          "link": null
-        },
-        {
-          "niche": "Restaurants & Cafes",
-          "slug": "restaurants-cafes",
-          "plan": "Enterprise",
-          "emails": null,
-          "leads": "200K",
-          "price": "$999.99",
+          "leads": "65K+",
+          "price": "$199.99",
           "member": null,
           "link": null
         }
@@ -1269,7 +1026,7 @@ window.LEADSPITCH_SEARCH_DATA = {
     {
       "title": "Home",
       "url": "index.html",
-      "desc": "Buy verified B2B lead data by niche. CSV datasets with emails, phones, and websites across 16+ niches. One flat price, no credits, no software.",
+      "desc": "Buy verified B2B lead data by niche. CSV datasets with business records, phones, and websites across 16 niches. One flat price, no credits, no software.",
       "keywords": "b2b leads, csv, lead data, verified, buy leads, dataset, niche"
     },
     {
@@ -1287,13 +1044,13 @@ window.LEADSPITCH_SEARCH_DATA = {
     {
       "title": "Bundles",
       "url": "bundles.html",
-      "desc": "Buy multiple niche datasets together and save. Bundle pricing for 25K and 50K email packages.",
+      "desc": "Buy multiple niche datasets together and save. Bundle pricing for 25K and 50K record packages.",
       "keywords": "bundles, save, combo, package, multi-niche"
     },
     {
       "title": "FAQ",
       "url": "faq.html",
-      "desc": "Frequently asked questions about LeadsPitch datasets, subscriptions, delivery, and refunds.",
+      "desc": "Frequently asked questions about LeadsPitch datasets, delivery, and refunds.",
       "keywords": "faq, help, questions, support, answers"
     },
     {
@@ -1317,7 +1074,7 @@ window.LEADSPITCH_SEARCH_DATA = {
     {
       "title": "Refund Policy",
       "url": "refund.html",
-      "desc": "LeadsPitch refund policy for datasets and subscriptions.",
+      "desc": "LeadsPitch refund policy for datasets and purchases.",
       "keywords": "refund, money back, policy"
     }
   ],
@@ -1338,38 +1095,38 @@ window.LEADSPITCH_SEARCH_DATA = {
       "url": "faq.html"
     },
     {
-      "q": "Why does LeadsPitch offer subscriptions?",
-      "a": "Business data goes stale quickly. People change roles, companies close, and contact details age. A subscription means you get a fresh dataset on a regular schedule. If you only need data once, a one-time purchase is also available.",
+      "q": "Why buy a dataset instead of subscribing?",
+      "a": "Business data goes stale quickly. People change roles, companies close, and contact details age. A one-time dataset gives you the current records you need now, with no recurring billing. If your needs change, you can buy another dataset later.",
       "url": "faq.html"
     },
     {
-      "q": "What happens after I subscribe?",
-      "a": "You'll get access to your first dataset based on the industry you selected. Future datasets arrive automatically on your billing schedule. There's nothing else to configure.",
+      "q": "What do I actually receive?",
+      "a": "You receive a single CSV dataset for the industry and plan you choose, delivered right after checkout. There's nothing else to configure.",
       "url": "faq.html"
     },
     {
-      "q": "What happens after cancellation?",
-      "a": "Billing stops, and you won't receive further datasets after your current billing period ends. Your subscription won't renew again unless you resubscribe.",
+      "q": "Can I buy more than one industry?",
+      "a": "Yes. Buy any combination of industries. Bundle packs cover several niches together at a lower total price.",
       "url": "faq.html"
     },
     {
-      "q": "Can I upgrade or downgrade?",
-      "a": "Yes. You can change your plan at any time from your account, and the change will apply going forward.",
-      "url": "faq.html"
-    },
-    {
-      "q": "Can I subscribe to multiple industries?",
-      "a": "Yes. You can subscribe to more than one industry at the same time, or purchase one-time datasets across multiple verticals.",
+      "q": "Can I upgrade later?",
+      "a": "Yes. Buy a larger dataset at any time. Your previous purchase stays yours, and nothing renews automatically.",
       "url": "faq.html"
     },
     {
       "q": "Do unused records roll over?",
-      "a": "No. Each subscription delivers a full dataset for the industry and plan you're on. There isn't a credit balance that carries over between months.",
+      "a": "No. A dataset is a one-time delivery, so there is no credit balance and nothing to roll over. You can buy another volume whenever you need more.",
       "url": "faq.html"
     },
     {
-      "q": "How is a one-time purchase different from a subscription?",
-      "a": "A subscription delivers a new dataset every billing period. A one-time purchase delivers a single dataset. Subscriptions include automatic renewals; one-time purchases don't.",
+      "q": "Do I get updated records later?",
+      "a": "No. Each purchase is a single delivery. If you want fresher records later, buy a new dataset whenever you need one.",
+      "url": "faq.html"
+    },
+    {
+      "q": "Is this a subscription?",
+      "a": "No. Every dataset is a one-time purchase. You pay once and there is no recurring billing or automatic renewal.",
       "url": "faq.html"
     },
     {
@@ -1379,7 +1136,7 @@ window.LEADSPITCH_SEARCH_DATA = {
     },
     {
       "q": "What information is included in a dataset?",
-      "a": "Depending on the industry and plan, a dataset may include verified business email addresses, phone numbers, company name, owner or decision-maker name, job title, website, city, state, country, industry classification, company size, and LinkedIn company profile, where available. Not every field is available for every record.",
+      "a": "Depending on the industry and plan, a dataset may include verified business records with business name, phone number, owner or decision-maker name, job title, website, city, state, country, industry classification, company size, and LinkedIn company profile, where available. Not every field is available for every record.",
       "url": "faq.html"
     },
     {
@@ -1394,7 +1151,7 @@ window.LEADSPITCH_SEARCH_DATA = {
     },
     {
       "q": "What industries are available?",
-      "a": "LeadsPitch currently offers datasets across 16 industries including Healthcare, Legal, Real Estate, Ecommerce, SaaS, B2B Companies, and more. Each dataset is built specifically for its industry. See the Niches page for details on each.",
+      "a": "LeadsPitch currently offers datasets across 16 industries including Accounting and Finance, Agencies and Businesses, Automotive, Beauty and Wellness, Clinics, Construction, Dentists, Education and Training, Events and Leisure, Food and Restaurants, Home Services, Hotels and More, Lawyers and Attorneys, Logistics, Real Estate, and Travel and Hospitality. Each dataset is built specifically for its industry. See the Niches page for details on each.",
       "url": "faq.html"
     },
     {
@@ -1414,7 +1171,7 @@ window.LEADSPITCH_SEARCH_DATA = {
     },
     {
       "q": "When will I receive my dataset?",
-      "a": "Your first dataset is provided after you place your order. Subscribers receive follow-up datasets according to your plan. One-time purchases receive a single delivery. Exact timing can vary slightly.",
+      "a": "Your first dataset is provided after you place your order. You receive a single delivery for the plan you choose. Exact timing can vary slightly.",
       "url": "faq.html"
     },
     {
@@ -1423,8 +1180,8 @@ window.LEADSPITCH_SEARCH_DATA = {
       "url": "faq.html"
     },
     {
-      "q": "Are subscriptions renewed automatically?",
-      "a": "Yes. Subscriptions renew automatically at the end of each billing period unless you cancel before the renewal date. One-time purchases do not renew. Full terms are in our Terms of Service .",
+      "q": "Will I be charged again?",
+      "a": "No. Every dataset is a one-time purchase. Nothing renews automatically. Full terms are in our Terms of Service .",
       "url": "faq.html"
     },
     {
@@ -1434,7 +1191,7 @@ window.LEADSPITCH_SEARCH_DATA = {
     },
     {
       "q": "How much does LeadsPitch cost?",
-      "a": "Every option is one flat price with no credits or per-record charges. Pricing varies by industry and whether you choose a subscription or one-time purchase. See the Niches page for current rates.",
+      "a": "Every option is one flat price with no credits or per-record charges. Pricing varies by industry and dataset volume. See the Niches page for current rates.",
       "url": "faq.html"
     },
     {
@@ -1484,7 +1241,7 @@ window.LEADSPITCH_SEARCH_DATA = {
     },
     {
       "q": "What products does LeadsPitch offer?",
-      "a": "LeadsPitch is a business data platform. We currently offer subscriptions and one-time dataset purchases across 16 industries. We expect the ways we deliver business data to expand over time.",
+      "a": "LeadsPitch is a business data platform. We currently offer one-time dataset purchases across 16 industries. We expect the ways we deliver business data to expand over time.",
       "url": "faq.html"
     },
     {
@@ -1494,12 +1251,12 @@ window.LEADSPITCH_SEARCH_DATA = {
     },
     {
       "q": "Will pricing or plans change as LeadsPitch grows?",
-      "a": "Plans and pricing may evolve as we add industries or offerings. Current subscribers would be notified of any changes affecting an active subscription before they take effect, as described in our Terms of Service .",
+      "a": "Plans and pricing may evolve as we add industries or offerings. Any changes affecting a purchase already made would be communicated before they take effect, as described in our Terms of Service .",
       "url": "faq.html"
     },
     {
-      "q": "Will subscriptions always be available?",
-      "a": "Yes. Subscriptions are a core part of what LeadsPitch does. Any future products would be additional ways to access business data, not a replacement for subscriptions.",
+      "q": "Will new ways to buy data be added?",
+      "a": "Yes. Today every product is a one-time dataset purchase. Any future products would be additional ways to access business data.",
       "url": "faq.html"
     }
   ]

@@ -221,7 +221,7 @@ const bundles = [
 ];
 
 const pages = [
-  { title: "Home", url: "index.html", desc: "Buy verified B2B lead data by niche. CSV datasets with emails, phones, and websites across 16+ niches. One flat price, no credits, no software.", keywords: "b2b leads, csv, lead data, verified, buy leads, dataset, niche" },
+  { title: "Home", url: "index.html", desc: "Buy verified B2B lead data by niche. CSV datasets with business records, phones, and websites across 16 niches. One flat price, no credits, no software.", keywords: "b2b leads, csv, lead data, verified, buy leads, dataset, niche" },
   { title: "All Niches", url: "industries.html", desc: "Browse all 16 industry-specific datasets, each sourced and verified independently.", keywords: "niches, industries, directory, verticals, datasets" },
   { title: "About LeadsPitch", url: "about.html", desc: "Learn about LeadsPitch, the verified B2B lead data platform.", keywords: "about, company, who we are, team" },
   { title: "Bundles", url: "bundles.html", desc: "Buy multiple niche datasets together and save. Bundle pricing for 25K and 50K email packages.", keywords: "bundles, save, combo, package, multi-niche" },

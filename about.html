@@ -105,7 +105,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "name": "What industries does LeadsPitch cover?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "LeadsPitch currently offers datasets across 16 industries including Healthcare, Legal, Real Estate, Ecommerce, SaaS, B2B Companies, and more. Each dataset is built specifically for its industry."
+          "text": "LeadsPitch currently offers datasets across 16 industries including Accounting and Finance, Agencies and Businesses, Automotive, Beauty and Wellness, Clinics, Construction, Dentists, Education and Training, Events and Leisure, Food and Restaurants, Home Services, Hotels and More, Lawyers and Attorneys, Logistics, Real Estate, and Travel and Hospitality. Each dataset is built specifically for its industry."
         }
       },
       {
@@ -122,17 +122,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <style>
     :root {
       --bg: #ffffff;
-      --bg-elevated: #f9fafb;
+      --bg-elevated: #fafafa;
       --surface: #ffffff;
-      --surface-2: #f3f4f6;
-      --fg: #111111;
-      --muted: #374151;
-      --faint: #6b7280;
-      --border: #e5e7eb;
-      --border-soft: #f3f4f6;
-      --accent: #111111;
+      --surface-2: #f4f4f5;
+      --fg: #171717;
+      --muted: #525252;
+      --faint: #737373;
+      --border: #e4e4e7;
+      --border-soft: #f4f4f5;
+      --accent: #171717;
       --accent-soft: rgba(17, 17, 17, 0.05);
-      --accent-text: #111111;
+      --accent-text: #171717;
       --accent-green: #39FF14;
       --success: #10b981;
       --warning: #f59e0b;
@@ -148,15 +148,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
 
     [data-theme="dark"] {
-      --bg: #000000;
-      --bg-elevated: #0a0a0a;
-      --surface: #111113;
-      --surface-2: #1a1a1e;
-      --fg: #f0f0f2;
-      --muted: #a0a0a8;
-      --faint: #6b6b73;
-      --border: #222228;
-      --border-soft: #1a1a1e;
+      --bg: #141415;
+      --bg-elevated: #19191b;
+      --surface: #19191b;
+      --surface-2: #232325;
+      --fg: #ededed;
+      --muted: #a1a1a6;
+      --faint: #85858b;
+      --border: #2c2c2f;
+      --border-soft: #232325;
       --accent: #f0f0f2;
       --accent-soft: rgba(240, 240, 242, 0.08);
       --accent-text: #f0f0f2;
@@ -286,7 +286,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .nav-dropdown-toggle svg {
       width: 10px;
       height: 10px;
-      transition: transform 250ms cubic-bezier(0.34, 1.56, 0.64, 1);
+      transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     .nav-dropdown-toggle[aria-expanded="true"] svg {
       transform: rotate(180deg);
@@ -308,8 +308,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       transform: translateX(-50%) scale(0.9) translateY(-8px);
       transform-origin: top center;
       pointer-events: none;
-      transition: opacity 250ms cubic-bezier(0.34, 1.56, 0.64, 1),
-                  transform 250ms cubic-bezier(0.34, 1.56, 0.64, 1);
+      transition: opacity 250ms cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
       display: grid;
       grid-template-columns: repeat(3, 1fr);
     }
@@ -448,7 +448,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .mobile-dropdown-toggle svg {
       width: 16px;
       height: 16px;
-      transition: transform 250ms cubic-bezier(0.34, 1.56, 0.64, 1);
+      transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     .mobile-dropdown-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
     .mobile-dropdown-toggle:hover { color: var(--fg); padding-left: 0.75rem; }
@@ -458,7 +458,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       padding-left: 1rem;
       max-height: 0;
       overflow: hidden;
-      transition: max-height 350ms cubic-bezier(0.34, 1.56, 0.64, 1),
+      transition: max-height 350ms cubic-bezier(0.22, 1, 0.36, 1),
                   opacity 250ms ease;
       opacity: 0;
     }
@@ -523,7 +523,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       font-size: 0.75rem;
       font-weight: 600;
       letter-spacing: 0.08em;
-      text-transform: uppercase;
       color: var(--faint);
       margin-bottom: 1.25rem;
     }
@@ -807,7 +806,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       font-size: 0.75rem;
       font-weight: 600;
       letter-spacing: 0.06em;
-      text-transform: uppercase;
       color: var(--faint);
       padding-top: 0.25rem;
     }
@@ -861,7 +859,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .future-highlight p {
       font-family: var(--font-display);
       font-size: 1.125rem;
-      font-style: italic;
+      
       color: var(--fg);
       line-height: 1.6;
       max-width: 100%;
@@ -883,7 +881,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .faq-subtitle {
       font-size: clamp(1.1rem, 2.5vw, 1.5rem);
       font-weight: 400;
-      font-style: italic;
+      
       color: var(--faint);
       margin-bottom: clamp(2rem, 5vw, 3.5rem);
     }
@@ -971,7 +969,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .footer-brand p { color: #6b7280; font-size: var(--text-sm); line-height: 1.55; }
     .footer-grid { display: grid; gap: 2rem; grid-template-columns: repeat(2, 1fr); }
     @media (min-width: 700px) { .footer-grid { grid-template-columns: repeat(4, 1fr); } }
-    .footer-col h4 { font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #9ca3af; margin-bottom: 0.9rem; }
+    .footer-col h4 { font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.01em; color: #9ca3af; margin-bottom: 0.9rem; }
     .footer-col a { display: block; color: #6b7280; font-size: var(--text-sm); padding: 0.25rem 0; transition: color 150ms ease; }
     .footer-col a:hover { color: #0a0a0c; }
     .footer-bottom { margin-top: 2rem; padding: 1.25rem 0; border-top: 1px solid #e5e7eb; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; color: #9ca3af; font-size: var(--text-xs); }
@@ -985,18 +983,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     @media (prefers-reduced-motion: no-preference) {
       .reveal {
         opacity: 0;
-        transform: translateY(12px);
-        transition: opacity 700ms ease, transform 700ms ease;
+        transform: translateY(8px);
+        transition: opacity 400ms ease, transform 400ms ease;
       }
       .reveal.is-in { opacity: 1; transform: none; }
     }
     /* Heading fall from above — hidden by default via CSS (no JS flash) */
     h1:not(.no-heading-fall), h2:not(.no-heading-fall), h3:not(.no-heading-fall) {
-      opacity: 0; transform: translateY(-16px);
-      transition: opacity 650ms ease, transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+      opacity: 0; transform: translateY(-8px);
+      transition: opacity 400ms ease, transform 400ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     .reveal h1:not(.no-heading-fall), .reveal h2:not(.no-heading-fall), .reveal h3:not(.no-heading-fall) {
-      transition: opacity 650ms ease 120ms, transform 650ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
+      transition: opacity 400ms ease 120ms, transform 400ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
     }
     .reveal.is-in h1:not(.no-heading-fall), .reveal.is-in h2:not(.no-heading-fall), .reveal.is-in h3:not(.no-heading-fall),
     h1.is-in:not(.no-heading-fall), h2.is-in:not(.no-heading-fall), h3.is-in:not(.no-heading-fall) {
@@ -1063,7 +1061,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* Dark Theme Overrides */
     [data-theme="dark"] .site-header.is-scrolled { background: rgba(0, 0, 0, 0.86); }
     [data-theme="dark"] .nav-pill { background: var(--surface); border-color: var(--border); }
-    [data-theme="dark"] .site-footer { background: #000000; color: #d1d5db; border-color: var(--border); }
+    [data-theme="dark"] .site-footer { background: var(--bg); color: #d1d5db; border-color: var(--border); }
     [data-theme="dark"] .footer-top { border-bottom-color: var(--border); }
     [data-theme="dark"] .footer-brand .logo { color: #ffffff; }
     [data-theme="dark"] .footer-brand p { color: #9ca3af; }
@@ -1087,9 +1085,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .hero-marquee::before, .hero-marquee::after { content: ''; position: absolute; top: 0; bottom: 0; width: 60px; z-index: 2; pointer-events: none; }
     .hero-marquee::before { left: 0; background: linear-gradient(to right, var(--bg), transparent); }
     .hero-marquee::after { right: 0; background: linear-gradient(to left, var(--bg), transparent); }
-    .hero-marquee__track { display: flex; gap: 2rem; width: max-content; animation: marquee-scroll 25s linear infinite; }
+    .hero-marquee__track { display: flex; gap: 2rem; width: max-content; animation: marquee-scroll 40s linear infinite; }
     .hero-marquee:hover .hero-marquee__track { animation-play-state: paused; }
-    .hero-marquee__pill { flex-shrink: 0; font-size: 15px; font-style: italic; font-weight: 400; letter-spacing: 0.06em; color: var(--faint); text-decoration: none; white-space: nowrap; transition: color 0.2s; }
+    .hero-marquee__pill { flex-shrink: 0; font-size: 15px;  font-weight: 400; letter-spacing: 0.06em; color: var(--faint); text-decoration: none; white-space: nowrap; transition: color 0.2s; }
     .hero-marquee__pill:hover { color: var(--fg); }
     @keyframes marquee-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
     @media (prefers-reduced-motion: reduce) {
@@ -1120,22 +1118,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="nav-dropdown-menu" role="menu">
-            <a href="industries/automotive" role="menuitem">Automotive</a>
-            <a href="industries/construction" role="menuitem">Construction</a>
             <a href="industries/accounting-finance" role="menuitem">Accounting &amp; Finance</a>
-            <a href="industries/clinics" role="menuitem">Clinics &amp; Healthcare</a>
+            <a href="industries/agencies-business" role="menuitem">Agencies &amp; Businesses</a>
+            <a href="industries/automotive" role="menuitem">Automotive</a>
+            <a href="industries/beauty-wellness" role="menuitem">Beauty &amp; Wellness</a>
+            <a href="industries/clinics" role="menuitem">Clinics</a>
+            <a href="industries/construction" role="menuitem">Construction</a>
             <a href="industries/dentists" role="menuitem">Dentists</a>
             <a href="industries/education" role="menuitem">Education &amp; Training</a>
-            <a href="industries/home-services" role="menuitem">Home Services</a>
-            <a href="industries/restaurants-cafes" role="menuitem">Restaurants &amp; Cafes</a>
             <a href="industries/events-leisure" role="menuitem">Events &amp; Leisure</a>
-            <a href="industries/food-beverage" role="menuitem">Food &amp; Beverage</a>
-            <a href="industries/agencies-business" role="menuitem">Agencies &amp; Business</a>
-            <a href="industries/beauty-wellness" role="menuitem">Beauty &amp; Wellness</a>
-            <a href="industries/hotels-hospitality" role="menuitem">Hotels &amp; Hospitality</a>
-            <a href="industries/legal" role="menuitem">Legal</a>
+            <a href="industries/food-restaurants" role="menuitem">Food &amp; Restaurants</a>
+            <a href="industries/home-services" role="menuitem">Home Services</a>
+            <a href="industries/hotels-hospitality" role="menuitem">Hotels &amp; More</a>
+            <a href="industries/legal" role="menuitem">Lawyers &amp; Attorneys</a>
             <a href="industries/logistics" role="menuitem">Logistics</a>
             <a href="industries/real-estate" role="menuitem">Real Estate</a>
+            <a href="industries/travel-hospitality" role="menuitem">Travel &amp; Hospitality</a>
           </div>
         </div>
         <a href="bundles">Bundles</a>
@@ -1177,22 +1175,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <div class="mobile-dropdown-panel">
-        <a href="industries/automotive">Automotive</a>
-        <a href="industries/construction">Construction</a>
         <a href="industries/accounting-finance">Accounting &amp; Finance</a>
-        <a href="industries/clinics">Clinics &amp; Healthcare</a>
+        <a href="industries/agencies-business">Agencies &amp; Businesses</a>
+        <a href="industries/automotive">Automotive</a>
+        <a href="industries/beauty-wellness">Beauty &amp; Wellness</a>
+        <a href="industries/clinics">Clinics</a>
+        <a href="industries/construction">Construction</a>
         <a href="industries/dentists">Dentists</a>
         <a href="industries/education">Education &amp; Training</a>
-        <a href="industries/home-services">Home Services</a>
-        <a href="industries/restaurants-cafes">Restaurants &amp; Cafes</a>
         <a href="industries/events-leisure">Events &amp; Leisure</a>
-        <a href="industries/food-beverage">Food &amp; Beverage</a>
-        <a href="industries/agencies-business">Agencies &amp; Business</a>
-        <a href="industries/beauty-wellness">Beauty &amp; Wellness</a>
-        <a href="industries/hotels-hospitality">Hotels &amp; Hospitality</a>
-        <a href="industries/legal">Legal</a>
+        <a href="industries/food-restaurants">Food &amp; Restaurants</a>
+        <a href="industries/home-services">Home Services</a>
+        <a href="industries/hotels-hospitality">Hotels &amp; More</a>
+        <a href="industries/legal">Lawyers &amp; Attorneys</a>
         <a href="industries/logistics">Logistics</a>
         <a href="industries/real-estate">Real Estate</a>
+        <a href="industries/travel-hospitality">Travel &amp; Hospitality</a>
       </div>
       <a href="bundles">Bundles</a>
       <a href="faq">FAQs</a>
@@ -1240,33 +1238,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a class="hero-marquee__pill" href="industries/home-services">Home Services</a>
           <a class="hero-marquee__pill" href="industries/automotive">Automotive</a>
           <a class="hero-marquee__pill" href="industries/construction">Construction</a>
-          <a class="hero-marquee__pill" href="industries/agencies-business">Agencies &amp; Business</a>
+          <a class="hero-marquee__pill" href="industries/agencies-business">Agencies &amp; Businesses</a>
           <a class="hero-marquee__pill" href="industries/clinics">Clinics</a>
           <a class="hero-marquee__pill" href="industries/dentists">Dentists</a>
-          <a class="hero-marquee__pill" href="industries/legal">Legal</a>
+          <a class="hero-marquee__pill" href="industries/legal">Lawyers &amp; Attorneys</a>
           <a class="hero-marquee__pill" href="industries/beauty-wellness">Beauty &amp; Wellness</a>
           <a class="hero-marquee__pill" href="industries/real-estate">Real Estate</a>
           <a class="hero-marquee__pill" href="industries/accounting-finance">Accounting &amp; Finance</a>
-          <a class="hero-marquee__pill" href="industries/restaurants-cafes">Restaurants &amp; Cafes</a>
-          <a class="hero-marquee__pill" href="industries/food-beverage">Food &amp; Beverage</a>
-          <a class="hero-marquee__pill" href="industries/hotels-hospitality">Hotels &amp; Hospitality</a>
-          <a class="hero-marquee__pill" href="industries/education">Education</a>
+          <a class="hero-marquee__pill" href="industries/food-restaurants">Food &amp; Restaurants</a>
+          <a class="hero-marquee__pill" href="industries/travel-hospitality">Travel &amp; Hospitality</a>
+          <a class="hero-marquee__pill" href="industries/hotels-hospitality">Hotels &amp; More</a>
+          <a class="hero-marquee__pill" href="industries/education">Education &amp; Training</a>
           <a class="hero-marquee__pill" href="industries/logistics">Logistics</a>
           <a class="hero-marquee__pill" href="industries/events-leisure">Events &amp; Leisure</a>
           <a class="hero-marquee__pill" href="industries/home-services">Home Services</a>
           <a class="hero-marquee__pill" href="industries/automotive">Automotive</a>
           <a class="hero-marquee__pill" href="industries/construction">Construction</a>
-          <a class="hero-marquee__pill" href="industries/agencies-business">Agencies &amp; Business</a>
+          <a class="hero-marquee__pill" href="industries/agencies-business">Agencies &amp; Businesses</a>
           <a class="hero-marquee__pill" href="industries/clinics">Clinics</a>
           <a class="hero-marquee__pill" href="industries/dentists">Dentists</a>
-          <a class="hero-marquee__pill" href="industries/legal">Legal</a>
+          <a class="hero-marquee__pill" href="industries/legal">Lawyers &amp; Attorneys</a>
           <a class="hero-marquee__pill" href="industries/beauty-wellness">Beauty &amp; Wellness</a>
           <a class="hero-marquee__pill" href="industries/real-estate">Real Estate</a>
           <a class="hero-marquee__pill" href="industries/accounting-finance">Accounting &amp; Finance</a>
-          <a class="hero-marquee__pill" href="industries/restaurants-cafes">Restaurants &amp; Cafes</a>
-          <a class="hero-marquee__pill" href="industries/food-beverage">Food &amp; Beverage</a>
-          <a class="hero-marquee__pill" href="industries/hotels-hospitality">Hotels &amp; Hospitality</a>
-          <a class="hero-marquee__pill" href="industries/education">Education</a>
+          <a class="hero-marquee__pill" href="industries/food-restaurants">Food &amp; Restaurants</a>
+          <a class="hero-marquee__pill" href="industries/travel-hospitality">Travel &amp; Hospitality</a>
+          <a class="hero-marquee__pill" href="industries/hotels-hospitality">Hotels &amp; More</a>
+          <a class="hero-marquee__pill" href="industries/education">Education &amp; Training</a>
           <a class="hero-marquee__pill" href="industries/logistics">Logistics</a>
           <a class="hero-marquee__pill" href="industries/events-leisure">Events &amp; Leisure</a>
         </div>
@@ -1436,7 +1434,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <h2>We're not going to describe features that don't exist yet or promise a roadmap we haven't built.</h2>
           </div>
           <div class="future-body">
-            <p>Today, LeadsPitch's core offerings are industry datasets available through subscriptions and one-time purchases. That's where we've focused, and it's what we'd recommend judging us on right now.</p>
+            <p>Today, LeadsPitch's core offerings are industry datasets available as one-time dataset purchases. That's where we've focused, and it's what we'd recommend judging us on right now.</p>
             <p>As a business data platform, we expect the ways we deliver business data to expand over time. When something new is ready, we'll explain it plainly, the same way we've tried to explain everything else on this page.</p>
             <div class="future-highlight">
               <p>We're not trying to out-build Apollo or ZoomInfo on features. We're solving a narrower problem for people who never wanted to operate a full platform in the first place.</p>
@@ -1496,7 +1494,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </button>
             <div class="faq-a" id="faq-a5"><div class="faq-a-text">
-              LeadsPitch currently offers datasets across 16 industries including Healthcare, Legal, Real Estate, Ecommerce, SaaS, B2B Companies, and more. Each dataset is built specifically for its industry. See the <a class="link-inline" href="industries">Niches</a> page for details on each.
+              LeadsPitch currently offers datasets across 16 industries including Accounting and Finance, Agencies and Businesses, Automotive, Beauty and Wellness, Clinics, Construction, Dentists, Education and Training, Events and Leisure, Food and Restaurants, Home Services, Hotels and More, Lawyers and Attorneys, Logistics, Real Estate, and Travel and Hospitality. Each dataset is built specifically for its industry. See the <a class="link-inline" href="industries">Niches</a> page for details on each.
             </div></div>
           </div>
           <div class="faq-item">

@@ -9,440 +9,1453 @@ const path = require('path');
 
 const industries = [
   {
-    slug: "automotive",
-    name: "Automotive",
-    metaDesc: "Leads Pitch verified automotive business data — dealerships, repair shops, parts suppliers, and automotive service providers.",
-    heroSub: "Dealerships, repair shops, parts suppliers, and automotive businesses. Verified business data for sales intelligence.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "27K", price: "$27.98", member: "$16.79", planId: "plan_Cu3F9t93BukgK", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "105K", price: "$49.98", member: "$29.99", planId: "plan_hR7mjOUxc8F6t", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "180K", price: "$79.98", member: "$47.99", planId: "plan_pBDfqlXAXsXdo", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "375K", price: "$135.98", member: "$81.59", planId: "plan_hu9ZU6e0UECtq", badge: "High Volume" },
-      { plan: "Scale", emails: "200K", leads: "650K", price: "$199.98", member: "$119.99", planId: "plan_cym5Kt7UNLrPl", badge: "Massive Volume" },
-      { plan: "Enterprise", emails: "300K", leads: "1.15M+", price: "$279.98", member: "$167.99", planId: "plan_aEJf73xKt4igl", badge: "Complete Database" }
+    "slug": "accounting-finance",
+    "name": "Accounting & Finance",
+    "metaDesc": "Leads Pitch verified accounting business data — CPAs, bookkeepers, financial advisors, and accounting firms.",
+    "heroSub": "CPAs, bookkeepers, financial advisors, and accounting firms. Verified business data for sales intelligence.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_AqbzOBOZN2rwX",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_wJ4JQ9Sjm8afO",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "75K+",
+        "price": "$219.99",
+        "planId": "plan_Tz2HUHSl6TWlA",
+        "badge": "Best Value"
+      }
     ],
-    faqs: [
-      { q: "What types of automotive businesses are included?", a: "The dataset covers dealerships, auto repair shops, parts suppliers, body shops, car washes, and other automotive service businesses." },
-      { q: "Can I filter by business type?", a: "Contact us for custom datasets filtered by dealership, repair shop, parts supplier, or other types." },
-      { q: "Is this data for US businesses only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the automotive data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of accounting businesses are included?",
+        "a": "The dataset covers CPA firms, bookkeeping services, financial advisors, tax preparation firms, and other accounting and finance businesses."
+      },
+      {
+        "q": "Can I filter by accounting specialty?",
+        "a": "Contact us for custom datasets filtered by firm type, specialty, client size, or geography."
+      },
+      {
+        "q": "Is this data for US businesses only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the accounting data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["construction", "accounting-finance", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["trades-services", "local-business", "ultimate-local", "all-industry"]
+    "related": [
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "professional-services",
+      "premium-high-ticket",
+      "all-industry"
+    ]
   },
   {
-    slug: "construction",
-    name: "Construction",
-    metaDesc: "Leads Pitch verified construction business data — general contractors, builders, subcontractors, and construction companies.",
-    heroSub: "General contractors, builders, subcontractors, and construction companies. Verified business data for sales intelligence.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "26K", price: "$25.98", member: "$15.59", planId: "plan_4016VESqCmBfG", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "105K", price: "$45.98", member: "$27.59", planId: "plan_W8waYmfC8Dk5h", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "175K", price: "$75.98", member: "$45.59", planId: "plan_RTk0RLBUBJ2mE", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "360K", price: "$129.98", member: "$77.99", planId: "plan_GmPSYV2Oetev6", badge: "High Volume" },
-      { plan: "Scale", emails: "200K", leads: "760K", price: "$199.98", member: "$119.99", planId: "plan_SORdfInzkB3Qt", badge: "Enterprise Ready" },
-      { plan: "Enterprise", emails: "350K", leads: "1.3M+", price: "$279.98", member: "$167.99", planId: "plan_S8REQ5hVMCoxT", badge: "Complete Database" }
+    "slug": "agencies-business",
+    "name": "Agencies & Businesses",
+    "metaDesc": "Leads Pitch verified agency and business services data — agencies, consulting firms, and B2B service providers.",
+    "heroSub": "Agencies, consulting firms, IT services, and B2B service providers. Verified business records for outreach and partnerships.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_hN7BMKr4ZzLwF",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_DUc5gDvyexo1x",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "50K",
+        "price": "$149.99",
+        "planId": "plan_phzr68hYX1TpE",
+        "badge": "Best Value"
+      },
+      {
+        "plan": "Business",
+        "vol": "130K+",
+        "price": "$249.99",
+        "planId": "plan_HZaJ7NdUPOThL",
+        "badge": "Complete Database"
+      }
     ],
-    faqs: [
-      { q: "What types of construction companies are included?", a: "The dataset covers general contractors, home builders, subcontractors, specialty trades, and construction management firms." },
-      { q: "Can I filter by trade or project type?", a: "Contact us for custom datasets filtered by trade, project type, or geography." },
-      { q: "Is this data for licensed contractors only?", a: "The dataset includes businesses in the construction industry. License verification is not included." },
-      { q: "How current is the construction data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of agencies are included?",
+        "a": "The dataset covers business services agencies, consulting firms, consulting companies, IT service providers, and other B2B service businesses."
+      },
+      {
+        "q": "Can I filter by agency specialty?",
+        "a": "Contact us for custom datasets filtered by agency type, size, or geography."
+      },
+      {
+        "q": "Is this data for US agencies only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the agency data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "accounting-finance", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["real-estate-property", "trades-services", "ultimate-local", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "professional-services",
+      "ecommerce-growth",
+      "all-industry"
+    ]
   },
   {
-    slug: "accounting-finance",
-    name: "Accounting & Finance",
-    metaDesc: "Leads Pitch verified accounting business data — CPAs, bookkeepers, financial advisors, and accounting firms.",
-    heroSub: "CPAs, bookkeepers, financial advisors, and accounting firms. Verified business data for sales intelligence.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "23K", price: "$23.98", member: "$14.39", planId: "plan_Kl8EV5U6fxGXN", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "82K", price: "$39.98", member: "$23.99", planId: "plan_FZIXCJHW8E0Cz", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "135K", price: "$65.98", member: "$39.59", planId: "plan_XeaKRTtwCqHZc", badge: "Best Value" },
-      { plan: "Business", emails: "65K", leads: "185K", price: "$99.98", member: "$59.99", planId: "plan_HUtmdH3lzvGnn", badge: "Complete Database" }
+    "slug": "automotive",
+    "name": "Automotive",
+    "metaDesc": "Leads Pitch verified automotive business data — dealerships, repair shops, parts suppliers, and automotive service providers.",
+    "heroSub": "Dealerships, repair shops, parts suppliers, and automotive businesses. Verified business data for sales intelligence.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_HaXAQ8e2ndgAA",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_Rey8Fc0HBY13T",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "50K",
+        "price": "$149.99",
+        "planId": "plan_phNPY0BU00eHj",
+        "badge": "Best Value"
+      },
+      {
+        "plan": "Business",
+        "vol": "155K+",
+        "price": "$279.99",
+        "planId": "plan_3AKUCd9S8SSfn",
+        "badge": "Complete Database"
+      }
     ],
-    faqs: [
-      { q: "What types of accounting businesses are included?", a: "The dataset covers CPA firms, bookkeeping services, financial advisors, tax preparation firms, and other accounting and finance businesses." },
-      { q: "Can I filter by accounting specialty?", a: "Contact us for custom datasets filtered by firm type, specialty, client size, or geography." },
-      { q: "Is this data for US businesses only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the accounting data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of automotive businesses are included?",
+        "a": "The dataset covers dealerships, auto repair shops, parts suppliers, body shops, car washes, and other automotive service businesses."
+      },
+      {
+        "q": "Can I filter by business type?",
+        "a": "Contact us for custom datasets filtered by dealership, repair shop, parts supplier, or other types."
+      },
+      {
+        "q": "Is this data for US businesses only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the automotive data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["professional-services", "premium-high-ticket", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "trades-services",
+      "local-business",
+      "ultimate-local",
+      "all-industry"
+    ]
   },
   {
-    slug: "clinics",
-    name: "Clinics",
-    metaDesc: "Leads Pitch verified healthcare business data — practices, clinics, hospitals, and medical providers.",
-    heroSub: "Practices, clinics, hospitals, and healthcare providers. Niche-specific contact data for outreach and partnerships.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "26.4K", price: "$23.98", member: "$14.39", planId: "plan_UyqaxhhOeZJbG", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "90K", price: "$39.98", member: "$23.99", planId: "plan_ND7Ee33dJFeHu", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "130.7K", price: "$69.98", member: "$41.99", planId: "plan_9EReD9jkX2RbA", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "307.8K", price: "$119.98", member: "$71.99", planId: "plan_cPJy4Q4EsCW8p", badge: "High Volume" }
+    "slug": "beauty-wellness",
+    "name": "Beauty & Wellness",
+    "metaDesc": "Leads Pitch verified beauty and wellness business data — salons, spas, clinics, and wellness providers.",
+    "heroSub": "Salons, spas, wellness centers, and beauty businesses. Verified business data for sales intelligence.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_aVYQNgC3dJ93q",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_se4RZZzN1UXj4",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "50K",
+        "price": "$149.99",
+        "planId": "plan_KYMajq3eWN0uy",
+        "badge": "Best Value"
+      },
+      {
+        "plan": "Business",
+        "vol": "170K+",
+        "price": "$299.99",
+        "planId": "plan_yqDk0javq6MyQ",
+        "badge": "Complete Database"
+      }
     ],
-    faqs: [
-      { q: "What types of healthcare practices are included?", a: "The dataset covers medical practices, clinics, hospitals, specialty care providers, urgent care centers, and other healthcare facilities." },
-      { q: "Can I filter by medical specialty?", a: "Contact us for custom datasets filtered by practice type, specialty, facility size, or geography." },
-      { q: "Is this data for US practices only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the healthcare data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of beauty and wellness businesses are included?",
+        "a": "The dataset covers hair salons, nail salons, spas, day spas, med spas, wellness centers, and other beauty and wellness service providers."
+      },
+      {
+        "q": "Can I filter by service type?",
+        "a": "Contact us for custom datasets filtered by business type, services offered, or geography."
+      },
+      {
+        "q": "Is this data for US businesses only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the beauty & wellness data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["healthcare-wellness", "premium-high-ticket", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "starter-duo",
+      "healthcare-wellness",
+      "local-business",
+      "ultimate-local",
+      "all-industry"
+    ]
   },
   {
-    slug: "dentists",
-    name: "Dentists",
-    metaDesc: "Leads Pitch verified dental business data — dental practices, orthodontists, oral surgeons, and dental labs.",
-    heroSub: "Dental practices, orthodontists, oral surgeons, and dental labs. Verified contacts for outreach and partnerships.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "28K", price: "$25.98", member: "$15.59", planId: "plan_ujCgorFTIT12O", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "95K", price: "$45.98", member: "$27.59", planId: "plan_nnOkSiUmcaj1B", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "145K", price: "$75.98", member: "$45.59", planId: "plan_8vGKTKyWnI3KP", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "330K", price: "$129.98", member: "$77.99", planId: "plan_0YBRcmjccogXz", badge: "High Volume" }
+    "slug": "clinics",
+    "name": "Clinics",
+    "metaDesc": "Leads Pitch verified healthcare business data — practices, clinics, hospitals, and medical providers.",
+    "heroSub": "Practices, clinics, hospitals, and healthcare providers. Niche-specific contact data for outreach and partnerships.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_OGbvHoPDk779P",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_TgPzrmf6C4bNH",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "50K",
+        "price": "$149.99",
+        "planId": "plan_XWmFEDmRGsywp",
+        "badge": "Best Value"
+      },
+      {
+        "plan": "Business",
+        "vol": "86K+",
+        "price": "$219.99",
+        "planId": "plan_EXh4pDegU27oL",
+        "badge": "Complete Database"
+      }
     ],
-    faqs: [
-      { q: "What types of dental practices are included?", a: "The dataset covers general dentistry practices, orthodontists, oral surgeons, pediatric dentists, dental labs, and other dental providers." },
-      { q: "Can I filter by dental specialty?", a: "Contact us for custom datasets filtered by practice type, specialty, or geography." },
-      { q: "Is this data for US practices only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the dental data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of healthcare practices are included?",
+        "a": "The dataset covers medical practices, clinics, hospitals, specialty care providers, urgent care centers, and other healthcare facilities."
+      },
+      {
+        "q": "Can I filter by medical specialty?",
+        "a": "Contact us for custom datasets filtered by practice type, specialty, facility size, or geography."
+      },
+      {
+        "q": "Is this data for US practices only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the healthcare data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["healthcare-wellness", "premium-high-ticket", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "healthcare-wellness",
+      "premium-high-ticket",
+      "all-industry"
+    ]
   },
   {
-    slug: "education",
-    name: "Education & Training",
-    metaDesc: "Leads Pitch verified education business data — schools, universities, training centers, and education providers.",
-    heroSub: "Schools, universities, training centers, and education providers. Niche-specific contact data for outreach.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "25K", price: "$23.98", member: "$14.39", planId: "plan_kMjdnOSXKhGqD", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "95K", price: "$43.98", member: "$26.39", planId: "plan_V6HKj416jPjel", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "155K", price: "$71.98", member: "$43.19", planId: "plan_ErkQqGSiYMD2a", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "330K", price: "$123.98", member: "$74.39", planId: "plan_0vE0wYXnJGXME", badge: "High Volume" },
-      { plan: "Enterprise", emails: "175K", leads: "590K+", price: "$189.98", member: "$113.99", planId: "plan_o0gy4HHXJvW8s", badge: "Complete Database" }
+    "slug": "construction",
+    "name": "Construction",
+    "metaDesc": "Leads Pitch verified construction business data — general contractors, builders, subcontractors, and construction companies.",
+    "heroSub": "General contractors, builders, subcontractors, and construction companies. Verified business data for sales intelligence.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_GGtHlcfsf4PmQ",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_xhxE20lLv4xf3",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "50K",
+        "price": "$149.99",
+        "planId": "plan_VdKNZuqdExKDz",
+        "badge": "Best Value"
+      },
+      {
+        "plan": "Business",
+        "vol": "180K+",
+        "price": "$299.99",
+        "planId": "plan_MciwXID8j08rZ",
+        "badge": "Complete Database"
+      }
     ],
-    faqs: [
-      { q: "What types of education institutions are included?", a: "The dataset covers schools, universities, training centers, tutoring services, online education providers, and other education businesses." },
-      { q: "Can I filter by institution type?", a: "Contact us for custom datasets filtered by institution type, size, level, or geography." },
-      { q: "Is this data for US institutions only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the education data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of construction companies are included?",
+        "a": "The dataset covers general contractors, home builders, subcontractors, specialty trades, and construction management firms."
+      },
+      {
+        "q": "Can I filter by trade or project type?",
+        "a": "Contact us for custom datasets filtered by trade, project type, or geography."
+      },
+      {
+        "q": "Is this data for licensed contractors only?",
+        "a": "The dataset includes businesses in the construction industry. License verification is not included."
+      },
+      {
+        "q": "How current is the construction data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["ecommerce-growth", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "real-estate-property",
+      "trades-services",
+      "ultimate-local",
+      "all-industry"
+    ]
   },
   {
-    slug: "home-services",
-    name: "Home Services",
-    metaDesc: "Leads Pitch verified home services business data — plumbers, electricians, HVAC, landscapers, and home improvement pros.",
-    heroSub: "Plumbers, electricians, HVAC, landscapers, and home improvement pros. Verified contacts for B2B outreach.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "26K", price: "$25.98", member: "$15.59", planId: "plan_rYOE7Pa1IwtEX", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "100K", price: "$45.98", member: "$27.59", planId: "plan_fNNqudcMlAfUS", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "170K", price: "$75.98", member: "$45.59", planId: "plan_VK3Mh1DEZaAJh", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "350K", price: "$129.98", member: "$77.99", planId: "plan_29buO0Nuxi5AY", badge: "High Volume" },
-      { plan: "Scale", emails: "200K", leads: "700K", price: "$199.98", member: "$119.99", planId: "plan_u7qkytrQyD4O3", badge: "Massive Volume" },
-      { plan: "Enterprise", emails: "300K", leads: "1.05M", price: "$259.98", member: "$155.99", planId: "plan_cSbkrBP0VNNfm", badge: "Enterprise Ready" },
-      { plan: "Complete Database", emails: "430K+", leads: "1.5M+", price: "$319.98", member: "$191.99", planId: "plan_FvQ4t6j8p9bxl", badge: "Complete Database" }
+    "slug": "dentists",
+    "name": "Dentists",
+    "metaDesc": "Leads Pitch verified dental business data — dental practices, orthodontists, oral surgeons, and dental labs.",
+    "heroSub": "Dental practices, orthodontists, oral surgeons, and dental labs. Verified business records for outreach and partnerships.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_oRF3P9F6fCVwu",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_w6nDJkPXPaaYe",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "76K+",
+        "price": "$219.99",
+        "planId": "plan_sMsfZcAFKMTrr",
+        "badge": "Best Value"
+      }
     ],
-    faqs: [
-      { q: "What types of home service businesses are included?", a: "The dataset covers plumbers, electricians, HVAC contractors, landscapers, roofers, painters, and other home improvement professionals." },
-      { q: "Can I filter by trade or service type?", a: "Contact us for custom datasets filtered by trade, service area, or geography." },
-      { q: "Is this data for US businesses only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the home services data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of dental practices are included?",
+        "a": "The dataset covers general dentistry practices, orthodontists, oral surgeons, pediatric dentists, dental labs, and other dental providers."
+      },
+      {
+        "q": "Can I filter by dental specialty?",
+        "a": "Contact us for custom datasets filtered by practice type, specialty, or geography."
+      },
+      {
+        "q": "Is this data for US practices only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the dental data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "education", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["starter-duo", "real-estate-property", "trades-services", "local-business", "ultimate-local", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "healthcare-wellness",
+      "premium-high-ticket",
+      "all-industry"
+    ]
   },
   {
-    slug: "restaurants-cafes",
-    name: "Restaurants & Cafes",
-    metaDesc: "Leads Pitch verified restaurant and cafe business data — restaurants, cafes, coffee shops, bakeries, and food service businesses.",
-    heroSub: "Restaurants, cafes, coffee shops, bakeries, and food service businesses. Niche-specific contact data for outreach and partnerships.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "28K", price: "$27.98", member: "$16.79", planId: "plan_mMF0oShgEGSQ8", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "100K", price: "$49.98", member: "$29.99", planId: "plan_KUWsYxK9okQIJ", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "170K", price: "$69.98", member: "$41.99", planId: "plan_fG1BGh7hVvOzP", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "360K", price: "$129.98", member: "$77.99", planId: "plan_luUtDGUArZ6PD", badge: "High Volume" },
-      { plan: "Enterprise", emails: "200K", leads: "760K+", price: "$199.98", member: "$119.99", planId: "plan_ocxXLHcwhISGX", badge: "Complete Database" }
+    "slug": "education",
+    "name": "Education & Training",
+    "metaDesc": "Leads Pitch verified education business data — schools, universities, training centers, and education providers.",
+    "heroSub": "Schools, universities, training centers, and education providers. Niche-specific contact data for outreach.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_31iqAyua44aoC",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_F1fHIKyXDfP4Q",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "140K+",
+        "price": "$269.99",
+        "planId": "plan_xuXA8mYkiEHTO",
+        "badge": "Best Value"
+      }
     ],
-    faqs: [
-      { q: "What types of restaurants are included?", a: "The dataset covers full-service restaurants, fast casual, cafes, coffee shops, bakeries, food trucks, and other food service businesses." },
-      { q: "Can I filter by cuisine or restaurant size?", a: "Contact us for custom datasets filtered by cuisine, seating capacity, or geography." },
-      { q: "Is this data for US businesses only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the restaurant data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of education institutions are included?",
+        "a": "The dataset covers schools, universities, training centers, tutoring services, online education providers, and other education businesses."
+      },
+      {
+        "q": "Can I filter by institution type?",
+        "a": "Contact us for custom datasets filtered by institution type, size, level, or geography."
+      },
+      {
+        "q": "Is this data for US institutions only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the education data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "education", "home-services", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["hospitality-leisure", "local-business", "ultimate-local", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "ecommerce-growth",
+      "all-industry"
+    ]
   },
   {
-    slug: "events-leisure",
-    name: "Events & Leisure",
-    metaDesc: "Leads Pitch verified events and leisure business data — event venues, planners, entertainment, and recreation providers.",
-    heroSub: "Event venues, planners, entertainment companies, and recreation businesses. Verified contact data for partnerships.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "26K", price: "$25.98", member: "$15.59", planId: "plan_rQGK7oEwVAUY1", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "95K", price: "$45.98", member: "$27.59", planId: "plan_Jsdjhlr4EoV0n", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "155K", price: "$75.98", member: "$45.59", planId: "plan_Ol8Q9Ons3d3bH", badge: "Best Value" },
-      { plan: "Business", emails: "110K", leads: "330K", price: "$125.98", member: "$75.59", planId: "plan_SALSxQPpqpXEZ", badge: "High Volume" }
+    "slug": "events-leisure",
+    "name": "Events & Leisure",
+    "metaDesc": "Leads Pitch verified events and leisure business data — event venues, planners, entertainment, and recreation providers.",
+    "heroSub": "Event venues, planners, entertainment companies, and recreation businesses. Verified contact data for partnerships.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_ti3xO4hX2v760",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_ls2uFYhvAQP5k",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "125K+",
+        "price": "$249.99",
+        "planId": "plan_eLX1aGpBbNCZZ",
+        "badge": "Best Value"
+      }
     ],
-    faqs: [
-      { q: "What types of events businesses are included?", a: "The dataset covers event venues, event planners, entertainment companies, recreation facilities, and leisure businesses." },
-      { q: "Can I filter by venue type or event size?", a: "Contact us for custom datasets filtered by venue type, event capacity, or geography." },
-      { q: "Is this data for US businesses only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the events data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of events businesses are included?",
+        "a": "The dataset covers event venues, event planners, entertainment companies, recreation facilities, and leisure businesses."
+      },
+      {
+        "q": "Can I filter by venue type or event size?",
+        "a": "Contact us for custom datasets filtered by venue type, event capacity, or geography."
+      },
+      {
+        "q": "Is this data for US businesses only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the events data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["hospitality-leisure", "local-business", "ultimate-local", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "hospitality-leisure",
+      "local-business",
+      "ultimate-local",
+      "all-industry"
+    ]
   },
   {
-    slug: "food-beverage",
-    name: "Food & Beverage Suppliers",
-    metaDesc: "Leads Pitch verified food and beverage supplier business data — distributors, manufacturers, and suppliers.",
-    heroSub: "Food distributors, beverage suppliers, manufacturers, and wholesale businesses. Verified business data for sales intelligence.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "26K", price: "$27.98", member: "$16.79", planId: "plan_lFpGgxKnvWr8b", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "95K", price: "$49.98", member: "$29.99", planId: "plan_ndKq3UlhuOB6M", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "165K", price: "$79.98", member: "$47.99", planId: "plan_jwlcTHlCbwphB", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "340K", price: "$135.98", member: "$81.59", planId: "plan_1sCGEBxSkFqZ3", badge: "High Volume" },
-      { plan: "Enterprise", emails: "170K", leads: "620K+", price: "$219.98", member: "$131.99", planId: "plan_ZnHpu2j2usvzX", badge: "Complete Database" }
+    "slug": "food-restaurants",
+    "name": "Food & Restaurants",
+    "metaDesc": "Leads Pitch verified food and restaurant business data — restaurants, cafes, bars, and food & beverage suppliers.",
+    "heroSub": "Restaurants, cafes, bars, and food & beverage suppliers. Niche-specific business records for outreach and partnerships.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_SkchPMkis9L7x",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_eBLPwJFcg9PLi",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "50K",
+        "price": "$149.99",
+        "planId": "plan_dQbTMw6L6M2L3",
+        "badge": "Best Value"
+      },
+      {
+        "plan": "Business",
+        "vol": "100K",
+        "price": "$249.99",
+        "planId": "plan_G31xS4yEGWg8j",
+        "badge": "Complete Database"
+      }
     ],
-    faqs: [
-      { q: "What types of food and beverage businesses are included?", a: "The dataset covers food distributors, beverage suppliers, manufacturers, wholesalers, and other F&B supply chain businesses." },
-      { q: "Can I filter by product category?", a: "Contact us for custom datasets filtered by product type, distribution area, or geography." },
-      { q: "Is this data for US businesses only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the F&B data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of food and restaurant businesses are included?",
+        "a": "The dataset covers full-service restaurants, fast casual, cafes, coffee shops, bakeries, food trucks, distributors, beverage suppliers, manufacturers, and wholesalers."
+      },
+      {
+        "q": "Can I filter by cuisine, product category, or business size?",
+        "a": "Contact us for custom datasets filtered by cuisine, product type, seating capacity, distribution area, or geography."
+      },
+      {
+        "q": "Is this data for US businesses only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["hospitality-leisure", "local-business", "ultimate-local", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "hospitality-leisure",
+      "local-business",
+      "ultimate-local",
+      "all-industry"
+    ]
   },
   {
-    slug: "agencies-business",
-    name: "Agencies & Business Services",
-    metaDesc: "Leads Pitch verified agency and business services data — business services agencies, consulting firms, and B2B service providers.",
-    heroSub: "business services agencies, consulting firms, IT services, and B2B service providers. Verified contact data for partnerships.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "26K", price: "$25.98", member: "$15.59", planId: "plan_nAfRyWgBLPUGR", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "100K", price: "$47.98", member: "$28.79", planId: "plan_7lQdttPlCVPjT", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "170K", price: "$77.98", member: "$46.79", planId: "plan_3sP56E6iEeyrP", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "350K", price: "$129.98", member: "$77.99", planId: "plan_LDvgfXk9GIy3U", badge: "High Volume" },
-      { plan: "Enterprise", emails: "300K", leads: "1.05M+", price: "$269.98", member: "$161.99", planId: "plan_CkJzlt32zgUCU", badge: "Complete Database" }
+    "slug": "home-services",
+    "name": "Home Services",
+    "metaDesc": "Leads Pitch verified home services business data — plumbers, electricians, HVAC, landscapers, and home improvement pros.",
+    "heroSub": "Plumbers, electricians, HVAC, landscapers, and home improvement pros. Verified business records for B2B outreach.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_1fHEr0oY9MN3U",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_ZoET90ujRv9w3",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "50K",
+        "price": "$149.99",
+        "planId": "plan_AeenF39N4XZ61",
+        "badge": "Best Value"
+      },
+      {
+        "plan": "Business",
+        "vol": "175K+",
+        "price": "$299.99",
+        "planId": "plan_zoiDt0tYDfTjl",
+        "badge": "Complete Database"
+      }
     ],
-    faqs: [
-      { q: "What types of agencies are included?", a: "The dataset covers business services agencies, consulting firms, consulting companies, IT service providers, and other B2B service businesses." },
-      { q: "Can I filter by agency specialty?", a: "Contact us for custom datasets filtered by agency type, size, or geography." },
-      { q: "Is this data for US agencies only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the agency data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of home service businesses are included?",
+        "a": "The dataset covers plumbers, electricians, HVAC contractors, landscapers, roofers, painters, and other home improvement professionals."
+      },
+      {
+        "q": "Can I filter by trade or service type?",
+        "a": "Contact us for custom datasets filtered by trade, service area, or geography."
+      },
+      {
+        "q": "Is this data for US businesses only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the home services data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "beauty-wellness", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["professional-services", "ecommerce-growth", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "starter-duo",
+      "real-estate-property",
+      "trades-services",
+      "local-business",
+      "ultimate-local",
+      "all-industry"
+    ]
   },
   {
-    slug: "beauty-wellness",
-    name: "Beauty & Wellness",
-    metaDesc: "Leads Pitch verified beauty and wellness business data — salons, spas, clinics, and wellness providers.",
-    heroSub: "Salons, spas, wellness centers, and beauty businesses. Verified business data for sales intelligence.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "24K", price: "$23.98", member: "$14.39", planId: "plan_hmiPPHfCuoFES", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "90K", price: "$43.98", member: "$26.39", planId: "plan_fRYKIPQCp1y7B", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "150K", price: "$71.98", member: "$43.19", planId: "plan_gvnuFaCL4KARR", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "320K", price: "$123.98", member: "$74.39", planId: "plan_QJBO3labbblD0", badge: "High Volume" },
-      { plan: "Enterprise", emails: "200K", leads: "680K+", price: "$189.98", member: "$113.99", planId: "plan_bUc6UHgQA9TBT", badge: "Complete Database" }
+    "slug": "hotels-hospitality",
+    "name": "Hotels & More",
+    "metaDesc": "Leads Pitch verified hotel and hospitality business data — hotels, resorts, B&Bs, and hospitality providers.",
+    "heroSub": "Hotels, resorts, bed & breakfasts, and hospitality businesses. Verified business data for sales intelligence.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_nunSELCkQBTtx",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_umOzOLdLFhyvC",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "65K+",
+        "price": "$199.99",
+        "planId": "plan_KCrK0qCN702z1",
+        "badge": "Best Value"
+      }
     ],
-    faqs: [
-      { q: "What types of beauty and wellness businesses are included?", a: "The dataset covers hair salons, nail salons, spas, day spas, med spas, wellness centers, and other beauty and wellness service providers." },
-      { q: "Can I filter by service type?", a: "Contact us for custom datasets filtered by business type, services offered, or geography." },
-      { q: "Is this data for US businesses only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the beauty & wellness data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of hospitality businesses are included?",
+        "a": "The dataset covers hotels, resorts, bed & breakfasts, inns, motels, and other hospitality providers."
+      },
+      {
+        "q": "Can I filter by property type or size?",
+        "a": "Contact us for custom datasets filtered by property type, room count, or geography."
+      },
+      {
+        "q": "Is this data for US businesses only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the hospitality data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "hotels-hospitality", "legal", "logistics", "real-estate"],
-    bundles: ["starter-duo", "healthcare-wellness", "local-business", "ultimate-local", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "legal",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "hospitality-leisure",
+      "ultimate-local",
+      "all-industry"
+    ]
   },
   {
-    slug: "hotels-hospitality",
-    name: "Hotels & Hospitality",
-    metaDesc: "Leads Pitch verified hotel and hospitality business data — hotels, resorts, B&Bs, and hospitality providers.",
-    heroSub: "Hotels, resorts, bed & breakfasts, and hospitality businesses. Verified business data for sales intelligence.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "25K", price: "$31.98", member: "$19.19", planId: "plan_RNOO9E7FfPV3d", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "90K", price: "$55.98", member: "$33.59", planId: "plan_etAl1Y5sjlREF", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "155K", price: "$89.98", member: "$53.99", planId: "plan_6ALX0u0p5tZ1H", badge: "Best Value" },
-      { plan: "Business", emails: "75K", leads: "250K", price: "$139.98", member: "$83.99", planId: "plan_yoU0XHohrynoD", badge: "Complete Database" }
+    "slug": "legal",
+    "name": "Lawyers & Attorneys",
+    "metaDesc": "Leads Pitch verified legal niche business data — law firms, attorneys, and legal practices.",
+    "heroSub": "Law firms, solo practitioners, and legal service providers. Verified contact data for business development and partnerships.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_0rcOamtsXlR8o",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_lCNBBo1GEI8QD",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "50K",
+        "price": "$149.99",
+        "planId": "plan_UiHU9afbhI8eI",
+        "badge": "Best Value"
+      }
     ],
-    faqs: [
-      { q: "What types of hospitality businesses are included?", a: "The dataset covers hotels, resorts, bed & breakfasts, inns, motels, and other hospitality providers." },
-      { q: "Can I filter by property type or size?", a: "Contact us for custom datasets filtered by property type, room count, or geography." },
-      { q: "Is this data for US businesses only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the hospitality data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of legal practices are included?",
+        "a": "The dataset covers law firms of all sizes, solo practitioners, corporate legal departments, and legal service providers."
+      },
+      {
+        "q": "Can I filter by practice area?",
+        "a": "Contact us for custom datasets filtered by practice area, firm size, or geography."
+      },
+      {
+        "q": "Is this data compliant with legal advertising rules?",
+        "a": "We provide publicly available business contact information. Review your jurisdiction's advertising rules before starting outreach."
+      },
+      {
+        "q": "How often is the legal dataset updated?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "legal", "logistics", "real-estate"],
-    bundles: ["hospitality-leisure", "ultimate-local", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "logistics",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "professional-services",
+      "premium-high-ticket",
+      "all-industry"
+    ]
   },
   {
-    slug: "legal",
-    name: "Legal",
-    metaDesc: "Leads Pitch verified legal niche business data — law firms, attorneys, and legal practices.",
-    heroSub: "Law firms, solo practitioners, and legal service providers. Verified contact data for business development and partnerships.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "24K", price: "$27.98", member: "$16.79", planId: "plan_blFovqQUkQlgO", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "90K", price: "$41.98", member: "$25.19", planId: "plan_axHYteeaF6X31", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "145K", price: "$69.98", member: "$41.99", planId: "plan_9PQiFOoZGAMHI", badge: "Best Value" },
-      { plan: "Business", emails: "100K", leads: "300K", price: "$119.98", member: "$71.99", planId: "plan_0crzreWdanZmf", badge: "High Volume" },
-      { plan: "Enterprise", emails: "300K", leads: "900K+", price: "$259.98", member: "$155.99", planId: "plan_SHLvXWJZcuRKQ", badge: "Complete Database" }
+    "slug": "logistics",
+    "name": "Logistics",
+    "metaDesc": "Leads Pitch verified logistics and transportation business data — freight, trucking, warehousing, and supply chain companies.",
+    "heroSub": "Freight companies, trucking firms, warehouses, and supply chain businesses. Verified contact data for partnerships.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_StiMda6skqJCY",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_DoeTrUa3Qiuy2",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "50K",
+        "price": "$149.99",
+        "planId": "plan_YEcX556CxBxqR",
+        "badge": "Best Value"
+      },
+      {
+        "plan": "Business",
+        "vol": "58K",
+        "price": "$169.99",
+        "planId": "plan_ECAKq7nglqoWc",
+        "badge": "Complete Database"
+      }
     ],
-    faqs: [
-      { q: "What types of legal practices are included?", a: "The dataset covers law firms of all sizes, solo practitioners, corporate legal departments, and legal service providers." },
-      { q: "Can I filter by practice area?", a: "Contact us for custom datasets filtered by practice area, firm size, or geography." },
-      { q: "Is this data compliant with legal advertising rules?", a: "We provide publicly available business contact information. Review your jurisdiction's advertising rules before starting outreach." },
-      { q: "How often is the legal dataset updated?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of logistics companies are included?",
+        "a": "The dataset covers freight carriers, trucking companies, warehousing, 3PL providers, last-mile delivery, and supply chain businesses."
+      },
+      {
+        "q": "Can I filter by fleet size or equipment type?",
+        "a": "Contact us for custom datasets with fleet size, equipment type, or other specific filters."
+      },
+      {
+        "q": "Is this data for US companies only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the logistics data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "logistics", "real-estate"],
-    bundles: ["professional-services", "premium-high-ticket", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "real-estate",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "ecommerce-growth",
+      "trades-services",
+      "all-industry"
+    ]
   },
   {
-    slug: "logistics",
-    name: "Logistics & Transportation",
-    metaDesc: "Leads Pitch verified logistics and transportation business data — freight, trucking, warehousing, and supply chain companies.",
-    heroSub: "Freight companies, trucking firms, warehouses, and supply chain businesses. Verified contact data for partnerships.",
-    oneTime: [
-      { plan: "Starter", emails: "5K", leads: "24K", price: "$23.98", member: "$14.39", planId: "plan_KnDso3aEfemUP", badge: "Entry Plan" },
-      { plan: "Growth", emails: "25K", leads: "85K", price: "$39.98", member: "$23.99", planId: "plan_Cl6ge8GnVX7r0", badge: "Most Popular" },
-      { plan: "Professional", emails: "50K", leads: "140K", price: "$65.98", member: "$39.59", planId: "plan_sHrsVW9guBIaV", badge: "Best Value" },
-      { plan: "Business", emails: "85K", leads: "255K", price: "$109.98", member: "$65.99", planId: "plan_aZszGE9qHLc4M", badge: "Complete Database" }
+    "slug": "real-estate",
+    "name": "Real Estate",
+    "metaDesc": "Leads Pitch verified real estate business data — realtors, brokers, property managers, and real estate professionals.",
+    "heroSub": "Realtors, brokers, property managers, and real estate professionals. Verified business records for outreach.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$49.99",
+        "planId": "plan_ZWRAnGMY2cixO",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$99.99",
+        "planId": "plan_rKVd9wDYDD20q",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "50K",
+        "price": "$169.99",
+        "planId": "plan_K8SHHvvGgwFfP",
+        "badge": "Best Value"
+      }
     ],
-    faqs: [
-      { q: "What types of logistics companies are included?", a: "The dataset covers freight carriers, trucking companies, warehousing, 3PL providers, last-mile delivery, and supply chain businesses." },
-      { q: "Can I filter by fleet size or equipment type?", a: "Contact us for custom datasets with fleet size, equipment type, or other specific filters." },
-      { q: "Is this data for US companies only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the logistics data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of real estate professionals are included?",
+        "a": "The dataset covers realtors, brokers, property managers, leasing agents, real estate developers, and other real estate professionals."
+      },
+      {
+        "q": "Can I filter by property type or specialty?",
+        "a": "Contact us for custom datasets filtered by residential, commercial, property type, or geography."
+      },
+      {
+        "q": "Is this data for US professionals only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the real estate data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "real-estate"],
-    bundles: ["ecommerce-growth", "trades-services", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "travel-hospitality"
+    ],
+    "bundles": [
+      "real-estate-property",
+      "premium-high-ticket",
+      "all-industry"
+    ]
   },
   {
-    slug: "real-estate",
-    name: "Real Estate",
-    metaDesc: "Leads Pitch verified real estate business data — realtors, brokers, property managers, and real estate professionals.",
-    heroSub: "Realtors, brokers, property managers, and real estate professionals. Verified contacts for verified outreach.",
-    oneTime: [
-      { plan: "Starter", emails: "1K", leads: "3K", price: "$15.98", member: "$9.59", planId: "plan_1xeQn9BxBQy6H", badge: "Entry Plan" },
-      { plan: "Growth", emails: "2.5K", leads: "8K", price: "$23.98", member: "$14.39", planId: "plan_k5KCXjTYEJ5tT", badge: "Most Popular" },
-      { plan: "Professional", emails: "5K", leads: "16K", price: "$35.98", member: "$21.59", planId: "plan_1S7ufkiT91vAh", badge: "Most Popular" },
-      { plan: "Business", emails: "10K", leads: "32K", price: "$55.98", member: "$33.59", planId: "plan_WwQZaGAU9sAwZ", badge: "Best Value" },
-      { plan: "Scale", emails: "25K", leads: "80K", price: "$89.98", member: "$53.99", planId: "plan_gFmnytXJab25o", badge: "High Volume" },
-      { plan: "Enterprise", emails: "50K", leads: "160K", price: "$139.98", member: "$83.99", planId: "plan_i9dflQdPIbgw4", badge: "Complete Database" }
+    "slug": "travel-hospitality",
+    "name": "Travel & Hospitality",
+    "metaDesc": "Leads Pitch verified travel business data — hotels, resorts, tour operators, travel agencies, and tourism providers.",
+    "heroSub": "Hotels, resorts, tour operators, travel agencies, and tourism businesses. Verified business records for outreach and partnerships.",
+    "oneTime": [
+      {
+        "plan": "Starter",
+        "vol": "5K",
+        "price": "$34.99",
+        "planId": "plan_iF8DTSdLC21Jw",
+        "badge": "Entry Plan"
+      },
+      {
+        "plan": "Growth",
+        "vol": "25K",
+        "price": "$89.99",
+        "planId": "plan_EqX4REbzYQ1Ry",
+        "badge": "Most Popular"
+      },
+      {
+        "plan": "Professional",
+        "vol": "65K+",
+        "price": "$199.99",
+        "planId": "plan_i4inSgHNb8bzQ",
+        "badge": "Best Value"
+      }
     ],
-    faqs: [
-      { q: "What types of real estate professionals are included?", a: "The dataset covers realtors, brokers, property managers, leasing agents, real estate developers, and other real estate professionals." },
-      { q: "Can I filter by property type or specialty?", a: "Contact us for custom datasets filtered by residential, commercial, property type, or geography." },
-      { q: "Is this data for US professionals only?", a: "The primary dataset covers US businesses. International datasets are available on request." },
-      { q: "How current is the real estate data?", a: "Subscription data refreshes on your billing cycle. One-time datasets reflect current data at purchase." }
+    "faqs": [
+      {
+        "q": "What types of travel and hospitality businesses are included?",
+        "a": "The dataset covers hotels, resorts, inns, motels, bed & breakfasts, tour operators, travel agencies, and other tourism providers."
+      },
+      {
+        "q": "Can I filter by property type or business size?",
+        "a": "Contact us for custom datasets filtered by property type, room count, tour type, or geography."
+      },
+      {
+        "q": "Is this data for US businesses only?",
+        "a": "The primary dataset covers US businesses. International datasets are available on request."
+      },
+      {
+        "q": "How current is the data?",
+        "a": "Datasets are built from fresh data at the time of purchase, so you always get current records."
+      }
     ],
-    related: ["automotive", "construction", "accounting-finance", "clinics", "dentists", "education", "home-services", "restaurants-cafes", "events-leisure", "food-beverage", "agencies-business", "beauty-wellness", "hotels-hospitality", "legal", "logistics"],
-    bundles: ["real-estate-property", "premium-high-ticket", "all-industry"]
+    "related": [
+      "accounting-finance",
+      "agencies-business",
+      "automotive",
+      "beauty-wellness",
+      "clinics",
+      "construction",
+      "dentists",
+      "education",
+      "events-leisure",
+      "food-restaurants",
+      "home-services",
+      "hotels-hospitality",
+      "legal",
+      "logistics",
+      "real-estate"
+    ],
+    "bundles": [
+      "hospitality-leisure",
+      "ultimate-local",
+      "all-industry"
+    ]
   }
 ];
 
 // Per-industry SEO data (titles, H1s, intro copy, and keyword lists from SEO research)
 const industrySeo = {
-  "automotive": {
-    title: "Buy Automotive Leads | Verified Auto Dealer & Repair Shop Contact Lists | LeadsPitch",
-    h1: "Get verified automotive leads & contact lists",
-    intro: "Verified automotive business leads for dealerships, repair shops, parts suppliers, and auto service providers. Get verified ${data.name.toLowerCase()} business data — contacts and decision-makers as a one-time CSV pack —.",
-    keywords: ["buy automotive leads", "auto dealer contact list", "automotive business business database", "verified auto shop leads", "buy automotive lead packs", "car dealership owner contacts", "local auto service leads", "targeted automotive B2B leads", "fresh automotive contact packs", "automotive decision maker data"]
-  },
-  "construction": {
-    title: "Buy Construction Leads | Verified Contractor business databases & Datasets | LeadsPitch",
-    h1: "Get verified construction leads & contractor contact lists",
-    intro: "Target general contractors, builders, and subcontractors with verified construction leads. Buy a contractor business database, local construction leads, or targeted construction B2B leads as a one-time CSV pack —.",
-    keywords: ["buy construction leads", "contractor business database", "verified contractor contact database", "construction company owner contacts", "buy contractor lead packs", "local construction leads", "general contractor contact list", "targeted construction B2B leads", "fresh contractor leads for sale", "construction decision maker data"]
-  },
   "accounting-finance": {
-    title: "Buy Accounting & Finance Leads | Verified CPA & Bookkeeper Contact Lists | LeadsPitch",
-    h1: "Get verified accounting & finance leads",
-    intro: "Reach CPAs, bookkeepers, financial advisors, and accounting firms with verified accounting leads. Buy an accounting business database, local CPA contacts, or targeted finance B2B leads as a one-time CSV pack —.",
-    keywords: ["buy accounting leads", "CPA contact list", "accounting firm business database", "verified bookkeeper leads", "buy finance lead packs", "financial advisor contacts", "local accounting business leads", "targeted CPA leads", "fresh accounting contact packs", "accounting decision maker data"]
-  },
-  "clinics": {
-    title: "Buy Healthcare & Clinic Leads | Verified Medical Practice Contact Lists | LeadsPitch",
-    h1: "Get verified healthcare & clinic leads",
-    intro: "Target medical practices, clinics, and healthcare providers with verified healthcare leads. Buy a clinic business database, local practice contacts, or targeted healthcare B2B leads as a one-time CSV pack —.",
-    keywords: ["buy healthcare leads", "clinic contact list", "medical practice business database", "verified healthcare leads", "buy clinic lead packs", "hospital and practice contacts", "local healthcare business leads", "targeted medical leads", "fresh healthcare contact packs", "healthcare decision maker data"]
-  },
-  "dentists": {
-    title: "Buy Dentist Leads | Verified Dental Practice Contact Lists | LeadsPitch",
-    h1: "Get verified dentist leads & dental practice contacts",
-    intro: "Build your dental outreach pipeline with verified dentist leads. Buy a dental practice business database, orthodontist contacts, or local dentist leads as a one-time CSV pack —.",
-    keywords: ["buy dentist leads", "dental practice contact list", "dentist business database", "verified dental leads database", "buy orthodontist lead packs", "oral surgeon contacts", "local dental practice leads", "targeted dentist leads", "fresh dental contact packs", "dental decision maker data"]
-  },
-  "education": {
-    title: "Buy Education & Training Leads | Verified School Contact Lists | LeadsPitch",
-    h1: "Get verified education & training leads",
-    intro: "Target schools, universities, training centers, and education providers with verified education leads. Buy a school business database, training center contacts, or targeted education B2B leads as a one-time CSV pack —.",
-    keywords: ["buy education leads", "school contact list", "education business database", "verified training center leads", "buy education lead packs", "university and school contacts", "local education business leads", "targeted training leads", "fresh education contact packs", "education decision maker data"]
-  },
-  "home-services": {
-    title: "Buy Home Services Leads | Verified Plumber & HVAC Contact Lists | LeadsPitch",
-    h1: "Get verified home services leads",
-    intro: "Reach plumbers, electricians, HVAC contractors, and home improvement professionals with verified home services leads. Buy a contractor business database, local trades contacts, or targeted home services B2B leads as a one-time CSV pack —.",
-    keywords: ["buy home services leads", "plumber contact list", "HVAC business database", "verified contractor leads", "buy home improvement lead packs", "electrician and landscaper contacts", "local home services business leads", "targeted trades leads", "fresh home services contact packs", "home services decision maker data"]
-  },
-  "restaurants-cafes": {
-    title: "Buy Restaurant Leads | Verified Restaurant & Cafe Contact Lists | LeadsPitch",
-    h1: "Get verified restaurant & cafe leads",
-    intro: "Grow your food service client base with verified restaurant leads. Buy a restaurant business database, local restaurant owner contacts, or targeted cafe and coffee shop leads as a one-time CSV pack —.",
-    keywords: ["buy restaurant leads", "restaurant owner contact list", "restaurant business database", "verified restaurant leads", "cafe and coffee shop leads", "local restaurant business leads", "restaurant and hotel contacts", "fresh restaurant contact packs", "restaurant decision maker data", "food service leads"]
-  },
-  "events-leisure": {
-    title: "Buy Events & Leisure Leads | Verified Event Venue Contact Lists | LeadsPitch",
-    h1: "Get verified events & leisure leads",
-    intro: "Target event venues, planners, and recreation businesses with verified events leads. Buy an event venue contact list or leisure business leads as a one-time CSV pack —.",
-    keywords: ["buy events leads", "event venue contact list", "events business database", "verified events leads", "buy events lead packs", "event planner contacts", "local events business leads", "targeted leisure leads", "fresh events contact packs", "events decision maker data"]
-  },
-  "food-beverage": {
-    title: "Buy Food & Beverage Supplier Leads | Verified F&B Contact Lists | LeadsPitch",
-    h1: "Get verified food & beverage supplier leads",
-    intro: "Reach distributors, manufacturers, and wholesale suppliers with verified food and beverage leads. Buy a food supplier business database or targeted F&B B2B leads as a one-time CSV pack —.",
-    keywords: ["buy food and beverage leads", "food distributor contact list", "F&B business database", "verified food supplier leads", "buy food supply lead packs", "wholesale food contacts", "local F&B business leads", "targeted beverage supplier leads", "fresh food contact packs", "food and beverage decision maker data"]
+    "title": "Buy Accounting & Finance Leads | Verified CPA & Bookkeeper Contact Lists | LeadsPitch",
+    "h1": "Get verified accounting & finance leads",
+    "intro": "Reach CPAs, bookkeepers, financial advisors, and accounting firms with verified accounting leads. Buy an accounting business database, local CPA contacts, or targeted finance B2B leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy accounting leads",
+      "CPA contact list",
+      "accounting firm business database",
+      "verified bookkeeper leads",
+      "buy finance lead packs",
+      "financial advisor contacts",
+      "local accounting business leads",
+      "targeted CPA leads",
+      "fresh accounting contact packs",
+      "accounting decision maker data"
+    ]
   },
   "agencies-business": {
-    title: "Buy Marketing Agency Leads | Verified Agency & Business Services Contacts | LeadsPitch",
-    h1: "Get verified business services agency leads",
-    intro: "Target business services agencies, consulting firms, and B2B service providers with verified agency leads. Get an agency business database or professional services contact pack as a one-time CSV —.",
-    keywords: ["buy agency leads", "business agency contact list", "agency business database", "verified agency leads database", "buy agency lead packs", "consulting firm owner contacts", "local agency leads", "targeted B2B service leads", "fresh agency contact packs", "agency decision maker data"]
+    "title": "Buy Agencies & Businesses Leads | Verified Agency & B2B Contacts | LeadsPitch",
+    "h1": "Get verified agencies & businesses leads",
+    "intro": "Target business services agencies, consulting firms, and B2B service providers with verified agency leads. Get an agency business database or professional services contact pack as a one-time CSV —.",
+    "keywords": [
+      "buy agency leads",
+      "business agency contact list",
+      "agency business database",
+      "verified agency leads database",
+      "buy agency lead packs",
+      "consulting firm owner contacts",
+      "local agency leads",
+      "targeted B2B service leads",
+      "fresh agency contact packs",
+      "agency decision maker data"
+    ]
+  },
+  "automotive": {
+    "title": "Buy Automotive Leads | Verified Auto Dealer & Repair Shop Contact Lists | LeadsPitch",
+    "h1": "Get verified automotive leads & contact lists",
+    "intro": "Verified automotive business leads for dealerships, repair shops, parts suppliers, and auto service providers. Get verified ${data.name.toLowerCase()} business data — contacts and decision-makers as a one-time CSV pack —.",
+    "keywords": [
+      "buy automotive leads",
+      "auto dealer contact list",
+      "automotive business business database",
+      "verified auto shop leads",
+      "buy automotive lead packs",
+      "car dealership owner contacts",
+      "local auto service leads",
+      "targeted automotive B2B leads",
+      "fresh automotive contact packs",
+      "automotive decision maker data"
+    ]
   },
   "beauty-wellness": {
-    title: "Buy Beauty & Wellness Leads | Verified Salon & Spa Contact Lists | LeadsPitch",
-    h1: "Get verified beauty & wellness leads",
-    intro: "Target salons, spas, wellness centers, and beauty businesses with verified beauty & wellness leads. Buy a salon business database, spa owner contacts, or targeted beauty business leads as a one-time CSV pack —.",
-    keywords: ["buy beauty leads", "salon contact list", "spa business database", "verified beauty business leads", "buy wellness lead packs", "salon owner contacts", "local beauty business leads", "targeted wellness leads", "fresh beauty contact packs", "beauty and wellness decision maker data"]
+    "title": "Buy Beauty & Wellness Leads | Verified Salon & Spa Contact Lists | LeadsPitch",
+    "h1": "Get verified beauty & wellness leads",
+    "intro": "Target salons, spas, wellness centers, and beauty businesses with verified beauty & wellness leads. Buy a salon business database, spa owner contacts, or targeted beauty business leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy beauty leads",
+      "salon contact list",
+      "spa business database",
+      "verified beauty business leads",
+      "buy wellness lead packs",
+      "salon owner contacts",
+      "local beauty business leads",
+      "targeted wellness leads",
+      "fresh beauty contact packs",
+      "beauty and wellness decision maker data"
+    ]
+  },
+  "clinics": {
+    "title": "Buy Healthcare & Clinic Leads | Verified Medical Practice Contact Lists | LeadsPitch",
+    "h1": "Get verified healthcare & clinic leads",
+    "intro": "Target medical practices, clinics, and healthcare providers with verified healthcare leads. Buy a clinic business database, local practice contacts, or targeted healthcare B2B leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy healthcare leads",
+      "clinic contact list",
+      "medical practice business database",
+      "verified healthcare leads",
+      "buy clinic lead packs",
+      "hospital and practice contacts",
+      "local healthcare business leads",
+      "targeted medical leads",
+      "fresh healthcare contact packs",
+      "healthcare decision maker data"
+    ]
+  },
+  "construction": {
+    "title": "Buy Construction Leads | Verified Contractor business databases & Datasets | LeadsPitch",
+    "h1": "Get verified construction leads & contractor contact lists",
+    "intro": "Target general contractors, builders, and subcontractors with verified construction leads. Buy a contractor business database, local construction leads, or targeted construction B2B leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy construction leads",
+      "contractor business database",
+      "verified contractor contact database",
+      "construction company owner contacts",
+      "buy contractor lead packs",
+      "local construction leads",
+      "general contractor contact list",
+      "targeted construction B2B leads",
+      "fresh contractor leads for sale",
+      "construction decision maker data"
+    ]
+  },
+  "dentists": {
+    "title": "Buy Dentist Leads | Verified Dental Practice Contact Lists | LeadsPitch",
+    "h1": "Get verified dentist leads & dental practice contacts",
+    "intro": "Build your dental outreach pipeline with verified dentist leads. Buy a dental practice business database, orthodontist contacts, or local dentist leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy dentist leads",
+      "dental practice contact list",
+      "dentist business database",
+      "verified dental leads database",
+      "buy orthodontist lead packs",
+      "oral surgeon contacts",
+      "local dental practice leads",
+      "targeted dentist leads",
+      "fresh dental contact packs",
+      "dental decision maker data"
+    ]
+  },
+  "education": {
+    "title": "Buy Education & Training Leads | Verified School Contact Lists | LeadsPitch",
+    "h1": "Get verified education & training leads",
+    "intro": "Target schools, universities, training centers, and education providers with verified education leads. Buy a school business database, training center contacts, or targeted education B2B leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy education leads",
+      "school contact list",
+      "education business database",
+      "verified training center leads",
+      "buy education lead packs",
+      "university and school contacts",
+      "local education business leads",
+      "targeted training leads",
+      "fresh education contact packs",
+      "education decision maker data"
+    ]
+  },
+  "events-leisure": {
+    "title": "Buy Events & Leisure Leads | Verified Event Venue Contact Lists | LeadsPitch",
+    "h1": "Get verified events & leisure leads",
+    "intro": "Target event venues, planners, and recreation businesses with verified events leads. Buy an event venue contact list or leisure business leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy events leads",
+      "event venue contact list",
+      "events business database",
+      "verified events leads",
+      "buy events lead packs",
+      "event planner contacts",
+      "local events business leads",
+      "targeted leisure leads",
+      "fresh events contact packs",
+      "events decision maker data"
+    ]
+  },
+  "food-restaurants": {
+    "title": "Buy Food & Restaurant Leads | Verified Restaurant, Cafe & Food Supplier Contacts | LeadsPitch",
+    "h1": "Get verified food & restaurant leads",
+    "intro": "Target restaurants, cafes, bars, and food & beverage suppliers with verified food and restaurant leads. Buy a restaurant business database or food supplier contact pack as a one-time CSV.",
+    "keywords": [
+      "buy restaurant leads",
+      "restaurant owner contact list",
+      "restaurant business database",
+      "verified restaurant leads",
+      "cafe and coffee shop leads",
+      "local restaurant business leads",
+      "restaurant and hotel contacts",
+      "fresh restaurant contact packs",
+      "restaurant decision maker data",
+      "food service leads",
+      "buy food and beverage leads",
+      "food distributor contact list",
+      "F&B business database",
+      "verified food supplier leads"
+    ]
+  },
+  "home-services": {
+    "title": "Buy Home Services Leads | Verified Plumber & HVAC Contact Lists | LeadsPitch",
+    "h1": "Get verified home services leads",
+    "intro": "Reach plumbers, electricians, HVAC contractors, and home improvement professionals with verified home services leads. Buy a contractor business database, local trades contacts, or targeted home services B2B leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy home services leads",
+      "plumber contact list",
+      "HVAC business database",
+      "verified contractor leads",
+      "buy home improvement lead packs",
+      "electrician and landscaper contacts",
+      "local home services business leads",
+      "targeted trades leads",
+      "fresh home services contact packs",
+      "home services decision maker data"
+    ]
   },
   "hotels-hospitality": {
-    title: "Buy Hotel & Hospitality Leads | Verified Hotel Owner Contact Lists | LeadsPitch",
-    h1: "Get verified hotel & hospitality leads",
-    intro: "Reach hotel owners, resorts, and hospitality providers with verified hospitality leads. Buy a hotel owner contact list or local hotel and travel leads as a one-time CSV pack —.",
-    keywords: ["buy hospitality leads", "hotel owner contact list", "hotel business database", "verified hospitality leads", "buy hospitality lead packs", "resort and B&B contacts", "local hotel leads", "targeted tourism business leads", "fresh hospitality contact packs", "hospitality decision maker data"]
+    "title": "Buy Hotels & More Leads | Verified Hotel, Resort & B&B Contact Lists | LeadsPitch",
+    "h1": "Get verified hotels & hospitality leads",
+    "intro": "Reach hotel owners, resorts, and hospitality providers with verified hospitality leads. Buy a hotel owner contact list or local hotel and travel leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy hospitality leads",
+      "hotel owner contact list",
+      "hotel business database",
+      "verified hospitality leads",
+      "buy hospitality lead packs",
+      "resort and B&B contacts",
+      "local hotel leads",
+      "targeted tourism business leads",
+      "fresh hospitality contact packs",
+      "hospitality decision maker data"
+    ]
   },
   "legal": {
-    title: "Buy Lawyer Leads | Verified Attorney & Law Firm business databases | LeadsPitch",
-    h1: "Get verified lawyer leads & attorney contact lists",
-    intro: "Build your legal business development pipeline with verified lawyer leads. Buy an attorney business database, law firm owner contacts, or local law firm leads as a one-time CSV pack —.",
-    keywords: ["buy lawyer leads", "attorney contact list", "law firm business database", "verified lawyer leads database", "buy attorney lead packs", "legal practice owner contacts", "local law firm leads", "targeted legal professional leads", "fresh lawyer contact packs", "lawyer decision maker data"]
+    "title": "Buy Lawyer Leads | Verified Attorney & Law Firm Contact Lists | LeadsPitch",
+    "h1": "Get verified lawyer leads & attorney contact lists",
+    "intro": "Build your legal business development pipeline with verified lawyer leads. Buy an attorney business database, law firm owner contacts, or local law firm leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy lawyer leads",
+      "attorney contact list",
+      "law firm business database",
+      "verified lawyer leads database",
+      "buy attorney lead packs",
+      "legal practice owner contacts",
+      "local law firm leads",
+      "targeted legal professional leads",
+      "fresh lawyer contact packs",
+      "lawyer decision maker data"
+    ]
   },
   "logistics": {
-    title: "Buy Logistics & Trucking Leads | Verified Logistics Company Contact Lists | LeadsPitch",
-    h1: "Get verified logistics & transportation leads",
-    intro: "Reach freight companies, trucking firms, and warehousing businesses with verified logistics leads. Buy a trucking company contact list or logistics business database as a one-time CSV pack —.",
-    keywords: ["buy logistics leads", "trucking company contact list", "logistics and transport business database", "verified logistics leads", "buy transport lead packs", "freight and shipping contacts", "local logistics business leads", "targeted logistics B2B leads", "fresh logistics contact packs", "transport decision maker data"]
+    "title": "Buy Logistics & Trucking Leads | Verified Logistics Company Contact Lists | LeadsPitch",
+    "h1": "Get verified logistics & transportation leads",
+    "intro": "Reach freight companies, trucking firms, and warehousing businesses with verified logistics leads. Buy a trucking company contact list or logistics business database as a one-time CSV pack —.",
+    "keywords": [
+      "buy logistics leads",
+      "trucking company contact list",
+      "logistics and transport business database",
+      "verified logistics leads",
+      "buy transport lead packs",
+      "freight and shipping contacts",
+      "local logistics business leads",
+      "targeted logistics B2B leads",
+      "fresh logistics contact packs",
+      "transport decision maker data"
+    ]
   },
   "real-estate": {
-    title: "Buy Real Estate Leads | Verified Realtor & Broker Contact Lists | LeadsPitch",
-    h1: "Get verified real estate leads & agent contact lists",
-    intro: "Target realtors, brokers, property managers, and real estate professionals with verified real estate leads. Buy a realtor business database, local agent contacts, or targeted real estate B2B leads as a one-time CSV pack —.",
-    keywords: ["buy real estate leads", "realtor contact list", "real estate agent business database", "verified realtor leads", "buy real estate lead packs", "broker and property manager contacts", "local real estate business leads", "targeted real estate agent leads", "fresh real estate contact packs", "real estate decision maker data"]
+    "title": "Buy Real Estate Leads | Verified Realtor & Broker Contact Lists | LeadsPitch",
+    "h1": "Get verified real estate leads & agent contact lists",
+    "intro": "Target realtors, brokers, property managers, and real estate professionals with verified real estate leads. Buy a realtor business database, local agent contacts, or targeted real estate B2B leads as a one-time CSV pack —.",
+    "keywords": [
+      "buy real estate leads",
+      "realtor contact list",
+      "real estate agent business database",
+      "verified realtor leads",
+      "buy real estate lead packs",
+      "broker and property manager contacts",
+      "local real estate business leads",
+      "targeted real estate agent leads",
+      "fresh real estate contact packs",
+      "real estate decision maker data"
+    ]
   },
+  "travel-hospitality": {
+    "title": "Buy Travel & Hospitality Leads | Verified Hotel, Resort & Tourism Contacts | LeadsPitch",
+    "h1": "Get verified travel & hospitality leads",
+    "intro": "Reach hotels, resorts, tour operators, travel agencies, and tourism providers with verified travel and hospitality leads. Buy a travel business database as a one-time CSV.",
+    "keywords": [
+      "buy travel leads",
+      "hospitality contact list",
+      "travel agency business database",
+      "verified tourism leads",
+      "buy hotel lead packs",
+      "tour operator contacts",
+      "resort and B&B contacts",
+      "local travel business leads",
+      "targeted hospitality B2B leads",
+      "travel industry contact list"
+    ]
+  }
 };
 
 // Bundle data
@@ -608,7 +1621,7 @@ function generatePage(data) {
             </thead>
             <tbody>
               <tr><th scope="row">Pricing model</th><td>One-time packs, no subscription</td><td>Per-seat subscriptions with credits</td><td>Usage-based, pay per extraction</td></tr>
-              <tr><th scope="row">Data verification</th><td>Verified contacts included</td><td>Verification often an add-on</td><td>You verify everything yourself</td></tr>
+              <tr><th scope="row">Data verification</th><td>Verified business records included</td><td>Verification often an add-on</td><td>You verify everything yourself</td></tr>
               <tr><th scope="row">Setup time</th><td>CSV / Excel, ready to use</td><td>Onboarding, tools, integrations</td><td>Infrastructure and code required</td></tr>
               <tr><th scope="row">Minimum commitment</th><td>None — buy what you need</td><td>Annual contracts are common</td><td>Time and technical effort</td></tr>
               <tr><th scope="row">Support</th><td>Direct, human support</td><td>Ticket queues</td><td>Community forums</td></tr>
@@ -644,33 +1657,26 @@ function generatePage(data) {
     const badgeHtml = p.badge
       ? `<span class="tooltip-wrap"><span class="product-badge">${p.badge}</span><span class="tooltip">${badgeTip}</span></span>`
       : '';
-    const memberHtml = soon
-      ? `<div class="product-member product-member--soon">Coming soon — request access</div>`
-      : '';
     const ctaHtml = soon
       ? `<a class="product-cta btn-outline" href="/contact">Request access</a>`
       : `<button class="product-cta btn-primary" data-plan="${p.plan.toLowerCase().replace(/\s+/g, '-')}" type="button">Get now</button>`;
     const leadsTip = `Total ${data.name.toLowerCase()} business records in this dataset.`;
-    const emailsTip = 'Verified email addresses included in this dataset.';
     return `          <div class="product-card${featuredClass}${largeClass}">
             <div class="product-head">
               <h3 class="product-plan">${p.plan}</h3>
               ${badgeHtml}
             </div>
             <p class="product-subtitle">
-              <span class="product-subtitle-item"><span class="product-subtitle-num">${p.leads}</span> <span class="product-subtitle-label">Leads</span> <span class="tooltip-wrap tooltip-icon">${infoIcon}<span class="tooltip">${leadsTip}</span></span></span>
+              <span class="product-subtitle-item"><span class="product-subtitle-num">${p.vol}</span> <span class="product-subtitle-label">Business Records</span> <span class="tooltip-wrap tooltip-icon">${infoIcon}<span class="tooltip">${leadsTip}</span></span></span>
             </p>
             <div class="product-price-row">
-              <span class="product-badge product-badge--sale">20% OFF</span>
               <span class="product-price">${p.price}</span>
               <span class="product-price-note">one-time</span>
             </div>
-            ${memberHtml}
             ${ctaHtml}
             <div class="product-includes">
               <p class="product-includes-label">What's included</p>
               <ul class="product-includes-list">
-                <li>Verified Emails</li>
                 <li>Phone Numbers</li>
                 <li>Company Name</li>
                 <li>Contact Name</li>
@@ -755,7 +1761,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "alternateName": ["Leads Pitch", "Lead Pitch", "leadspitch.com", "leadspitch"],
     "url": "https://www.leadspitch.com",
     "logo": "https://www.leadspitch.com/public/logo.png",
-    "description": "Business data platform offering one-time dataset purchases across 15 industries.",
+    "description": "Business data platform offering one-time dataset purchases across 16 industries.",
     "sameAs": []
   }
   </script>
@@ -1978,7 +2984,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </button>
           <div class="nav-dropdown-menu" role="menu">
             <a href="/industries/accounting-finance" role="menuitem">Accounting &amp; Finance</a>
-            <a href="/industries/agencies-business" role="menuitem">Agencies &amp; Business</a>
+            <a href="/industries/accounting-finance" role="menuitem">Accounting &amp; Finance</a>
+            <a href="/industries/agencies-business" role="menuitem">Agencies &amp; Businesses</a>
             <a href="/industries/automotive" role="menuitem">Automotive</a>
             <a href="/industries/beauty-wellness" role="menuitem">Beauty &amp; Wellness</a>
             <a href="/industries/clinics" role="menuitem">Clinics</a>
@@ -1986,13 +2993,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a href="/industries/dentists" role="menuitem">Dentists</a>
             <a href="/industries/education" role="menuitem">Education &amp; Training</a>
             <a href="/industries/events-leisure" role="menuitem">Events &amp; Leisure</a>
-            <a href="/industries/food-beverage" role="menuitem">Food &amp; Beverage</a>
+            <a href="/industries/food-restaurants" role="menuitem">Food &amp; Restaurants</a>
             <a href="/industries/home-services" role="menuitem">Home Services</a>
-            <a href="/industries/hotels-hospitality" role="menuitem">Hotels &amp; Hospitality</a>
-            <a href="/industries/legal" role="menuitem">Legal</a>
+            <a href="/industries/hotels-hospitality" role="menuitem">Hotels &amp; More</a>
+            <a href="/industries/legal" role="menuitem">Lawyers &amp; Attorneys</a>
             <a href="/industries/logistics" role="menuitem">Logistics</a>
             <a href="/industries/real-estate" role="menuitem">Real Estate</a>
-            <a href="/industries/restaurants-cafes" role="menuitem">Restaurants &amp; Cafes</a>
+            <a href="/industries/travel-hospitality" role="menuitem">Travel &amp; Hospitality</a>
           </div>
         </div>
         <a href="/bundles">Bundles</a>
@@ -2035,7 +3042,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </button>
       <div class="mobile-dropdown-panel">
         <a href="/industries/accounting-finance">Accounting &amp; Finance</a>
-        <a href="/industries/agencies-business">Agencies &amp; Business</a>
+        <a href="/industries/agencies-business">Agencies &amp; Businesses</a>
         <a href="/industries/automotive">Automotive</a>
         <a href="/industries/beauty-wellness">Beauty &amp; Wellness</a>
         <a href="/industries/clinics">Clinics</a>
@@ -2043,13 +3050,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="/industries/dentists">Dentists</a>
         <a href="/industries/education">Education &amp; Training</a>
         <a href="/industries/events-leisure">Events &amp; Leisure</a>
-        <a href="/industries/food-beverage">Food &amp; Beverage</a>
+        <a href="/industries/food-restaurants">Food &amp; Restaurants</a>
         <a href="/industries/home-services">Home Services</a>
-        <a href="/industries/hotels-hospitality">Hotels &amp; Hospitality</a>
-        <a href="/industries/legal">Legal</a>
+        <a href="/industries/hotels-hospitality">Hotels &amp; More</a>
+        <a href="/industries/legal">Lawyers &amp; Attorneys</a>
         <a href="/industries/logistics">Logistics</a>
         <a href="/industries/real-estate">Real Estate</a>
-        <a href="/industries/restaurants-cafes">Restaurants &amp; Cafes</a>
+        <a href="/industries/travel-hospitality">Travel &amp; Hospitality</a>
       </div>
       <a href="/bundles">Bundles</a>
       <a href="/faq">FAQs</a>
