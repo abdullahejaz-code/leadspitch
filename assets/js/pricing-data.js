@@ -689,235 +689,154 @@ window.LP_PRICING = {
   "bundles": {
     "starter-duo": {
       "name": "Starter Duo Pack",
-      "save": "$100",
+      "productId": "prod_h2N18qvIbuC9H",
+      "industries": [
+        { "slug": "beauty-wellness", "name": "Beauty & Wellness" },
+        { "slug": "home-services", "name": "Home Services" }
+      ],
       "tiers": {
-        "5k": {
-          "price": "$79",
+        "starter": {
+          "name": "Starter",
+          "perIndustry": "10K",
+          "perIndustryCount": 10000,
+          "total": "20K",
+          "totalCount": 20000,
+          "price": "$49.99",
           "wasPrice": "",
-          "planId": "plan_pa1W11zZOlnur"
+          "planId": "plan_rJ3opgf9MiViV",
+          "checkoutUrl": "https://whop.com/checkout/ch_eVbad5LJgRijOqt/",
+          "featured": false
         },
-        "25k": {
-          "price": "$299",
+        "growth": {
+          "name": "Growth",
+          "perIndustry": "25K",
+          "perIndustryCount": 25000,
+          "total": "50K",
+          "totalCount": 50000,
+          "price": "$99.99",
           "wasPrice": "",
-          "planId": "plan_xayb8cL86uwWd"
+          "planId": "plan_MWVgbkzbxEBN0",
+          "checkoutUrl": "https://whop.com/checkout/ch_apuxagIcH3d8isT/",
+          "featured": true
         },
-        "50k": {
-          "price": "$499",
+        "professional": {
+          "name": "Professional",
+          "perIndustry": "50K",
+          "perIndustryCount": 50000,
+          "total": "100K",
+          "totalCount": 100000,
+          "price": "$169.99",
           "wasPrice": "",
-          "planId": "plan_GOujg0WhjvMu3"
+          "planId": "plan_tqJeymAVymKlm",
+          "checkoutUrl": "https://whop.com/checkout/ch_GhDWihPCFnLYvAl/",
+          "featured": false
         }
       }
     },
-    "healthcare-wellness": {
-      "name": "Healthcare & Wellness Pack",
-      "save": "$200",
+    "health-care": {
+      "name": "Health Care Pack",
+      "productId": "prod_7f22iQMG5NWRP",
+      "industries": [
+        { "slug": "clinics", "name": "Clinics" },
+        { "slug": "dentists", "name": "Dentists" },
+        { "slug": "beauty-wellness", "name": "Beauty & Wellness" }
+      ],
       "tiers": {
-        "5k": {
-          "price": "$119",
+        "starter": {
+          "name": "Starter",
+          "perIndustry": "10K",
+          "perIndustryCount": 10000,
+          "total": "30K",
+          "totalCount": 30000,
+          "price": "$69.99",
           "wasPrice": "",
-          "planId": "plan_jXy1ZlO5l6TcK"
-        },
-        "25k": {
-          "price": "$429",
-          "wasPrice": "",
-          "planId": "plan_6lmHM90X3Umy4"
-        },
-        "50k": {
-          "price": "$699",
-          "wasPrice": "",
-          "planId": "plan_FhskaTVegQ4rO"
+          "planId": "plan_R5zjS51mCfCvB",
+          "checkoutUrl": "https://whop.com/checkout/ch_F3PsZe58pmfrspV/",
+          "featured": false
         }
       }
     },
-    "real-estate-property": {
-      "name": "Real Estate & Property Pack",
-      "save": "$70",
+    "hospitality-food": {
+      "name": "Hospitality & Food Pack",
+      "productId": "prod_3QhWTHEmkLOS0",
+      "industries": [
+        { "slug": "food-restaurants", "name": "Restaurants & Cafes" },
+        { "slug": "travel-hospitality", "name": "Travel & Hospitality" }
+      ],
       "tiers": {
-        "5k": {
-          "price": "$139",
+        "starter": {
+          "name": "Starter",
+          "perIndustry": "10K",
+          "perIndustryCount": 10000,
+          "total": "20K",
+          "totalCount": 20000,
+          "price": "$49.99",
           "wasPrice": "",
-          "planId": "plan_IQJOItoAnyUS5"
+          "planId": "plan_nzk0LiAOjZj01",
+          "checkoutUrl": "https://whop.com/checkout/ch_WvrZPUWlPHQO66s/",
+          "featured": false
         },
-        "25k": {
-          "price": "$499",
+        "growth": {
+          "name": "Growth",
+          "perIndustry": "25K",
+          "perIndustryCount": 25000,
+          "total": "50K",
+          "totalCount": 50000,
+          "price": "$99.99",
           "wasPrice": "",
-          "planId": "plan_Q0KmxoQlNBs2j"
-        },
-        "50k": {
-          "price": "$829",
-          "wasPrice": "",
-          "planId": "plan_qonxYDoFFjM2r"
+          "planId": "plan_PG0KocQfI5Xoq",
+          "checkoutUrl": "https://whop.com/checkout/ch_SCQANqF6mdLXNf4/",
+          "featured": true
         }
       }
     },
     "professional-services": {
       "name": "Professional Services Pack",
-      "save": "$70",
+      "productId": "prod_vSIAtQxJw4NTv",
+      "industries": [
+        { "slug": "legal", "name": "Lawyers & Attorneys" },
+        { "slug": "agencies-business", "name": "Agencies & Businesses" },
+        { "slug": "accounting-finance", "name": "Accounting & Finance" }
+      ],
       "tiers": {
-        "5k": {
-          "price": "$139",
+        "starter": {
+          "name": "Starter",
+          "perIndustry": "10K",
+          "perIndustryCount": 10000,
+          "total": "30K",
+          "totalCount": 30000,
+          "price": "$69.99",
           "wasPrice": "",
-          "planId": "plan_79rDxSo35wYFt"
-        },
-        "25k": {
-          "price": "$499",
-          "wasPrice": "",
-          "planId": "plan_tbxF5LC6aDf5x"
-        },
-        "50k": {
-          "price": "$829",
-          "wasPrice": "",
-          "planId": "plan_JuDx5EnzLqwTf"
-        }
-      }
-    },
-    "ecommerce-growth": {
-      "name": "E-commerce & Growth Pack",
-      "save": "$200",
-      "tiers": {
-        "5k": {
-          "price": "$119",
-          "wasPrice": "",
-          "planId": "plan_Zq7rsVu3XN79k"
-        },
-        "25k": {
-          "price": "$429",
-          "wasPrice": "",
-          "planId": "plan_Q3YqRzfdM7hj3"
-        },
-        "50k": {
-          "price": "$699",
-          "wasPrice": "",
-          "planId": "plan_7hwzboPBsTIBi"
-        }
-      }
-    },
-    "trades-services": {
-      "name": "Trades & Services Pack",
-      "save": "$250",
-      "tiers": {
-        "5k": {
-          "price": "$159",
-          "wasPrice": "",
-          "planId": "plan_a17sf40GB4sSq"
-        },
-        "25k": {
-          "price": "$579",
-          "wasPrice": "",
-          "planId": "plan_s8ai146OhdlBs"
-        },
-        "50k": {
-          "price": "$949",
-          "wasPrice": "",
-          "planId": "plan_UDVIHrsM4EPZz"
-        }
-      }
-    },
-    "hospitality-leisure": {
-      "name": "Hospitality & Leisure Pack",
-      "save": "$300",
-      "tiers": {
-        "5k": {
-          "price": "$149",
-          "wasPrice": "",
-          "planId": "plan_ygqz0vFsjxwcr"
-        },
-        "25k": {
-          "price": "$549",
-          "wasPrice": "",
-          "planId": "plan_HGQxn8uJQeVvt"
-        },
-        "50k": {
-          "price": "$899",
-          "wasPrice": "",
-          "planId": "plan_qQaXtvMLSuWNa"
-        }
-      }
-    },
-    "premium-high-ticket": {
-      "name": "Premium High-Ticket Pack",
-      "save": "$250",
-      "tiers": {
-        "5k": {
-          "price": "$199",
-          "wasPrice": "",
-          "planId": "plan_ft4tybCPjJLmX"
-        },
-        "25k": {
-          "price": "$749",
-          "wasPrice": "",
-          "planId": "plan_1eHcyozlhMQKT"
-        },
-        "50k": {
-          "price": "$1,249",
-          "wasPrice": "",
-          "planId": "plan_cj1q71o9E3UCt"
-        }
-      }
-    },
-    "local-business": {
-      "name": "Local Business Pack",
-      "save": "$300",
-      "tiers": {
-        "5k": {
-          "price": "$249",
-          "wasPrice": "",
-          "planId": "plan_h4Fmt2aBvClcu"
-        },
-        "25k": {
-          "price": "$899",
-          "wasPrice": "",
-          "planId": "plan_1sGv0yL2wDjxH"
-        },
-        "50k": {
-          "price": "$1,499",
-          "wasPrice": "",
-          "planId": "plan_CcZS2C0ZnayaD"
-        }
-      }
-    },
-    "ultimate-local": {
-      "name": "Ultimate Local Domination",
-      "save": "$700",
-      "tiers": {
-        "5k": {
-          "price": "$279",
-          "wasPrice": "",
-          "planId": "plan_4WA6zwoGOKYXx"
-        },
-        "25k": {
-          "price": "$999",
-          "wasPrice": "",
-          "planId": "plan_v9DKFQz6VqKPa"
-        },
-        "50k": {
-          "price": "$1,699",
-          "wasPrice": "",
-          "planId": "plan_xT3Fjhem1lnrK"
-        }
-      }
-    },
-    "all-industry": {
-      "name": "All-Industry Domination",
-      "save": "$1,800",
-      "tiers": {
-        "5k": {
-          "price": "$599",
-          "wasPrice": "",
-          "planId": "plan_5zuWegWTFoKO8"
-        },
-        "25k": {
-          "price": "$1,999",
-          "wasPrice": "",
-          "planId": "plan_RqlSlFod3fdse"
-        },
-        "50k": {
-          "price": "$2,500",
-          "wasPrice": "",
-          "planId": "plan_X1oLU4JIVRuYE"
+          "planId": "plan_UELkiaOcpR1Lo",
+          "checkoutUrl": "https://whop.com/checkout/ch_0lAN5Sf8sgUfpUR/",
+          "featured": false
         }
       }
     }
+  },
+  "fields": {
+    "individual": [
+      "Business Name",
+      "Phone Number",
+      "Official Website",
+      "Location",
+      "Business Description",
+      "Ratings",
+      "Reviews"
+    ],
+    "bundle": [
+      "Business Name",
+      "Owner / Handler",
+      "Phone Number",
+      "Official Website",
+      "Location",
+      "Business Address",
+      "Business Description",
+      "Competitor Information",
+      "Main Category",
+      "Ratings",
+      "Reviews"
+    ]
   },
   "home": {
     "single": {
@@ -928,7 +847,7 @@ window.LP_PRICING = {
       "badge": "One-time"
     },
     "bundles": {
-      "price": "Save up to $1,800",
+      "price": "From $49.99",
       "badgeOn": true,
       "badge": "Best value"
     }

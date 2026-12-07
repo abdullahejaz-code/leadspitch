@@ -68,16 +68,19 @@
     });
 
     DATA.bundles.forEach(function (b) {
+      var opts = b.options || [];
       records.push({
         type: "bundle",
         label: "Bundle",
         title: b.name,
-        price: b.price5k || b.price25,
-        subtitle: "5K " + (b.price5k || "-") + " / 25K " + (b.price25k || "-") + " / 50K " + (b.price50k || "-") + " · save " + b.save,
+        price: opts.length ? opts[0].price : "",
+        subtitle: opts
+          .map(function (o) { return o.label + " " + o.perIndustry + "/industry " + o.price; })
+          .join(" · "),
         url: BASE + b.url,
         external: false,
         _t: b.name.toLowerCase(),
-        _k: (b.includes || []).join(" ").toLowerCase() + " bundle combo save discount",
+        _k: (b.includes || []).join(" ").toLowerCase() + " bundle combo",
         _b: b.desc.toLowerCase()
       });
     });

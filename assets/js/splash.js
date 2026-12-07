@@ -10,16 +10,7 @@
   if (alreadySeen) return;
   try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
 
-  var script = document.currentScript;
-  var base;
-  try {
-    base = new URL('./', script && script.src ? script.src : location.href);
-  } catch (e) {
-    base = null;
-  }
-  var fontUrl = base
-    ? new URL('public/Gevora font.ttf', base).href
-    : 'public/Gevora font.ttf';
+  var fontUrl = '/public/Gevora font.ttf';
 
   var WORD = 'LeadsPitch';
   var PANEL_COUNT = 8;

@@ -1270,6 +1270,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script src="/assets/js/pricing-data.js"></script>
 <script src="/assets/js/pricing-apply.js"></script>
 <script>!function(w,d,s,u,n,a,b){if(w[n])return;a=w[n]={q:[],t:+new Date,s:[],o:u,track:function(){a.q.push([+new Date].concat([].slice.call(arguments)))},setScope:function(){a.s=[].slice.call(arguments).filter(function(x){return typeof x==="string"});a.q.push([+new Date,"setScope"].concat(a.s))},scope:function(){var c=[].slice.call(arguments);return{track:function(){a.q.push([+new Date].concat([].slice.call(arguments)).concat([{__scope:c}]))}}}};b=d.createElement(s);b.async=1;b.src=u+"/s.js";d.getElementsByTagName(s)[0].parentNode.insertBefore(b,d.getElementsByTagName(s)[0])}(window,document,"script","https://t.whop.tw","whop");whop.setScope("biz_8edR5WnbIzX35t");whop.track("page");</script>
+  <style id="industry-bundle-css">
+    .industry-bundle-tiers--1 { grid-template-columns: 1fr; }
+    .industry-bundle-tiers--2 { grid-template-columns: repeat(2, 1fr); }
+    .industry-bundle-tier-note { font-size: 0.65rem; color: var(--faint); }
+    @media (max-width: 420px) {
+      .industry-bundle-tiers, .industry-bundle-tiers--2 { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -1438,15 +1446,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="product-includes">
               <p class="product-includes-label">What's included</p>
               <ul class="product-includes-list">
-                <li>Phone Numbers</li>
-                <li>Company Name</li>
-                <li>Contact Name</li>
-                <li>Competitor Details</li>
-                <li>City &amp; State</li>
-                <li>Property Location</li>
-                <li>Company Website</li>
-                <li>Industry Information</li>
-                <li>Rating &amp; Reviews</li>
+                <li>Business Name</li>
+                <li>Phone Number</li>
+                <li>Official Website</li>
+                <li>Location</li>
+                <li>Business Description</li>
+                <li>Ratings</li>
+                <li>Reviews</li>
               </ul>
               <button class="product-includes-more" type="button" aria-expanded="false">
                 <span class="product-includes-more-label">Show more</span>
@@ -1470,15 +1476,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="product-includes">
               <p class="product-includes-label">What's included</p>
               <ul class="product-includes-list">
-                <li>Phone Numbers</li>
-                <li>Company Name</li>
-                <li>Contact Name</li>
-                <li>Competitor Details</li>
-                <li>City &amp; State</li>
-                <li>Property Location</li>
-                <li>Company Website</li>
-                <li>Industry Information</li>
-                <li>Rating &amp; Reviews</li>
+                <li>Business Name</li>
+                <li>Phone Number</li>
+                <li>Official Website</li>
+                <li>Location</li>
+                <li>Business Description</li>
+                <li>Ratings</li>
+                <li>Reviews</li>
               </ul>
               <button class="product-includes-more" type="button" aria-expanded="false">
                 <span class="product-includes-more-label">Show more</span>
@@ -1502,15 +1506,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="product-includes">
               <p class="product-includes-label">What's included</p>
               <ul class="product-includes-list">
-                <li>Phone Numbers</li>
-                <li>Company Name</li>
-                <li>Contact Name</li>
-                <li>Competitor Details</li>
-                <li>City &amp; State</li>
-                <li>Property Location</li>
-                <li>Company Website</li>
-                <li>Industry Information</li>
-                <li>Rating &amp; Reviews</li>
+                <li>Business Name</li>
+                <li>Phone Number</li>
+                <li>Official Website</li>
+                <li>Location</li>
+                <li>Business Description</li>
+                <li>Ratings</li>
+                <li>Reviews</li>
               </ul>
               <button class="product-includes-more" type="button" aria-expanded="false">
                 <span class="product-includes-more-label">Show more</span>
@@ -1534,15 +1536,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="product-includes">
               <p class="product-includes-label">What's included</p>
               <ul class="product-includes-list">
-                <li>Phone Numbers</li>
-                <li>Company Name</li>
-                <li>Contact Name</li>
-                <li>Competitor Details</li>
-                <li>City &amp; State</li>
-                <li>Property Location</li>
-                <li>Company Website</li>
-                <li>Industry Information</li>
-                <li>Rating &amp; Reviews</li>
+                <li>Business Name</li>
+                <li>Phone Number</li>
+                <li>Official Website</li>
+                <li>Location</li>
+                <li>Business Description</li>
+                <li>Ratings</li>
+                <li>Reviews</li>
               </ul>
               <button class="product-includes-more" type="button" aria-expanded="false">
                 <span class="product-includes-more-label">Show more</span>
@@ -1550,120 +1550,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </button>
             </div>
           </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <hr class="section-divider">
-
-    <!-- Bundles -->
-    <section id="bundles">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Bundles that include Automotive</h2>
-          <p class="section-sub">Save more when you buy multiple niche datasets together.</p>
-        </div>
-        <div class="industry-bundles-grid reveal">
-          <div class="industry-bundle-card">
-            <div class="industry-bundle-head">
-              <h3 class="industry-bundle-name">Trades & Services Pack</h3>
-              <span class="industry-bundle-save">Save up to $250</span>
-            </div>
-            <p class="industry-bundle-niches">Includes: Construction + Automotive + Home Services + Logistics & Transportation</p>
-            <div class="industry-bundle-tiers">
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">5K/niche</span>
-              <span class="industry-bundle-tier-price">$159</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="trades-services-5kniche" type="button">Get bundle</button>
-            </div>
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">25K/niche</span>
-              <span class="industry-bundle-tier-price">$579</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="trades-services-25kniche" type="button">Get bundle</button>
-            </div>
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">50K/niche</span>
-              <span class="industry-bundle-tier-price">$949</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="trades-services-50kniche" type="button">Get bundle</button>
-            </div>
-            </div>
-            <a class="industry-bundle-link" href="/bundles">See all bundles &rarr;</a>
-          </div>
-          <div class="industry-bundle-card">
-            <div class="industry-bundle-head">
-              <h3 class="industry-bundle-name">Local Business Pack</h3>
-              <span class="industry-bundle-save">Save up to $300</span>
-            </div>
-            <p class="industry-bundle-niches">Includes: Home Services + Beauty & Wellness + Food & Beverage Suppliers + Restaurants & Cafes + Automotive + Events & Leisure</p>
-            <div class="industry-bundle-tiers">
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">5K/niche</span>
-              <span class="industry-bundle-tier-price">$249</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="local-business-5kniche" type="button">Get bundle</button>
-            </div>
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">25K/niche</span>
-              <span class="industry-bundle-tier-price">$899</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="local-business-25kniche" type="button">Get bundle</button>
-            </div>
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">50K/niche</span>
-              <span class="industry-bundle-tier-price">$1,499</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="local-business-50kniche" type="button">Get bundle</button>
-            </div>
-            </div>
-            <a class="industry-bundle-link" href="/bundles">See all bundles &rarr;</a>
-          </div>
-          <div class="industry-bundle-card">
-            <div class="industry-bundle-head">
-              <h3 class="industry-bundle-name">Ultimate Local Domination</h3>
-              <span class="industry-bundle-save">Save up to $700</span>
-            </div>
-            <p class="industry-bundle-niches">Includes: Home Services + Beauty & Wellness + Food & Beverage Suppliers + Restaurants & Cafes + Automotive + Events & Leisure + Hotels & Hospitality + Construction</p>
-            <div class="industry-bundle-tiers">
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">5K/niche</span>
-              <span class="industry-bundle-tier-price">$279</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="ultimate-local-5kniche" type="button">Get bundle</button>
-            </div>
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">25K/niche</span>
-              <span class="industry-bundle-tier-price">$999</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="ultimate-local-25kniche" type="button">Get bundle</button>
-            </div>
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">50K/niche</span>
-              <span class="industry-bundle-tier-price">$1,699</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="ultimate-local-50kniche" type="button">Get bundle</button>
-            </div>
-            </div>
-            <a class="industry-bundle-link" href="/bundles">See all bundles &rarr;</a>
-          </div>
-          <div class="industry-bundle-card">
-            <div class="industry-bundle-head">
-              <h3 class="industry-bundle-name">All-Industry Domination</h3>
-              <span class="industry-bundle-save">Save up to $1,800</span>
-            </div>
-            <p class="industry-bundle-niches">Includes: Automotive + Construction + Accounting & Finance + Clinics + Dentists + Education & Training + Home Services + Restaurants & Cafes + Events & Leisure + Food & Beverage Suppliers + Agencies & Business Services + Beauty & Wellness + Hotels & Hospitality + Legal + Logistics & Transportation + Real Estate</p>
-            <div class="industry-bundle-tiers">
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">5K/niche</span>
-              <span class="industry-bundle-tier-price">$599</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="all-industry-5kniche" type="button">Get bundle</button>
-            </div>
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">25K/niche</span>
-              <span class="industry-bundle-tier-price">$1,999</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="all-industry-25kniche" type="button">Get bundle</button>
-            </div>
-            <div class="industry-bundle-tier">
-              <span class="industry-bundle-tier-label">50K/niche</span>
-              <span class="industry-bundle-tier-price">$2,500</span>
-              <button class="btn btn-outline industry-bundle-cta" data-plan="all-industry-50kniche" type="button">Get bundle</button>
-            </div>
-            </div>
-            <a class="industry-bundle-link" href="/bundles">See all bundles &rarr;</a>
           </div>
         </div>
       </div>
@@ -2089,18 +1975,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         'growth': { id: 'plan_Rey8Fc0HBY13T', name: 'Growth' },
         'professional': { id: 'plan_phNPY0BU00eHj', name: 'Professional' },
         'business': { id: 'plan_3AKUCd9S8SSfn', name: 'Business' },
-        'trades-services-5kniche': { id: 'plan_a17sf40GB4sSq', name: 'Trades & Services Pack ' + '5K/niche' },
-        'trades-services-25kniche': { id: 'plan_s8ai146OhdlBs', name: 'Trades & Services Pack ' + '25K/niche' },
-        'trades-services-50kniche': { id: 'plan_UDVIHrsM4EPZz', name: 'Trades & Services Pack ' + '50K/niche' },
-        'local-business-5kniche': { id: 'plan_h4Fmt2aBvClcu', name: 'Local Business Pack ' + '5K/niche' },
-        'local-business-25kniche': { id: 'plan_1sGv0yL2wDjxH', name: 'Local Business Pack ' + '25K/niche' },
-        'local-business-50kniche': { id: 'plan_CcZS2C0ZnayaD', name: 'Local Business Pack ' + '50K/niche' },
-        'ultimate-local-5kniche': { id: 'plan_4WA6zwoGOKYXx', name: 'Ultimate Local Domination ' + '5K/niche' },
-        'ultimate-local-25kniche': { id: 'plan_v9DKFQz6VqKPa', name: 'Ultimate Local Domination ' + '25K/niche' },
-        'ultimate-local-50kniche': { id: 'plan_xT3Fjhem1lnrK', name: 'Ultimate Local Domination ' + '50K/niche' },
-        'all-industry-5kniche': { id: 'plan_5zuWegWTFoKO8', name: 'All-Industry Domination ' + '5K/niche' },
-        'all-industry-25kniche': { id: 'plan_RqlSlFod3fdse', name: 'All-Industry Domination ' + '25K/niche' },
-        'all-industry-50kniche': { id: 'plan_X1oLU4JIVRuYE', name: 'All-Industry Domination ' + '50K/niche' }
       };
 
       function openCheckout(planKey) {

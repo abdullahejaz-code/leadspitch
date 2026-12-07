@@ -845,180 +845,83 @@ window.LEADSPITCH_SEARCH_DATA = {
   "bundles": [
     {
       "name": "Starter Duo Pack",
-      "desc": "Bundle of Home Services + Beauty & Wellness datasets. Save up to $100.",
+      "desc": "Beauty & Wellness + Home Services datasets. 11 data fields per record.",
       "includes": [
-        "Home Services",
-        "Beauty & Wellness"
+        "Beauty & Wellness",
+        "Home Services"
       ],
-      "price5k": "$79",
-      "price25k": "$299",
-      "price50k": "$499",
-      "save": "$100",
+      "options": [
+        {
+          "label": "Starter",
+          "perIndustry": "10K",
+          "price": "$49.99"
+        },
+        {
+          "label": "Growth",
+          "perIndustry": "25K",
+          "price": "$99.99"
+        },
+        {
+          "label": "Professional",
+          "perIndustry": "50K",
+          "price": "$169.99"
+        }
+      ],
       "url": "bundles.html"
     },
     {
-      "name": "Healthcare & Wellness Pack",
-      "desc": "Bundle of Clinics + Dentists + Beauty & Wellness datasets. Save up to $200.",
+      "name": "Health Care Pack",
+      "desc": "Clinics + Dentists + Beauty & Wellness datasets. 11 data fields per record.",
       "includes": [
         "Clinics",
         "Dentists",
         "Beauty & Wellness"
       ],
-      "price5k": "$119",
-      "price25k": "$429",
-      "price50k": "$699",
-      "save": "$200",
+      "options": [
+        {
+          "label": "Starter",
+          "perIndustry": "10K",
+          "price": "$69.99"
+        }
+      ],
       "url": "bundles.html"
     },
     {
-      "name": "Real Estate & Property Pack",
-      "desc": "Bundle of Real Estate + Construction + Home Services datasets. Save up to $70.",
+      "name": "Hospitality & Food Pack",
+      "desc": "Restaurants & Cafes + Travel & Hospitality datasets. 11 data fields per record.",
       "includes": [
-        "Real Estate",
-        "Construction",
-        "Home Services"
+        "Restaurants & Cafes",
+        "Travel & Hospitality"
       ],
-      "price5k": "$139",
-      "price25k": "$499",
-      "price50k": "$829",
-      "save": "$70",
+      "options": [
+        {
+          "label": "Starter",
+          "perIndustry": "10K",
+          "price": "$49.99"
+        },
+        {
+          "label": "Growth",
+          "perIndustry": "25K",
+          "price": "$99.99"
+        }
+      ],
       "url": "bundles.html"
     },
     {
       "name": "Professional Services Pack",
-      "desc": "Bundle of Legal + Accounting & Finance + Agencies & Business Services datasets. Save up to $70.",
+      "desc": "Lawyers & Attorneys + Agencies & Businesses + Accounting & Finance datasets. 11 data fields per record.",
       "includes": [
-        "Legal",
-        "Accounting & Finance",
-        "Agencies & Business Services"
+        "Lawyers & Attorneys",
+        "Agencies & Businesses",
+        "Accounting & Finance"
       ],
-      "price5k": "$139",
-      "price25k": "$499",
-      "price50k": "$829",
-      "save": "$70",
-      "url": "bundles.html"
-    },
-    {
-      "name": "E-commerce & Growth Pack",
-      "desc": "Bundle of Agencies & Business Services + Logistics & Transportation + Education & Training datasets. Save up to $200.",
-      "includes": [
-        "Agencies & Business Services",
-        "Logistics & Transportation",
-        "Education & Training"
+      "options": [
+        {
+          "label": "Starter",
+          "perIndustry": "10K",
+          "price": "$69.99"
+        }
       ],
-      "price5k": "$119",
-      "price25k": "$429",
-      "price50k": "$699",
-      "save": "$200",
-      "url": "bundles.html"
-    },
-    {
-      "name": "Trades & Services Pack",
-      "desc": "Bundle of Construction + Automotive + Home Services + Logistics & Transportation datasets. Save up to $250.",
-      "includes": [
-        "Construction",
-        "Automotive",
-        "Home Services",
-        "Logistics & Transportation"
-      ],
-      "price5k": "$159",
-      "price25k": "$579",
-      "price50k": "$949",
-      "save": "$250",
-      "url": "bundles.html"
-    },
-    {
-      "name": "Hospitality & Leisure Pack",
-      "desc": "Bundle of Hotels & Hospitality + Restaurants & Cafes + Events & Leisure + Food & Beverage Suppliers datasets. Save up to $300.",
-      "includes": [
-        "Hotels & Hospitality",
-        "Restaurants & Cafes",
-        "Events & Leisure",
-        "Food & Beverage Suppliers"
-      ],
-      "price5k": "$149",
-      "price25k": "$549",
-      "price50k": "$899",
-      "save": "$300",
-      "url": "bundles.html"
-    },
-    {
-      "name": "Premium High-Ticket Pack",
-      "desc": "Bundle of Legal + Accounting & Finance + Real Estate + Clinics + Dentists datasets. Save up to $250.",
-      "includes": [
-        "Legal",
-        "Accounting & Finance",
-        "Real Estate",
-        "Clinics",
-        "Dentists"
-      ],
-      "price5k": "$199",
-      "price25k": "$749",
-      "price50k": "$1,249",
-      "save": "$250",
-      "url": "bundles.html"
-    },
-    {
-      "name": "Local Business Pack",
-      "desc": "Bundle of Home Services + Beauty & Wellness + Food & Beverage Suppliers + Restaurants & Cafes + Automotive + Events & Leisure datasets. Save up to $300.",
-      "includes": [
-        "Home Services",
-        "Beauty & Wellness",
-        "Food & Beverage Suppliers",
-        "Restaurants & Cafes",
-        "Automotive",
-        "Events & Leisure"
-      ],
-      "price5k": "$249",
-      "price25k": "$899",
-      "price50k": "$1,499",
-      "save": "$300",
-      "url": "bundles.html"
-    },
-    {
-      "name": "Ultimate Local Domination",
-      "desc": "Bundle of 8 local business datasets. Save up to $700.",
-      "includes": [
-        "Home Services",
-        "Beauty & Wellness",
-        "Food & Beverage Suppliers",
-        "Restaurants & Cafes",
-        "Automotive",
-        "Events & Leisure",
-        "Hotels & Hospitality",
-        "Construction"
-      ],
-      "price5k": "$279",
-      "price25k": "$999",
-      "price50k": "$1,699",
-      "save": "$700",
-      "url": "bundles.html"
-    },
-    {
-      "name": "All-Industry Domination",
-      "desc": "All 16 industry datasets in one bundle. Save up to $1,800.",
-      "includes": [
-        "Automotive",
-        "Construction",
-        "Accounting & Finance",
-        "Clinics",
-        "Dentists",
-        "Education & Training",
-        "Home Services",
-        "Restaurants & Cafes",
-        "Events & Leisure",
-        "Food & Beverage Suppliers",
-        "Agencies & Business Services",
-        "Beauty & Wellness",
-        "Hotels & Hospitality",
-        "Legal",
-        "Logistics & Transportation",
-        "Real Estate"
-      ],
-      "price5k": "$599",
-      "price25k": "$1,999",
-      "price50k": "$2,500",
-      "save": "$1,800",
       "url": "bundles.html"
     }
   ],
@@ -1044,8 +947,8 @@ window.LEADSPITCH_SEARCH_DATA = {
     {
       "title": "Bundles",
       "url": "bundles.html",
-      "desc": "Buy multiple niche datasets together and save. Bundle pricing for 25K and 50K record packages.",
-      "keywords": "bundles, save, combo, package, multi-niche"
+      "desc": "Four industry bundles with seven one-time options from $49.99. 10K, 25K, or 50K records per industry.",
+      "keywords": "bundles, combo, package, multi-industry, one-time"
     },
     {
       "title": "FAQ",
