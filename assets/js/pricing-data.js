@@ -687,6 +687,8 @@ window.LP_PRICING = {
     }
   },
   "bundles": {
+    /* Buttons open the embedded Whop checkout with planId; checkoutUrl is kept
+       as metadata / fallback only and is never rendered as a link. */
     "starter-duo": {
       "name": "Starter Duo Pack",
       "productId": "prod_h2N18qvIbuC9H",

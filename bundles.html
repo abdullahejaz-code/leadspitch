@@ -831,6 +831,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <style id="bundle-catalog-css">
     /* Bundle catalog extras */
     .bundle-meta { font-size: 0.78rem; color: var(--muted); margin-top: 0.4rem; }
+    .bundle-tier-cta { width: 100%; }
     .bundle-tier-note { font-size: 0.7rem; color: var(--faint); }
     .bundle-tier-total { font-size: 0.68rem; color: var(--muted); line-height: 1.35; }
     .bundle-tier-badge { font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #16a34a; }
@@ -1040,7 +1041,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$49.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">20,000 business records total</span>
-                  <a class="btn btn-outline btn-sm" href="https://whop.com/checkout/ch_eVbad5LJgRijOqt/" target="_blank" rel="noopener">Get Starter</a>
+                  <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="starter-duo-starter" type="button">Get Starter</button>
                 </div>
                 <div class="bundle-tier bundle-tier--featured">
                   <span class="bundle-tier-label">Growth · 25K per industry</span>
@@ -1048,14 +1049,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$99.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">50,000 business records total</span>
-                  <a class="btn btn-outline btn-sm" href="https://whop.com/checkout/ch_apuxagIcH3d8isT/" target="_blank" rel="noopener">Get Growth</a>
+                  <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="starter-duo-growth" type="button">Get Growth</button>
                 </div>
                 <div class="bundle-tier">
                   <span class="bundle-tier-label">Professional · 50K per industry</span>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$169.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">100,000 business records total</span>
-                  <a class="btn btn-outline btn-sm" href="https://whop.com/checkout/ch_GhDWihPCFnLYvAl/" target="_blank" rel="noopener">Get Professional</a>
+                  <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="starter-duo-professional" type="button">Get Professional</button>
                 </div>
               </div>
               <details class="bundle-fields">
@@ -1095,7 +1096,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$69.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">30,000 business records total</span>
-                  <a class="btn btn-outline btn-sm" href="https://whop.com/checkout/ch_F3PsZe58pmfrspV/" target="_blank" rel="noopener">Get Starter</a>
+                  <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="health-care-starter" type="button">Get Starter</button>
                 </div>
               </div>
               <details class="bundle-fields">
@@ -1134,7 +1135,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$49.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">20,000 business records total</span>
-                  <a class="btn btn-outline btn-sm" href="https://whop.com/checkout/ch_WvrZPUWlPHQO66s/" target="_blank" rel="noopener">Get Starter</a>
+                  <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="hospitality-food-starter" type="button">Get Starter</button>
                 </div>
                 <div class="bundle-tier bundle-tier--featured">
                   <span class="bundle-tier-label">Growth · 25K per industry</span>
@@ -1142,7 +1143,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$99.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">50,000 business records total</span>
-                  <a class="btn btn-outline btn-sm" href="https://whop.com/checkout/ch_SCQANqF6mdLXNf4/" target="_blank" rel="noopener">Get Growth</a>
+                  <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="hospitality-food-growth" type="button">Get Growth</button>
                 </div>
               </div>
               <details class="bundle-fields">
@@ -1182,7 +1183,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$69.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">30,000 business records total</span>
-                  <a class="btn btn-outline btn-sm" href="https://whop.com/checkout/ch_0lAN5Sf8sgUfpUR/" target="_blank" rel="noopener">Get Starter</a>
+                  <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="professional-services-starter" type="button">Get Starter</button>
                 </div>
               </div>
               <details class="bundle-fields">
@@ -1430,6 +1431,89 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </script>
   <script src="/assets/js/search-data.js"></script>
   <script src="/assets/js/search.js"></script>
+
+  <!-- Checkout Modal -->
+  <div class="checkout-modal-overlay" id="checkout-modal-overlay">
+    <div class="checkout-modal">
+      <div class="checkout-modal-header">
+        <h3 class="no-heading-fall" id="checkout-modal-title">Complete your purchase</h3>
+        <button class="checkout-modal-close" id="checkout-modal-close" aria-label="Close checkout">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="checkout-modal-body" id="checkout-modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      var overlay = document.getElementById('checkout-modal-overlay');
+      var modalBody = document.getElementById('checkout-modal-body');
+      var modalTitle = document.getElementById('checkout-modal-title');
+      var closeBtn = document.getElementById('checkout-modal-close');
+      var lastFocus = null;
+
+      function openCheckout(planKey) {
+        if (!window.LP_Pricing || !window.LP_Pricing.checkout) return;
+        var plan = window.LP_Pricing.checkout(planKey);
+        if (!plan) return;
+
+        lastFocus = document.activeElement;
+        modalTitle.textContent = plan.name;
+        overlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+
+        if (window.LeadsPitchCheckoutHandle) {
+          try { window.LeadsPitchCheckoutHandle.destroy(); } catch (e) {}
+          window.LeadsPitchCheckoutHandle = null;
+        }
+        modalBody.innerHTML = '';
+
+        var container = document.createElement('div');
+        container.className = 'whop-checkout-container';
+        container.id = 'whop-checkout-mount';
+        modalBody.appendChild(container);
+
+        try {
+          window.LeadsPitchCheckoutHandle = window.WhopElements().checkout.create({
+            plan: plan.id,
+            appearance: { theme: { appearance: 'dark' } }
+          });
+          window.LeadsPitchCheckoutHandle.create('checkout').mount('#whop-checkout-mount');
+        } catch (e) {
+          modalBody.innerHTML = '<p style="padding:24px;text-align:center">Checkout could not load. <a href="https://whop.com/checkout/' + plan.id + '">Continue to Whop checkout</a></p>';
+        }
+      }
+
+      function closeCheckout() {
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+        if (window.LeadsPitchCheckoutHandle) {
+          try { window.LeadsPitchCheckoutHandle.destroy(); } catch (e) {}
+          window.LeadsPitchCheckoutHandle = null;
+        }
+        modalBody.innerHTML = '';
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      }
+
+      closeBtn.addEventListener('click', closeCheckout);
+      overlay.addEventListener('click', function(e) {
+        if (e.target === overlay) closeCheckout();
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && overlay.classList.contains('active')) closeCheckout();
+      });
+
+      document.querySelectorAll('.bundle-tier-cta[data-plan]').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+          e.preventDefault();
+          openCheckout(btn.getAttribute('data-plan'));
+        });
+      });
+    })();
+  </script>
 
   <script src="/assets/js/footer-reveal.js" defer></script>
   <script src="/assets/js/construction.js" defer></script>

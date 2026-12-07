@@ -62,10 +62,6 @@
     }
   }
 
-  function saveText(v) {
-    return /^save/i.test(v) ? v : 'Save up to ' + v;
-  }
-
   function currentSlug() {
     var m =
       location.pathname.match(/\/industries\/([^\/]+?)(?:\.html)?\/?$/) ||
@@ -73,11 +69,16 @@
     return m ? decodeURIComponent(m[1]) : null;
   }
 
+  /* "starter-duo-growth" -> { bundle, tier }; bundle keys contain dashes, so match by prefix. */
   function bundleTier(key) {
-    var m = typeof key === 'string' && key.match(/^(.*)-(5k|25k|50k)(?:niche)?$/);
-    if (!m || !CFG.bundles || !CFG.bundles[m[1]]) return null;
-    var t = CFG.bundles[m[1]].tiers && CFG.bundles[m[1]].tiers[m[2]];
-    return t ? { bundle: CFG.bundles[m[1]], tier: t } : null;
+    if (typeof key !== 'string' || !CFG.bundles) return null;
+    for (var name in CFG.bundles) {
+      var b = CFG.bundles[name];
+      if (key.indexOf(name + '-') !== 0 || !b.tiers) continue;
+      var t = b.tiers[key.slice(name.length + 1)];
+      if (t) return { bundle: b, tier: t };
+    }
+    return null;
   }
 
   /* ---- Whop plan id lookup, used by the page's checkout modal ---- */
@@ -101,11 +102,13 @@
 
   /* Full replacement for the page's inline `plans[planKey]` entry. */
   function checkout(key, fallback) {
+    var b = bundleTier(key);
+    if (b) return { id: b.tier.planId, name: b.bundle.name + ' - ' + b.tier.name };
     var id = planId(key);
     if (!id) return null;
     return {
       id: id,
-      name: planName(key) || (fallback && fallback.name) || key
+      name: (planName(key) || (fallback && fallback.name) || key) + ' Plan'
     };
   }
 
@@ -148,65 +151,14 @@
     });
   }
 
-  function applyIndustryBundles() {
+  /* Keep tier prices in sync with the catalog on both bundle card layouts. */
+  function applyBundlePrices() {
     if (!CFG.bundles) return;
-
-    qsa('.industry-bundle-tier').forEach(function (tier) {
+    qsa('.bundle-tier, .industry-bundle-tier').forEach(function (tier) {
       var btn = tier.querySelector('[data-plan]');
-      if (!btn) return;
-      var b = bundleTier(btn.getAttribute('data-plan'));
+      var b = btn && bundleTier(btn.getAttribute('data-plan'));
       if (!b) return;
-      var priceEl = tier.querySelector('.industry-bundle-tier-price');
-      setUnitPrice(priceEl, b.tier.price);
-      applyWas(priceEl, b.tier.wasPrice);
-    });
-
-    qsa('.industry-bundle-card').forEach(function (card) {
-      var btn = card.querySelector('[data-plan]');
-      if (!btn) return;
-      var m = btn.getAttribute('data-plan').match(/^(.*)-(?:5k|25k|50k)niche$/);
-      var bundle = m && CFG.bundles[m[1]];
-      if (!bundle) return;
-      var saveEl = card.querySelector('.industry-bundle-save');
-      if (!saveEl) return;
-      if (bundle.save) {
-        setText(saveEl, saveText(bundle.save));
-        saveEl.style.display = '';
-      } else {
-        saveEl.style.display = 'none';
-      }
-    });
-  }
-
-  function applyBundlesPage() {
-    if (!CFG.bundles) return;
-
-    qsa('.bundle-card').forEach(function (card) {
-      var headBtn = card.querySelector('[data-plan]');
-      if (!headBtn) return;
-      var m = headBtn.getAttribute('data-plan').match(/^(.*)-(?:5k|25k|50k)$/);
-      var bundle = m && CFG.bundles[m[1]];
-      if (!bundle) return;
-
-      var saveEl = card.querySelector('.bundle-save');
-      if (saveEl) {
-        if (bundle.save) {
-          setText(saveEl, saveText(bundle.save));
-          saveEl.style.display = '';
-        } else {
-          saveEl.style.display = 'none';
-        }
-      }
-
-      qsa('.bundle-tier', card).forEach(function (tier) {
-        var btn = tier.querySelector('[data-plan]');
-        if (!btn) return;
-        var t = bundleTier(btn.getAttribute('data-plan'));
-        if (!t) return;
-        var priceEl = tier.querySelector('.bundle-new-price');
-        setUnitPrice(priceEl, t.tier.price);
-        applyWas(priceEl, t.tier.wasPrice);
-      });
+      setUnitPrice(tier.querySelector('.bundle-new-price, .industry-bundle-tier-price'), b.tier.price);
     });
   }
 
@@ -286,9 +238,8 @@
     var slug = currentSlug();
     if (slug && CFG.industries && CFG.industries[slug]) {
       applyIndustryPlans(slug);
-      applyIndustryBundles();
     }
-    if (CFG.bundles && document.querySelector('.bundle-card')) applyBundlesPage();
+    applyBundlePrices();
     applyHome();
     applyJsonLd();
   }

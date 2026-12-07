@@ -1271,6 +1271,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script src="/assets/js/pricing-apply.js"></script>
 <script>!function(w,d,s,u,n,a,b){if(w[n])return;a=w[n]={q:[],t:+new Date,s:[],o:u,track:function(){a.q.push([+new Date].concat([].slice.call(arguments)))},setScope:function(){a.s=[].slice.call(arguments).filter(function(x){return typeof x==="string"});a.q.push([+new Date,"setScope"].concat(a.s))},scope:function(){var c=[].slice.call(arguments);return{track:function(){a.q.push([+new Date].concat([].slice.call(arguments)).concat([{__scope:c}]))}}}};b=d.createElement(s);b.async=1;b.src=u+"/s.js";d.getElementsByTagName(s)[0].parentNode.insertBefore(b,d.getElementsByTagName(s)[0])}(window,document,"script","https://t.whop.tw","whop");whop.setScope("biz_8edR5WnbIzX35t");whop.track("page");</script>
   <style id="industry-bundle-css">
+    .industry-bundle-cta { width: 100%; }
     .industry-bundle-tiers--1 { grid-template-columns: 1fr; }
     .industry-bundle-tiers--2 { grid-template-columns: repeat(2, 1fr); }
     .industry-bundle-tier-note { font-size: 0.65rem; color: var(--faint); }
@@ -1576,20 +1577,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <span class="industry-bundle-tier-label">Starter · 10K per industry</span>
                 <span class="industry-bundle-tier-price">$49.99</span>
                 <span class="industry-bundle-tier-note">20,000 total</span>
-                <a class="btn btn-outline industry-bundle-cta" href="https://whop.com/checkout/ch_eVbad5LJgRijOqt/" target="_blank" rel="noopener">Get Starter</a>
+                <button class="btn btn-outline industry-bundle-cta" data-plan="starter-duo-starter" type="button">Get Starter</button>
               </div>
               <div class="industry-bundle-tier">
                 <span class="industry-bundle-tier-label">Growth · 25K per industry</span>
                 <span class="bundle-tier-badge">Most Popular</span>
                 <span class="industry-bundle-tier-price">$99.99</span>
                 <span class="industry-bundle-tier-note">50,000 total</span>
-                <a class="btn btn-outline industry-bundle-cta" href="https://whop.com/checkout/ch_apuxagIcH3d8isT/" target="_blank" rel="noopener">Get Growth</a>
+                <button class="btn btn-outline industry-bundle-cta" data-plan="starter-duo-growth" type="button">Get Growth</button>
               </div>
               <div class="industry-bundle-tier">
                 <span class="industry-bundle-tier-label">Professional · 50K per industry</span>
                 <span class="industry-bundle-tier-price">$169.99</span>
                 <span class="industry-bundle-tier-note">100,000 total</span>
-                <a class="btn btn-outline industry-bundle-cta" href="https://whop.com/checkout/ch_GhDWihPCFnLYvAl/" target="_blank" rel="noopener">Get Professional</a>
+                <button class="btn btn-outline industry-bundle-cta" data-plan="starter-duo-professional" type="button">Get Professional</button>
               </div>
             </div>
             <a class="industry-bundle-link" href="/bundles">See all bundles &rarr;</a>
@@ -1994,7 +1995,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="checkout-modal-overlay" id="checkout-modal-overlay">
     <div class="checkout-modal">
       <div class="checkout-modal-header">
-        <h3 id="checkout-modal-title">Complete your purchase</h3>
+        <h3 class="no-heading-fall" id="checkout-modal-title">Complete your purchase</h3>
         <button class="checkout-modal-close" id="checkout-modal-close" aria-label="Close checkout">
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
             <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
@@ -2025,7 +2026,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         if (window.LP_Pricing && window.LP_Pricing.checkout) { var _lp = window.LP_Pricing.checkout(planKey, plan); if (_lp) plan = _lp; }
         if (!plan) return;
 
-        modalTitle.textContent = plan.name + ' Plan';
+        modalTitle.textContent = plan.name;
         overlay.classList.add('active');
         document.body.style.overflow = 'hidden';
 

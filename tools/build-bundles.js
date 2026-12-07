@@ -56,7 +56,7 @@ function bundleCard(b, ind) {
     out.push(`${p}        <div class="bundle-tier-price"><span class="bundle-new-price">${t.price}</span></div>`);
     out.push(`${p}        <span class="bundle-tier-note">one-time</span>`);
     out.push(`${p}        <span class="bundle-tier-total">${num(t.totalCount)} business records total</span>`);
-    out.push(`${p}        <a class="btn btn-outline btn-sm" href="${t.checkoutUrl}" target="_blank" rel="noopener">Get ${esc(t.name)}</a>`);
+    out.push(`${p}        <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="${b.id}-${t.key}" type="button">Get ${esc(t.name)}</button>`);
     out.push(`${p}      </div>`);
   });
   out.push(`${p}    </div>`);
@@ -89,7 +89,7 @@ function industryBundleCard(b, ind) {
     if (t.featured) out.push(`${p}      <span class="bundle-tier-badge">Most Popular</span>`);
     out.push(`${p}      <span class="industry-bundle-tier-price">${t.price}</span>`);
     out.push(`${p}      <span class="industry-bundle-tier-note">${num(t.totalCount)} total</span>`);
-    out.push(`${p}      <a class="btn btn-outline industry-bundle-cta" href="${t.checkoutUrl}" target="_blank" rel="noopener">Get ${esc(t.name)}</a>`);
+    out.push(`${p}      <button class="btn btn-outline industry-bundle-cta" data-plan="${b.id}-${t.key}" type="button">Get ${esc(t.name)}</button>`);
     out.push(`${p}    </div>`);
   });
   out.push(`${p}  </div>`);
@@ -121,6 +121,7 @@ const BUNDLES = Object.keys(CFG.bundles).map((k) => Object.assign({ id: k }, CFG
 const BUNDLES_CSS = `
     /* Bundle catalog extras */
     .bundle-meta { font-size: 0.78rem; color: var(--muted); margin-top: 0.4rem; }
+    .bundle-tier-cta { width: 100%; }
     .bundle-tier-note { font-size: 0.7rem; color: var(--faint); }
     .bundle-tier-total { font-size: 0.68rem; color: var(--muted); line-height: 1.35; }
     .bundle-tier-badge { font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #16a34a; }
@@ -139,12 +140,99 @@ const BUNDLES_CSS = `
 `;
 
 const INDUSTRY_CSS = `
+    .industry-bundle-cta { width: 100%; }
     .industry-bundle-tiers--1 { grid-template-columns: 1fr; }
     .industry-bundle-tiers--2 { grid-template-columns: repeat(2, 1fr); }
     .industry-bundle-tier-note { font-size: 0.65rem; color: var(--faint); }
     @media (max-width: 420px) {
       .industry-bundle-tiers, .industry-bundle-tiers--2 { grid-template-columns: 1fr; }
     }
+`;
+
+/* Embedded Whop checkout modal for the bundles page (industry pages carry their own copy). */
+const CHECKOUT_MODAL = `  <!-- Checkout Modal -->
+  <div class="checkout-modal-overlay" id="checkout-modal-overlay">
+    <div class="checkout-modal">
+      <div class="checkout-modal-header">
+        <h3 class="no-heading-fall" id="checkout-modal-title">Complete your purchase</h3>
+        <button class="checkout-modal-close" id="checkout-modal-close" aria-label="Close checkout">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="checkout-modal-body" id="checkout-modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      var overlay = document.getElementById('checkout-modal-overlay');
+      var modalBody = document.getElementById('checkout-modal-body');
+      var modalTitle = document.getElementById('checkout-modal-title');
+      var closeBtn = document.getElementById('checkout-modal-close');
+      var lastFocus = null;
+
+      function openCheckout(planKey) {
+        if (!window.LP_Pricing || !window.LP_Pricing.checkout) return;
+        var plan = window.LP_Pricing.checkout(planKey);
+        if (!plan) return;
+
+        lastFocus = document.activeElement;
+        modalTitle.textContent = plan.name;
+        overlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+
+        if (window.LeadsPitchCheckoutHandle) {
+          try { window.LeadsPitchCheckoutHandle.destroy(); } catch (e) {}
+          window.LeadsPitchCheckoutHandle = null;
+        }
+        modalBody.innerHTML = '';
+
+        var container = document.createElement('div');
+        container.className = 'whop-checkout-container';
+        container.id = 'whop-checkout-mount';
+        modalBody.appendChild(container);
+
+        try {
+          window.LeadsPitchCheckoutHandle = window.WhopElements().checkout.create({
+            plan: plan.id,
+            appearance: { theme: { appearance: 'dark' } }
+          });
+          window.LeadsPitchCheckoutHandle.create('checkout').mount('#whop-checkout-mount');
+        } catch (e) {
+          modalBody.innerHTML = '<p style="padding:24px;text-align:center">Checkout could not load. <a href="https://whop.com/checkout/' + plan.id + '">Continue to Whop checkout</a></p>';
+        }
+      }
+
+      function closeCheckout() {
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+        if (window.LeadsPitchCheckoutHandle) {
+          try { window.LeadsPitchCheckoutHandle.destroy(); } catch (e) {}
+          window.LeadsPitchCheckoutHandle = null;
+        }
+        modalBody.innerHTML = '';
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      }
+
+      closeBtn.addEventListener('click', closeCheckout);
+      overlay.addEventListener('click', function(e) {
+        if (e.target === overlay) closeCheckout();
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && overlay.classList.contains('active')) closeCheckout();
+      });
+
+      document.querySelectorAll('.bundle-tier-cta[data-plan]').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+          e.preventDefault();
+          openCheckout(btn.getAttribute('data-plan'));
+        });
+      });
+    })();
+  </script>
+
 `;
 
 /* ---- 1. bundles.html ---- */
@@ -158,6 +246,12 @@ let replaced = html.replace(
 );
 replaced = replaced.replace(/\s*<style id="bundle-catalog-css">[\s\S]*?<\/style>/, "");
 replaced = replaced.replace("</head>", `  <style id="bundle-catalog-css">${BUNDLES_CSS}  </style>${NL}</head>`);
+const MODAL_ANCHOR = '  <script src="/assets/js/footer-reveal.js" defer></script>';
+replaced = replaced.replace('<h3 id="checkout-modal-title">', '<h3 class="no-heading-fall" id="checkout-modal-title">');
+if (!replaced.includes('id="checkout-modal-overlay"')) {
+  if (!replaced.includes(MODAL_ANCHOR)) throw new Error("bundles.html footer script anchor not found");
+  replaced = replaced.replace(MODAL_ANCHOR, CHECKOUT_MODAL + MODAL_ANCHOR);
+}
 fs.writeFileSync(bundlesPath, replaced);
 
 /* ---- 2. industry pages ---- */
@@ -176,8 +270,9 @@ files.forEach((file) => {
     `<ul class="product-includes-list">${NL}${list}${NL}              </ul>`
   );
 
-  /* bundle checkout is a direct Whop link now: drop the unused modal entries */
-  page = page.replace(/^[ \t]*'[a-z-]+-(?:5k|25k|50k)niche':.*\r?\n/gm, "");
+  /* embedded checkout: the modal script is shared, titles come from LP_Pricing.checkout() */
+  page = page.replace("modalTitle.textContent = plan.name + ' Plan';", "modalTitle.textContent = plan.name;");
+  page = page.replace('<h3 id="checkout-modal-title">', '<h3 class="no-heading-fall" id="checkout-modal-title">');
 
   /* bundle section: only packs that actually include this industry */
   const related = BUNDLES.filter((b) => b.industries.some((i) => i.slug === slug));
@@ -215,14 +310,18 @@ BUNDLES.forEach((b, i) => {
   assert(chunk.includes(esc(b.name)), "card " + i + " missing name " + b.name);
   b.industries.forEach((ind) => assert(chunk.includes(esc(ind.name)), "card " + i + " missing industry " + ind.name));
   tierList(b).forEach((t) => {
-    assert(chunk.includes(t.checkoutUrl), "card " + i + " missing checkout URL " + t.checkoutUrl);
+    assert(chunk.includes(`data-plan="${b.id}-${t.key}"`), "card " + i + " missing checkout button " + b.id + "-" + t.key);
     assert(chunk.includes(t.price), "card " + i + " missing price " + t.price);
     assert(chunk.includes(`${t.perIndustry} per industry`), "card " + i + " missing per-industry quantity " + t.perIndustry);
     assert(chunk.includes(num(t.totalCount)), "card " + i + " missing total " + num(t.totalCount));
     assert(chunk.includes(t.planId) === false, "plan id should stay out of markup");
+    assert(/^plan_/.test(t.planId), "card " + i + " tier " + t.key + " has no plan id");
+    assert(/^https:\/\/whop\.com\/checkout\/ch_/.test(t.checkoutUrl), "card " + i + " tier " + t.key + " has no checkout url");
   });
 });
-assert((page.match(/whop\.com\/checkout\/ch_/g) || []).length === 7, "expected 7 checkout links");
+assert(!/whop\.com\/checkout\/ch_/.test(page), "bundles page must use embedded checkout, not hosted links");
+assert((page.match(/data-plan="/g) || []).length === 7, "expected 7 embedded checkout buttons");
+assert(page.includes('id="checkout-modal-overlay"') && page.includes(".checkout.create("), "bundles page missing embedded checkout modal");
 
 files.forEach((file) => {
   const slug = file.replace(/\.html$/, "");
@@ -236,15 +335,16 @@ files.forEach((file) => {
   assert(!/5K\/niche/.test(src), `${file}: obsolete 5K/niche label remains`);
 
   const related = BUNDLES.filter((b) => b.industries.some((i) => i.slug === slug));
-  const links = src.match(/https:\/\/whop\.com\/checkout\/ch_[A-Za-z0-9]+\//g) || [];
+  const buttons = src.match(/class="btn btn-outline industry-bundle-cta" data-plan="[^"]+"/g) || [];
+  assert(!/whop\.com\/checkout\/ch_/.test(src), `${file}: hosted checkout link remains`);
   if (!related.length) {
-    assert(links.length === 0, `${file}: unexpected bundle links on a page with no bundles`);
+    assert(buttons.length === 0, `${file}: unexpected bundle buttons on a page with no bundles`);
     assert(!src.includes('id="bundles"'), `${file}: empty bundle section remains`);
   } else {
     const expected = [];
-    related.forEach((b) => tierList(b).forEach((t) => expected.push(t.checkoutUrl)));
-    assert(links.length === expected.length, `${file}: expected ${expected.length} bundle links, got ${links.length}`);
-    expected.forEach((u) => assert(links.includes(u), `${file}: missing bundle link ${u}`));
+    related.forEach((b) => tierList(b).forEach((t) => expected.push(`${b.id}-${t.key}`)));
+    assert(buttons.length === expected.length, `${file}: expected ${expected.length} bundle buttons, got ${buttons.length}`);
+    expected.forEach((k) => assert(src.includes(`data-plan="${k}"`), `${file}: missing bundle button ${k}`));
   }
 });
 
