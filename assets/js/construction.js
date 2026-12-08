@@ -1,4 +1,4 @@
-/* LeadsPitch under-construction bar + first-visit popup.
+/* LeadsPitch first-visit under-construction popup.
    Include once near the end of <body>:
    <script src="/assets/js/construction.js" defer></script>
    Change LAUNCH_DATE for the real launch. The popup shows once per browser;
@@ -8,7 +8,6 @@
 
   var LAUNCH_DATE = new Date('2026-12-10T12:00:00Z');
   var DISMISS_KEY = 'lp-construction-dismissed';
-  var BAR_H = 40;
   var ACCENT = '#39FF14';
 
   function remaining() { return LAUNCH_DATE.getTime() - Date.now(); }
@@ -25,9 +24,6 @@
   }
 
   var css = [
-    '#lp-construction-bar{position:sticky;top:0;z-index:90;display:flex;align-items:center;justify-content:center;gap:.65rem;height:' + BAR_H + 'px;padding:0 .75rem;overflow:hidden;white-space:nowrap;background:' + ACCENT + ';color:#04120a;font-family:var(--font,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif);font-size:13px;font-weight:600;letter-spacing:.01em;line-height:1;}',
-    '#lp-construction-bar b{font-variant-numeric:tabular-nums;font-weight:700;}',
-    '.lp-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}',
     '.lp-cm{position:fixed;inset:0;z-index:9998;display:flex;align-items:center;justify-content:center;padding:1.25rem;background:rgba(0,0,0,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font-family:var(--font,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif);animation:lp-cm-in .22s ease both;}',
     '@keyframes lp-cm-in{from{opacity:0;}to{opacity:1;}}',
     '.lp-cm-card{position:relative;width:100%;max-width:460px;max-height:calc(100dvh - 2.5rem);overflow-y:auto;padding:clamp(1.5rem,5vw,2.25rem);border:1px solid rgba(57,255,20,.35);border-radius:16px;background:#0b0b0d;color:#f4f4f2;box-shadow:0 40px 90px rgba(0,0,0,.6);animation:lp-cm-rise .28s cubic-bezier(.22,1,.36,1) both;}',
@@ -42,7 +38,6 @@
     '.lp-cm-go:hover{filter:brightness(1.08);}',
     '.lp-cm-go:active{transform:scale(.985);}',
     'html.lp-modal-open,html.lp-modal-open body{overflow:hidden;}',
-    '@media (max-width:560px){#lp-construction-bar{font-size:11.5px;gap:.4rem;}#lp-construction-bar .lp-cb-pre{display:none;}}',
     '@media (prefers-reduced-motion:reduce){.lp-cm,.lp-cm-card{animation:none;}}'
   ].join('');
 
@@ -50,19 +45,6 @@
   style.id = 'lp-construction-style';
   style.textContent = css;
   document.head.appendChild(style);
-
-  /* ---- bar ---- */
-  var bar = document.createElement('div');
-  bar.id = 'lp-construction-bar';
-  bar.innerHTML =
-    '<span class="lp-cb-label">Site under construction</span>' +
-    '<span class="lp-cb-count"><span class="lp-cb-pre">Full launch in </span><b class="lp-cb-time">--</b></span>' +
-    '<span class="lp-sr">Site under construction. Full launch in about seven days.</span>';
-  document.body.insertBefore(bar, document.body.firstChild);
-
-  /* Sticky header sits below the bar instead of underneath it. */
-  var headers = document.querySelectorAll('.site-header');
-  for (var i = 0; i < headers.length; i++) headers[i].style.top = BAR_H + 'px';
 
   /* ---- popup ---- */
   var wrap = null;
@@ -132,10 +114,6 @@
   /* ---- countdown ---- */
   function tick() {
     var ms = remaining();
-    var time = bar.querySelector('.lp-cb-time');
-    if (time) time.textContent = fmt(ms);
-    var pre = bar.querySelector('.lp-cb-pre');
-    if (pre) pre.textContent = ms > 0 ? 'Full launch in ' : '';
     var modalTime = wrap && wrap.querySelector('.lp-cm-time');
     if (modalTime) modalTime.textContent = fmt(ms);
     if (ms <= 0) clearInterval(timer);
