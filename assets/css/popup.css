@@ -49,6 +49,13 @@
   color: var(--faint, #6a6b6c);
 }
 
+.lp-purpose {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted, #9c9c9d);
+}
+
 .lp-title {
   margin: 10px 0 14px;
   font-size: clamp(1.3rem, 3vw, 1.5rem);

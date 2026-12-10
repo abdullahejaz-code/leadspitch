@@ -85,16 +85,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </style>
   <link rel="stylesheet" href="assets/css/refine.css">
   <link rel="stylesheet" href="/assets/css/popup.css">
-  <style>
-    /* Selection summary from the lead popup */
-    #lp-selection { margin-top: 1.5rem; }
-    .lp-selection { border: 1px solid var(--border-soft, #e4e4e7); border-radius: 14px; padding: 20px 24px; background: #fff; }
-    .lp-selection-label { margin: 0 0 10px; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted, #525252); }
-    .lp-selection-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
-    .lp-selection-list li { padding: 5px 12px; border: 1px solid #2536E0; border-radius: 999px; color: #2536E0; font-size: 0.8rem; font-weight: 600; }
-    .lp-selection-size { margin: 12px 0 0; color: var(--muted, #525252); font-size: 0.85rem; }
-    .lp-selection .btn { margin-top: 14px; }
-  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -215,16 +205,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span aria-current="page">Bundles</span>
       </nav>
     </div>
-
-    <!-- Selection from the lead popup -->
-    <section class="wrap" id="lp-selection" hidden>
-      <div class="lp-selection">
-        <p class="lp-selection-label">Your selection</p>
-        <ul class="lp-selection-list" id="lp-selection-list"></ul>
-        <p class="lp-selection-size" id="lp-selection-size" hidden></p>
-        <a class="btn btn-outline btn-sm" href="/">Back to home</a>
-      </div>
-    </section>
 
     <!-- Hero -->
     <section class="hero hero--compact">
@@ -594,32 +574,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </footer>
 
-  <script src="/assets/js/packs.js"></script>
-  <script>
-    (function () {
-      var box = document.getElementById('lp-selection');
-      if (!box) return;
-      var params = new URLSearchParams(location.search);
-      var slugs = (params.get('industries') || '').split(',').map(function (s) {
-        return s.trim();
-      }).filter(Boolean);
-      if (!slugs.length) return;
-      var size = (params.get('size') || '').trim();
-      var list = document.getElementById('lp-selection-list');
-      slugs.forEach(function (slug) {
-        var pack = window.PACKS && window.PACKS[slug];
-        var li = document.createElement('li');
-        li.textContent = pack && pack.name ? pack.name : slug;
-        list.appendChild(li);
-      });
-      if (size) {
-        var sizeNode = document.getElementById('lp-selection-size');
-        sizeNode.textContent = 'Records per industry: ' + size;
-        sizeNode.hidden = false;
-      }
-      box.hidden = false;
-    })();
-  </script>
   <script src="assets/js/pages/bundles.js"></script>
   <script src="assets/js/search-data.js"></script>
   <script src="assets/js/search.js"></script>

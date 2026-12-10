@@ -4,7 +4,7 @@
   var DONE_KEY = 'lp_popup_done';
   var SOURCE_KEY = 'lp_source';
   var WHO = ['Agency owner', 'Freelancer', 'Business owner', 'Other'];
-  var SIZES = ['1K', '5K', '12K', 'Not sure'];
+  var SIZES = ['5K', '25K', '50K', '50K+'];
 
   function readStorage(key) {
     try {
@@ -61,6 +61,7 @@
   var overlay = null;
   var modal = null;
   var stepLabel = null;
+  var purpose = null;
   var title = null;
   var sub = null;
   var options = null;
@@ -169,16 +170,12 @@
     document.removeEventListener('keydown', onKeydown);
 
     var target;
-    var params = [];
     if (bundle || industries.length > 1) {
-      target = '/bundles.html';
-      params.push('industries=' + industries.join(','));
+      target = '/bundles.html?industries=' + industries.join(',') + '#products';
     } else {
-      target = '/industries/' + industries[0] + '.html';
+      target = '/industries/' + industries[0] + '.html#pricing';
     }
-    if (size && size !== 'Not sure') params.push('size=' + size);
-    var hash = target === '/bundles.html' ? '#products' : '#pricing';
-    window.location.href = target + (params.length ? '?' + params.join('&') : '') + hash;
+    window.location.href = target;
   }
 
   function onNext() {
@@ -221,6 +218,10 @@
 
     stepLabel = document.createElement('p');
     stepLabel.className = 'lp-step';
+
+    purpose = document.createElement('p');
+    purpose.className = 'lp-purpose';
+    purpose.textContent = 'Three quick answers and we point you to the right pack.';
 
     title = document.createElement('h2');
     title.className = 'lp-title no-heading-fall';
@@ -302,6 +303,7 @@
 
     modal.appendChild(closeBtn);
     modal.appendChild(stepLabel);
+    modal.appendChild(purpose);
     modal.appendChild(title);
     modal.appendChild(sub);
     modal.appendChild(options);
