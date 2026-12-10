@@ -20,34 +20,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.min.js">
   <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/controls/OrbitControls.js">
   <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/geometries/RoundedBoxGeometry.js">
-  <script>
-    (function () {
-      var t = null;
-      try { t = localStorage.getItem("theme"); } catch (e) {}
-      if (t !== "light" && t !== "dark") {
-        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-      }
-      document.documentElement.setAttribute("data-theme", t);
-    })();
-  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="public/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="public/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="public/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="public/apple-touch-icon.png">
   <link rel="manifest" href="public/site.webmanifest">
-  <link rel="preload" href="public/Gevora font.ttf" as="font" type="font/ttf" crossorigin>
-  <title>LeadsPitch – Buy Verified B2B Lead Data by Niche | CSV Datasets</title>
-  <meta name="description" content="LeadsPitch (also known as Leads Pitch) — buy verified B2B leads and niche-specific business data as ready-to-use CSV datasets. Verified business records with phones and websites across 16 niches. One flat price, no credits, no software.">
+  <link rel="preload" href="public/Gevora font.ttf" as="font" type="font/ttf">
+  <title>Buy Verified B2B Lead Data by Niche | LeadsPitch</title>
+  <meta name="description" content="LeadsPitch (also known as Leads Pitch) sells verified B2B leads and niche-specific business data as ready-to-use CSV datasets. Business records with phones and websites across 16 niches, one flat price, no credits, no software.">
   <meta name="keywords" content="leadspitch, leads pitch, lead pitch, leadspitch.com, b2b leads, business data, csv datasets, lead lists, niche leads">
-  <meta property="og:title" content="LeadsPitch – Verified B2B Business Data by Niche">
+  <meta property="og:title" content="Verified B2B Business Data by Niche | LeadsPitch">
   <meta property="og:description" content="Buy verified B2B leads and niche-specific business data as ready-to-use CSV datasets. One flat price, no credits, no software.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.leadspitch.com/">
   <meta property="og:site_name" content="LeadsPitch">
   <meta property="og:image" content="https://www.leadspitch.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="LeadsPitch – Verified B2B Business Data by Niche">
+  <meta name="twitter:title" content="Verified B2B Business Data by Niche | LeadsPitch">
   <meta name="twitter:description" content="Buy verified B2B leads and niche-specific business data as ready-to-use CSV datasets. No credits, no software.">
   <meta name="twitter:image" content="https://www.leadspitch.com/og-image.png">
   <link rel="canonical" href="https://www.leadspitch.com/">
@@ -64,12 +54,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "logo": "https://www.leadspitch.com/public/logo.png",
     "description": "Business data platform offering verified B2B lead datasets as CSV files. One-time purchases across 16 industries.",
     "foundingDate": "2024",
-    "email": "contact@leadspitch.com",
+    "email": ["contact@leadspitch.com", "mail.leadspitch@gmail.com"],
     "contactPoint": {
       "@type": "ContactPoint",
       "contactType": "customer service",
       "url": "https://www.leadspitch.com/contact",
-      "email": "contact@leadspitch.com"
+      "email": ["contact@leadspitch.com", "mail.leadspitch@gmail.com"]
     },
     "sameAs": [
       "https://www.linkedin.com/company/leadspitch",
@@ -192,1347 +182,71 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     ]
   }
   </script>
-  <style>
-    :root {
-      --bg: #ffffff;
-      --bg-soft: #fafafa;
-      --surface: #ffffff;
-      --surface-2: #f4f4f5;
-      --ink: #171717;
-      --muted: #525252;
-      --faint: #737373;
-      --line: #e4e4e7;
-      --line-strong: #d4d4d8;
-      --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
-      --text-xs: 0.75rem;
-      --text-sm: 0.875rem;
-      --text-base: 1rem;
-      --text-lg: 1.125rem;
+  <link rel="stylesheet" href="assets/css/pages/index.css">
+  <link rel="stylesheet" href="assets/css/design-base.css">
+  <link rel="stylesheet" href="assets/css/design-chrome.css">
+  <link rel="stylesheet" href="assets/css/design-components.css">
+  <link rel="stylesheet" href="assets/css/large-screens.css">
+  <link rel="stylesheet" href="assets/css/footer-reveal.css">
 
-      --gap-xs: 0.5rem;
-      --gap-sm: 0.75rem;
-      --gap: 1rem;
-      --gap-lg: 1.5rem;
-      --gap-xl: clamp(2rem, 5vw, 3.5rem);
-      --section: clamp(3.5rem, 8vw, 6rem);
-
-      --radius-lg: 16px;
-      --radius-md: 12px;
-      --radius-sm: 8px;
-      --shadow-card: 0 1px 2px rgba(20, 20, 28, 0.04), 0 12px 32px -20px rgba(20, 20, 28, 0.10);
-      --shadow-lift: 0 2px 4px rgba(20, 20, 28, 0.05), 0 20px 44px -20px rgba(20, 20, 28, 0.16);
-      --shadow-menu: 0 4px 12px rgba(20, 20, 28, 0.06), 0 24px 56px -20px rgba(20, 20, 28, 0.18);
-
-      --max: 1120px;
-      --gutter: clamp(1.25rem, 4vw, 2rem);
-      --nav-h: 72px;
-      --accent-green: #39FF14;
-    }
-    [data-theme="dark"] {
-      --bg: #141415;
-      --bg-soft: #19191b;
-      --surface: #19191b;
-      --surface-2: #232325;
-      --ink: #ededed;
-      --muted: #a1a1a6;
-      --faint: #85858b;
-      --line: #2c2c2f;
-      --line-strong: #3d3d42;
-      --shadow-card: none;
-      --shadow-lift: none;
-      --shadow-menu: 0 4px 12px rgba(0, 0, 0, 0.3), 0 24px 56px -20px rgba(0, 0, 0, 0.6);
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 0.75rem); background: var(--bg); }
-    body {
-      font-family: var(--font);
-      font-size: var(--text-base);
-      line-height: 1.6;
-      color: var(--ink);
-      background: var(--bg);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-    img, svg { display: block; max-width: 100%; }
-    a { color: inherit; text-decoration: none; }
-    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
-    ul { list-style: none; }
-    :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-
-    .wrap { width: min(100% - var(--gutter) * 2, var(--max)); margin-inline: auto; }
-
-    h1.display {
-      font-size: clamp(2.75rem, 7vw, 4.5rem);
-      font-weight: 500;
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      letter-spacing: -0.03em;
-      line-height: 1.05;
-      color: var(--ink);
-      margin: 0 auto 1.75rem;
-      max-width: 16ch;
-      text-align: center;
-      overflow-wrap: break-word;
-    }
-    .lede {
-      font-size: var(--text-lg);
-      color: var(--muted);
-      line-height: 1.65;
-      max-width: 34rem;
-      margin-inline: auto;
-      text-align: center;
-      overflow-wrap: break-word;
-    }
-    .section-head {
-      display: grid;
-      gap: 0.75rem;
-      margin-bottom: clamp(1.75rem, 4vw, 2.75rem);
-      max-width: 42rem;
-      text-align: left;
-    }
-    .section-head h2 {
-      font-size: clamp(2.25rem, 4.5vw, 3rem);
-      font-weight: 500;
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      letter-spacing: -0.03em;
-      line-height: 1.08;
-      overflow-wrap: break-word;
-    }
-    .section-head .lede { font-size: var(--text-base); margin-top: 0.25rem; margin-inline: 0; text-align: left; }
-    .final-cta-lede {  margin-top: 1.25rem; font-size: 0.875rem; color: var(--faint); }
-    .footer-email { margin-top: 0.75rem; }
-    .footer-email a { color: var(--faint); font-size: var(--text-sm); text-decoration: none; transition: color 150ms ease; }
-    .footer-email a:hover { color: var(--muted); }
-    .muted { color: var(--muted); }
-    .text-fade { color: var(--muted); }
-
-    /* Buttons */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      min-height: 44px;
-      padding: 0 20px;
-      border-radius: 999px;
-      font-size: var(--text-sm);
-      font-weight: 600;
-      letter-spacing: 0.01em;
-      transition: background 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease;
-    }
-    .btn:active { transform: scale(0.98); }
-    .btn-primary { background: var(--accent-green); color: #000; font-weight: 700; }
-    .btn-primary:hover { background: #2de010; }
-    .btn-ghost { border: 1px solid var(--line-strong); color: var(--ink); background: var(--surface); }
-    .btn-ghost:hover { border-color: var(--faint); background: var(--bg-soft); }
-    .link-inline { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 0.18em; transition: text-decoration-color 160ms ease; }
-    .link-inline:hover { text-decoration-color: var(--ink); }
-
-    /* Nav */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      height: var(--nav-h);
-      background: transparent;
-      transition: background 200ms ease, box-shadow 200ms ease;
-    }
-    .site-header.is-scrolled {
-      background: rgba(255, 255, 255, 0.86);
-      -webkit-backdrop-filter: blur(18px);
-      backdrop-filter: blur(18px);
-      box-shadow: 0 1px 0 var(--line);
-    }
-    .nav {
-      height: var(--nav-h);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      position: relative;
-    }
-    .header-logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      text-decoration: none;
-      color: var(--ink);
-      flex-shrink: 0;
-      margin-left: 0.35rem;
-    }
-    .header-logo:hover { opacity: 0.7; }
-    .header-logo-img {
-      width: 48px;
-      height: 48px;
-      border-radius: 10px;
-    }
-    .header-logo-text {
-      font-family: "Gevora", "Arial Black", Impact, sans-serif;
-      font-size: 1.1rem;
-      letter-spacing: 0.04em;
-      font-weight: 400;
-      text-transform: uppercase;
-    }
-    .logo { display: inline-flex; align-items: center; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 1.1rem; letter-spacing: 0.04em; font-weight: 400; flex-shrink: 0; text-decoration: none; color: var(--ink); }
-
-    .nav-pill {
-      display: none;
-      align-items: center;
-      gap: 0.125rem;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 0.375rem 0.5rem;
-      box-shadow: var(--shadow-card);
-    }
-    .nav-pill a,
-    .nav-pill .nav-dropdown-toggle {
-      font-size: var(--text-xs);
-      font-weight: 500;
-      color: var(--muted);
-      padding: 0.5rem 0.875rem;
-      border-radius: 999px;
-      white-space: nowrap;
-      transition: color 180ms ease, background 180ms ease;
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-    }
-    .nav-pill a:hover,
-    .nav-pill .nav-dropdown-toggle:hover { color: var(--ink); background: var(--surface-2); }
-    .nav-pill a.active { color: var(--ink); background: var(--surface-2); font-weight: 600; }
-
-    .nav-dropdown { position: relative; }
-    .nav-dropdown-toggle { background: none; border: none; cursor: pointer; font: inherit; }
-    .nav-dropdown-toggle svg { width: 10px; height: 10px; transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1); }
-    .nav-dropdown-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
-
-    .nav-dropdown-menu {
-      position: absolute;
-      top: calc(100% + 12px);
-      left: 50%;
-      max-width: 460px;
-      width: 90vw;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-menu);
-      padding: 0.5rem;
-      z-index: 100;
-      opacity: 0;
-      transform: translateX(-50%) scale(0.94) translateY(-8px);
-      transform-origin: top center;
-      pointer-events: none;
-      transition: opacity 220ms cubic-bezier(0.22, 1, 0.36, 1), transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-    }
-    .nav-dropdown.open .nav-dropdown-menu { opacity: 1; transform: translateX(-50%) scale(1) translateY(0); pointer-events: auto; }
-    .nav-dropdown-menu a {
-      display: flex;
-      align-items: center;
-      padding: 0.575rem 0.75rem;
-      font-size: var(--text-xs);
-      font-weight: 500;
-      color: var(--muted);
-      border-radius: var(--radius-sm);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      transition: color 160ms ease, background 160ms ease;
-    }
-    .nav-dropdown-menu a:hover { color: var(--ink); background: var(--surface-2); }
-
-    .nav-right { display: flex; align-items: center; gap: 0.5rem; margin-left: auto; }
-
-    .nav-toggle {
-      width: 42px;
-      height: 42px;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: var(--surface);
-      transition: background 150ms ease;
-    }
-    .nav-toggle:hover { background: var(--surface-2); }
-    .nav-toggle span { display: block; width: 16px; height: 1.5px; background: var(--ink); position: relative; }
-    .nav-toggle span::before,
-    .nav-toggle span::after {
-      content: "";
-      position: absolute; left: 0; width: 100%; height: 1.5px;
-      background: var(--ink);
-      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), opacity 180ms ease;
-    }
-    .nav-toggle span::before { top: -5px; }
-    .nav-toggle span::after { top: 5px; }
-    .nav-toggle[aria-expanded="true"] span { background: transparent; }
-    .nav-toggle[aria-expanded="true"] span::before { top: 0; transform: rotate(45deg); }
-    .nav-toggle[aria-expanded="true"] span::after { top: 0; transform: rotate(-45deg); }
-
-    .mobile-panel {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: var(--bg);
-      flex-direction: column;
-      justify-content: center;
-      padding: 5rem var(--gutter) 3rem;
-    }
-    .mobile-panel.open { display: flex; }
-    .mobile-panel .mobile-nav-links { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 0; width: 100%; max-width: 320px; }
-    .mobile-panel .mobile-nav-links a {
-      display: flex; align-items: center; gap: 0.75rem; padding: 1.05rem 0;
-      font-size: 1.4rem; font-weight: 500; letter-spacing: -0.02em;
-      color: var(--muted); border-bottom: 1px solid var(--line); width: 100%;
-      transition: color 200ms ease, padding-left 200ms ease;
-    }
-    .mobile-panel .mobile-nav-links a:hover, .mobile-panel .mobile-nav-links a:active { color: var(--ink); padding-left: 0.75rem; }
-    .mobile-dropdown-toggle {
-      display: flex; align-items: center; gap: 0.5rem; padding: 1.05rem 0;
-      font-size: 1.4rem; font-weight: 500; letter-spacing: -0.02em; color: var(--muted);
-      border: none; background: none; cursor: pointer; width: 100%; text-align: left;
-      border-bottom: 1px solid var(--line);
-      transition: color 200ms ease, padding-left 200ms ease;
-    }
-    .mobile-dropdown-toggle svg { width: 16px; height: 16px; transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1); }
-    .mobile-dropdown-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
-    .mobile-dropdown-toggle:hover { color: var(--ink); padding-left: 0.75rem; }
-    .mobile-niches-btn {
-      display: flex; align-items: center; gap: 0.5rem; padding: 1.05rem 0;
-      font-size: 1.4rem; font-weight: 500; letter-spacing: -0.02em; color: var(--muted);
-      border: none; background: none; cursor: pointer; width: 100%; text-align: left;
-      border-bottom: 1px solid var(--line);
-      transition: color 200ms ease, padding-left 200ms ease;
-    }
-    .mobile-niches-btn:hover { color: var(--ink); padding-left: 0.75rem; }
-    .mobile-dropdown-panel { display: none; flex-direction: column; padding-left: 1rem; max-height: 0; overflow: hidden; opacity: 0; transition: max-height 350ms cubic-bezier(0.22, 1, 0.36, 1), opacity 250ms ease; }
-    .mobile-dropdown-panel.open { display: flex; max-height: 720px; opacity: 1; }
-    .mobile-dropdown-panel a { display: flex; align-items: center; padding: 0.65rem 0; font-size: 1.05rem; font-weight: 400; color: var(--faint); border-bottom: 1px solid var(--line); transition: color 200ms ease, padding-left 200ms ease; }
-    .mobile-dropdown-panel a:hover { color: var(--ink); padding-left: 0.5rem; }
-    .mobile-panel .mobile-nav-cta { position: relative; z-index: 1; margin-top: 2rem; width: 100%; max-width: 320px; }
-    .mobile-panel .mobile-nav-cta .btn { width: 100%; background: #39FF14; color: #000; border: none; }
-    .mobile-close {
-      position: absolute; top: 1.25rem; right: var(--gutter); z-index: 2;
-      width: 44px; height: 44px; display: grid; place-items: center;
-      border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink);
-    }
-    .mobile-close:hover { background: var(--surface-2); }
-    .mobile-close svg { width: 18px; height: 18px; }
-
-    @media (min-width: 768px) {
-      .nav-pill { display: inline-flex; margin: 0 auto; }
-      .nav-right { display: none !important; }
-      .mobile-panel { display: none !important; }
-    }
-
-    /* Hero */
-    .hero {
-      position: relative;
-      width: 100%;
-      min-height: 100svh;
-      background: var(--bg);
-      padding: 0;
-    }
-    [data-theme="dark"] .hero {
-      background: var(--bg);
-    }
-    [data-theme="light"] .hero {
-      background: #ffffff;
-    }
-    .hero-inner {
-      width: min(1240px, calc(100% - 48px));
-      min-height: 100svh;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: minmax(390px, .90fr) minmax(520px, 1.10fr);
-      align-items: center;
-      position: relative;
-    }
-    .hero > .wrap { display: none; }
-    .copy {
-      position: relative;
-      z-index: 5;
-      width: 100%;
-      max-width: 650px;
-      padding: 40px 0;
-    }
-    .visual {
-      position: relative;
-      width: 100%;
-      height: min(720px, 100svh);
-      min-height: 540px;
-      overflow: hidden;
-      z-index: 1;
-    }
-    .visual #app {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-    }
-    #cube-canvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      cursor: grab;
-      -webkit-mask-image: radial-gradient(90% 90% at 50% 45%, #000 55%, transparent 98%);
-              mask-image: radial-gradient(90% 90% at 50% 45%, #000 55%, transparent 98%);
-    }
-    #cube-canvas:active {
-      cursor: grabbing;
-    }
-    #hero-heading {
-      margin: 0;
-      max-width: 680px;
-      font-size: clamp(36px, 5vw, 72px);
-      line-height: 1.02;
-      letter-spacing: -0.03em;
-      font-weight: 500;
-      text-align: left;
-      opacity: 0; transform: translateY(-8px);
-      transition: opacity 500ms ease 150ms, transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 150ms;
-    }
-    #hero-heading.hero-visible {
-      opacity: 1; transform: none;
-    }
-    [data-theme="dark"] #hero-heading .muted-word { color: #8f8f95; font-weight: 500; }
-    [data-theme="light"] #hero-heading .muted-word { color: var(--muted); font-weight: 500; }
-    .hero-description {
-      max-width: 520px;
-      margin: 24px 0 0;
-      font-size: clamp(16px, 1.45vw, 19px);
-      line-height: 1.56;
-    }
-    [data-theme="dark"] .hero-description { color: #a1a1a6; }
-    [data-theme="light"] .hero-description { color: var(--muted); }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 32px;
-    }
-    .hero .btn {
-      min-height: 44px;
-      padding: 0 20px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.042);
-      color: #f1f0ea;
-      font-size: 14px;
-      cursor: pointer;
-      transition: background 0.2s ease, border-color 0.2s ease;
-    }
-    [data-theme="light"] .hero .btn {
-      border: 1px solid var(--line-strong);
-      background: var(--surface);
-      color: var(--ink);
-    }
-    .hero .btn:hover {
-      background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.27);
-    }
-    [data-theme="light"] .hero .btn:hover {
-      background: var(--bg-soft);
-      border-color: var(--faint);
-    }
-    .hero .btn-primary {
-      background: #39FF14;
-      border-color: #39FF14;
-      color: #000;
-      font-weight: 700;
-    }
-    .hero .btn-primary:hover {
-      background: #2de010;
-      border-color: #2de010;
-    }
-    [data-theme="light"] .hero .btn-primary {
-      background: #39FF14;
-      border-color: #39FF14;
-      color: #000;
-    }
-    [data-theme="light"] .hero .btn-primary:hover {
-      background: #2de010;
-      border-color: #2de010;
-    }
-    .hero .btn .arrow { display: inline-flex; transition: transform 0.2s ease; }
-    .hero .btn .arrow svg { width: 16px; height: 16px; }
-    .hero .btn:hover .arrow { transform: translateX(3px); }
-    .proof {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 24px;
-      margin-top: 40px;
-      font-size: 12px;
-    }
-    [data-theme="dark"] .proof { color: #85858b; }
-    [data-theme="light"] .proof { color: var(--faint); }
-    .proof-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .check {
-      width: 16px;
-      height: 16px;
-      flex: none;
-      display: grid;
-      place-items: center;
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      border-radius: 50%;
-      color: var(--accent-green);
-    }
-    .check svg { width: 10px; height: 10px; }
-    [data-theme="light"] .check {
-      border: 1px solid var(--line-strong);
-      color: #16a34a;
-    }
-    /* Industry Marquee */
-    .hero-marquee { overflow: hidden; position: relative; z-index: 1; padding: 0.85rem 0; }
-    .hero-marquee::before, .hero-marquee::after { content: ''; position: absolute; top: 0; bottom: 0; width: 60px; z-index: 2; pointer-events: none; }
-    .hero-marquee::before { left: 0; background: linear-gradient(to right, var(--bg), transparent); }
-    .hero-marquee::after { right: 0; background: linear-gradient(to left, var(--bg), transparent); }
-    .hero-marquee__track { display: flex; gap: 2rem; width: max-content; animation: marquee-scroll 40s linear infinite; }
-    .hero-marquee:hover .hero-marquee__track { animation-play-state: paused; }
-    .hero-marquee__pill { flex-shrink: 0; font-size: 15px;  font-weight: 400; letter-spacing: 0.06em; color: var(--faint); text-decoration: none; white-space: nowrap; transition: color 0.2s; }
-    .hero-marquee__pill:hover { color: var(--ink); }
-    @keyframes marquee-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-    @media (prefers-reduced-motion: reduce) { .hero-marquee__track { animation: none !important; } }
-
-    /* Industry Popup */
-    .industry-popup-overlay {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 200;
-      background: rgba(0, 0, 0, 0.5);
-      -webkit-backdrop-filter: blur(4px);
-      backdrop-filter: blur(4px);
-      align-items: center;
-      justify-content: center;
-      padding: var(--gutter);
-    }
-    .industry-popup-overlay.open { display: flex; }
-    .industry-popup-overlay .industry-popup {
-      opacity: 0;
-      transform: translateY(24px) scale(0.96);
-      transition: opacity 280ms ease, transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .industry-popup-overlay.open .industry-popup {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-    }
-    .industry-popup {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-menu);
-      width: 100%;
-      max-width: 640px;
-      max-height: 80vh;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .industry-popup__head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 1.25rem 1.5rem;
-      border-bottom: 1px solid var(--line);
-    }
-    .industry-popup__head h2 {
-      font-size: 1.1rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-    .industry-popup__close {
-      width: 32px;
-      height: 32px;
-      display: grid;
-      place-items: center;
-      border-radius: 8px;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--muted);
-      transition: background 150ms ease, color 150ms ease;
-    }
-    .industry-popup__close:hover { background: var(--bg-soft); color: var(--ink); }
-    .industry-popup__close svg { width: 16px; height: 16px; }
-    .industry-popup__list {
-      padding: 0.75rem;
-      overflow-y: auto;
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.375rem;
-    }
-    @media (max-width: 499px) { .industry-popup__list { grid-template-columns: 1fr; } }
-    @media (max-width: 640px) {
-      .industry-popup-overlay { padding: 0; align-items: flex-end; }
-      .industry-popup { max-height: 85vh; border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
-      .industry-popup__head { padding: 1rem 1.25rem; }
-      .industry-popup__list { padding: 0.5rem; gap: 0.25rem; }
-      .industry-popup__link { padding: 0.8rem 0.75rem; font-size: var(--text-sm); }
-    }
-    .industry-popup__link {
-      display: flex;
-      align-items: center;
-      gap: 0.625rem;
-      padding: 0.7rem 0.875rem;
-      border-radius: var(--radius-sm);
-      font-size: var(--text-sm);
-      font-weight: 500;
-      color: var(--muted);
-      transition: color 160ms ease, background 160ms ease;
-      text-decoration: none;
-    }
-    .industry-popup__link:hover { color: var(--ink); background: var(--bg-soft); }
-    .industry-popup__link::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--line-strong);
-      flex-shrink: 0;
-      transition: background 160ms ease;
-    }
-    .industry-popup__link:hover::before { background: var(--ink); }
-
-    /* Sections */
-    section { padding: var(--section) 0; }
-    .band { background: var(--bg-soft); }
-
-    /* Steps */
-    .steps { display: grid; gap: var(--gap); }
-    @media (min-width: 860px) { .steps { grid-template-columns: repeat(3, 1fr); } }
-    .step {
-      position: relative;
-      padding: 1.75rem 1.5rem;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-lg);
-      background: var(--surface);
-    }
-    .step-index {
-      font-family: var(--mono);
-      font-size: var(--text-xs);
-      font-weight: 500;
-      letter-spacing: 0.06em;
-      color: var(--faint);
-      margin-bottom: 1rem;
-      display: block;
-    }
-    .step h3 { font-size: 1.05rem; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 0.4rem; }
-    .step p { color: var(--muted); font-size: var(--text-sm); line-height: 1.6; }
-
-    /* Niches â€” Browse by Niche */
-    #niches { padding-block: var(--section); }
-
-    /* === HERO CARDS â€” dark, dramatic, number-first === */
-    .niche-hero-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: clamp(0.85rem, 1.4vw, 1.1rem);
-      margin-top: clamp(1.5rem, 3vw, 2.5rem);
-    }
-    .niche-hero {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      min-height: clamp(9rem, 14vw, 12rem);
-      padding: clamp(1rem, 1.5vw, 1.35rem);
-      border-radius: var(--radius-lg);
-      background: var(--ink);
-      color: #fff;
-      text-decoration: none;
-      overflow: hidden;
-      transition: background 200ms ease, box-shadow 200ms ease;
-    }
-    .niche-hero::after {
-      content: "";
-      position: absolute; inset: 0;
-      background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);
-      pointer-events: none;
-    }
-    .niche-hero:hover {
-      box-shadow: 0 0 0 1px var(--line-strong);
-    }
-    .niche-hero__content {
-      position: relative;
-      z-index: 1;
-    }
-    .niche-hero__num {
-      font-family: var(--mono);
-      font-size: clamp(2rem, 4.5vw, 3.25rem);
-      font-weight: 500;
-      letter-spacing: -0.03em;
-      line-height: 1;
-      font-variant-numeric: tabular-nums;
-      margin-bottom: 0.25rem;
-    }
-    .niche-hero__name {
-      font-size: clamp(0.75rem, 1.2vw, 0.95rem);
-      font-weight: 500;
-      letter-spacing: 0.01em;
-      opacity: 0.7;
-      margin-bottom: 0.5rem;
-    }
-    .niche-hero__meta {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-family: var(--mono);
-      font-size: 0.75rem;
-      font-variant-numeric: tabular-nums;
-      font-weight: 500;
-      opacity: 0.55;
-    }
-    .niche-hero__meta strong {
-      color: #fff;
-      opacity: 1;
-      font-weight: 500;
-    }
-    .lp-dot {
-      width: 6px;
-      height: 6px;
-      flex: none;
-      border-radius: 50%;
-      background: var(--accent-green);
-    }
-
-    /* === STANDARD CARDS â€” clean, number-forward === */
-    .niche-std-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: clamp(0.75rem, 1.2vw, 1rem);
-      margin-top: clamp(0.85rem, 1.4vw, 1.1rem);
-    }
-    .niche-std {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-      padding: clamp(1rem, 1.5vw, 1.35rem);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-md);
-      background: var(--surface);
-      text-decoration: none;
-      overflow: hidden;
-      transition: border-color 200ms ease, background 200ms ease;
-    }
-    .niche-std::before {
-      content: "";
-      position: absolute; top: 0; left: 0; right: 0; height: 2px;
-      background: var(--ink);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 350ms cubic-bezier(0.22,1,0.36,1);
-    }
-    .niche-std:hover {
-      border-color: var(--line-strong);
-      background: var(--surface-2);
-    }
-    .niche-std:hover::before { transform: scaleX(1); }
-    .niche-std__num {
-      font-family: var(--mono);
-      font-size: clamp(1.75rem, 3vw, 2.25rem);
-      font-weight: 500;
-      letter-spacing: -0.03em;
-      line-height: 1;
-      color: var(--ink);
-      font-variant-numeric: tabular-nums;
-    }
-    .niche-std__name {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--muted);
-      letter-spacing: -0.005em;
-    }
-    .niche-std__foot {
-      margin-top: auto;
-      padding-top: 0.6rem;
-      border-top: 1px solid var(--line);
-      font-size: 0.75rem;
-      font-weight: 500;
-      color: var(--faint);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .niche-std__foot strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-    .niche-std__arrow {
-      width: 18px; height: 18px;
-      border-radius: 50%;
-      border: 1px solid var(--line);
-      display: grid; place-items: center;
-      color: var(--muted);
-      transition: color 160ms ease, border-color 160ms ease, transform 200ms cubic-bezier(0.22,1,0.36,1);
-    }
-    .niche-std:hover .niche-std__arrow {
-      color: var(--ink); border-color: var(--line-strong); transform: translateX(2px);
-    }
-    .niche-std__arrow svg { width: 9px; height: 9px; }
-
-    /* === COMPACT STRIPS â€” horizontal, dense, fast-scan === */
-    .niche-strip-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: clamp(0.6rem, 1vw, 0.85rem);
-      margin-top: clamp(0.85rem, 1.4vw, 1.1rem);
-    }
-    .niche-strip {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      padding: 0.75rem 1rem;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-sm);
-      background: var(--surface);
-      text-decoration: none;
-      transition: border-color 200ms ease, background 200ms ease;
-    }
-    .niche-strip:hover {
-      border-color: var(--line-strong);
-      background: var(--surface-2);
-    }
-    .niche-strip__name {
-      font-size: 0.82rem;
-      font-weight: 500;
-      color: var(--ink);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      flex: 1;
-      min-width: 0;
-    }
-    .niche-strip__num {
-      font-family: var(--mono);
-      font-size: 0.95rem;
-      font-weight: 500;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-      font-variant-numeric: tabular-nums;
-      flex-shrink: 0;
-    }
-    .niche-strip__arrow {
-      width: 16px; height: 16px;
-      border-radius: 50%;
-      border: 1px solid var(--line);
-      display: grid; place-items: center;
-      color: var(--muted);
-      flex-shrink: 0;
-      transition: color 160ms ease, transform 180ms ease;
-    }
-    .niche-strip:hover .niche-strip__arrow {
-      color: var(--ink); transform: translateX(2px);
-    }
-    .niche-strip__arrow svg { width: 8px; height: 8px; }
-
-    .niches-note {
-      margin-top: var(--gap-lg);
-      font-size: var(--text-sm);
-      color: var(--faint);
-      text-align: left;
-    }
-
-    /* Responsive */
-    @media (max-width: 900px) {
-      .niche-std-grid { grid-template-columns: repeat(2, 1fr); }
-      .niche-strip-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 1080px) and (min-width: 781px) {
-      .hero-inner {
-        width: calc(100% - 32px);
-        grid-template-columns: 1fr 1fr;
-        gap: 2rem;
-        min-height: auto;
-      }
-      .hero {
-        min-height: auto;
-      }
-      .copy {
-        max-width: 520px;
-        padding: 2rem 0;
-      }
-      .visual {
-        min-height: 320px;
-        max-height: 420px;
-      }
-      #hero-heading {
-        font-size: clamp(36px, 4.5vw, 60px);
-      }
-      .hero-description {
-        font-size: clamp(14px, 1.3vw, 17px);
-      }
-    }
-    @media (max-width: 780px) {
-      .hero {
-        min-height: auto;
-        background: var(--bg) !important;
-      }
-      .hero-inner {
-        width: calc(100% - 24px);
-        min-height: auto;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: flex-start;
-        padding-top: 26px;
-        padding-bottom: 24px;
-        text-align: center;
-      }
-      .copy {
-        max-width: 680px;
-        padding: 0;
-        flex: none;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-      }
-      .visual {
-        position: relative;
-        flex: 0 1 auto;
-        min-height: 180px;
-        max-height: 38vh;
-        height: auto;
-        margin-top: 1rem;
-        order: -1;
-        width: 100%;
-        max-width: 400px;
-      }
-      #hero-heading {
-        max-width: 600px;
-        font-size: clamp(32px, 10vw, 52px);
-        line-height: 1.04;
-        text-align: center;
-      }
-      .hero-description {
-        max-width: 540px;
-        margin-top: 16px;
-        font-size: 15px;
-        line-height: 1.5;
-        text-align: center;
-      }
-      .hero-actions {
-        margin-top: 20px;
-        gap: 8px;
-        justify-content: center;
-      }
-      .hero .btn {
-        min-height: 44px;
-        padding: 0 16px;
-        font-size: 13px;
-      }
-      .proof {
-        margin-top: 16px;
-        gap: 8px 16px;
-        font-size: 12px;
-        justify-content: center;
-      }
-      .hero-marquee { padding: 0.7rem 0; }
-      .hero-marquee__pill { font-size: 13px; letter-spacing: 0.04em; }
-      .hero-marquee__track { gap: 1.25rem; }
-      .hero-marquee::before, .hero-marquee::after { width: 40px; }
-    }
-    @media (max-width: 460px) {
-      .hero-inner { padding-top: 24px; padding-bottom: 20px; }
-      #hero-heading {
-        max-width: 365px;
-        font-size: clamp(28px, 9vw, 42px);
-      }
-      .hero-description {
-        max-width: 350px;
-        font-size: 14px;
-        line-height: 1.48;
-      }
-      .hero-actions {
-        width: 100%;
-        margin-top: 20px;
-      }
-      .hero .btn {
-        flex: 1 1 0;
-        min-width: 0;
-        padding: 0 12px;
-      }
-      .proof {
-        margin-top: 16px;
-        max-width: 360px;
-      }
-      .visual {
-        min-height: 150px;
-        max-height: 32vh;
-        max-width: 320px;
-      }
-      .hero-marquee { padding: 0.6rem 0; }
-      .hero-marquee__pill { font-size: 12px; letter-spacing: 0.03em; }
-      .hero-marquee__track { gap: 1rem; }
-      .hero-marquee::before, .hero-marquee::after { width: 30px; }
-    }
-    @media (max-width: 600px) {
-      .niche-hero-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.65rem;
-      }
-      .niche-hero {
-        min-height: 6rem;
-        padding: 0.75rem;
-      }
-      .niche-hero__num { font-size: 1.6rem; }
-      .niche-hero__name { font-size: 0.7rem; letter-spacing: 0.01em; margin-bottom: 0.35rem; }
-      .niche-hero__meta { font-size: 0.7rem; }
-      .niche-std-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.65rem;
-      }
-      .niche-std {
-        padding: 0.75rem;
-        gap: 0.35rem;
-      }
-      .niche-std__num { font-size: 1.35rem; }
-      .niche-std__name { font-size: 0.75rem; }
-      .niche-std__foot { padding-top: 0.4rem; font-size: 0.7rem; }
-      .niche-strip-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 0.65rem;
-      }
-      .niche-strip {
-        padding: 0.55rem 0.7rem;
-        gap: 0.5rem;
-      }
-      .niche-strip__name { font-size: 0.75rem; }
-      .niche-strip__num { font-size: 0.8rem; }
-    }
-    @media (max-width: 380px) {
-      .niche-hero-grid { grid-template-columns: 1fr; }
-      .niche-hero { min-height: 5rem; }
-      .niche-std-grid { grid-template-columns: 1fr; }
-      .niche-strip-grid { grid-template-columns: 1fr; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      #hero-heading { opacity: 1; transform: none; transition: none; }
-    }
-
-    /* Theme Toggle */
-    .theme-toggle {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      border-radius: 999px;
-      transition: background 180ms ease, color 180ms ease;
-      flex-shrink: 0;
-      color: var(--muted);
-    }
-    .theme-toggle:hover { background: var(--surface-2); color: var(--ink); }
-    .theme-toggle svg { width: 16px; height: 16px; }
-    .mobile-theme-toggle svg { width: 16px; height: 16px; }
-    .theme-toggle .icon-moon { display: block; }
-    .theme-toggle .icon-sun { display: none; }
-    [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
-    [data-theme="dark"] .theme-toggle .icon-sun { display: block; }
-    @media (max-width: 899px) {
-      .header-logo + .nav-pill + .theme-toggle { display: none; }
-      .header-logo-img { display: block; }
-      .header-logo-text { display: none; }
-    }
-    .mobile-theme-toggle {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      padding: 1.05rem 0;
-      font-size: 1.4rem;
-      font-weight: 500;
-      letter-spacing: -0.02em;
-      color: var(--muted);
-      border-bottom: 1px solid var(--line);
-      width: 100%;
-      text-align: left;
-      transition: color 200ms ease, padding-left 200ms ease;
-    }
-    .mobile-theme-toggle:hover, .mobile-theme-toggle:active { color: var(--ink); padding-left: 0.75rem; }
-    .mobile-theme-toggle .icon-moon { display: block; }
-    .mobile-theme-toggle .icon-sun { display: none; }
-    [data-theme="dark"] .mobile-theme-toggle .icon-moon { display: none; }
-    [data-theme="dark"] .mobile-theme-toggle .icon-sun { display: block; }
-
-    /* Dark Theme Overrides */
-    [data-theme="dark"] .site-header.is-scrolled {
-      background: rgba(20, 20, 21, 0.86);
-    }
-    [data-theme="dark"] .nav-pill {
-      background: var(--surface);
-      border-color: var(--line);
-    }
-    [data-theme="dark"] .hero-marquee {
-      border-color: var(--line);
-    }
-    [data-theme="dark"] .hero-marquee::before { background: linear-gradient(to right, var(--bg), transparent); }
-    [data-theme="dark"] .hero-marquee::after { background: linear-gradient(to left, var(--bg), transparent); }
-    [data-theme="dark"] .pricing-card {
-      border-color: var(--line);
-    }
-    [data-theme="dark"] .pricing-card.featured {
-      border-color: var(--ink);
-    }
-    [data-theme="dark"] .faq-item {
-      border-color: var(--line);
-    }
-    [data-theme="dark"] .band { background: var(--bg-soft); }
-    [data-theme="dark"] .faq-item { background: var(--surface); }
-    [data-theme="dark"] .faq-item:hover, [data-theme="dark"] .faq-item.open { background: var(--surface-2); }
-    [data-theme="dark"] .site-footer {
-      background: var(--bg);
-      color: var(--muted);
-      border-color: var(--line);
-    }
-    [data-theme="dark"] .footer-top {
-      border-bottom-color: var(--line);
-    }
-    [data-theme="dark"] .footer-brand .logo { font-family: "Gevora", "Arial Black", Impact, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink); }
-    [data-theme="dark"] .footer-brand p { color: var(--muted); }
-    [data-theme="dark"] .footer-col h4 { color: var(--faint); }
-    [data-theme="dark"] .footer-col a { color: var(--muted); }
-    [data-theme="dark"] .footer-col a:hover { color: var(--ink); }
-    [data-theme="dark"] .footer-bottom {
-      border-top-color: var(--line);
-      color: var(--faint);
-    }
-    [data-theme="dark"] .footer-giant__text { color: var(--ink); }
-    [data-theme="dark"] .cta-box {
-      background: var(--surface);
-      border-color: var(--line);
-    }
-    [data-theme="dark"] .btn-primary {
-      background: #39FF14;
-      color: #141415;
-      border-color: #39FF14;
-    }
-    [data-theme="dark"] .btn-primary:hover {
-      background: #2de010;
-      border-color: #2de010;
-    }
-    [data-theme="dark"] .niche-hero {
-      background: #232325;
-      color: #ffffff;
-    }
-    [data-theme="dark"] .niche-hero .niche-hero__meta strong {
-      color: #ffffff;
-    }
-    [data-theme="dark"] .niche-std {
-      background: var(--surface);
-      border-color: var(--line);
-    }
-
-    /* Pricing */
-    .pricing-grid { display: grid; gap: var(--gap); }
-    @media (min-width: 700px) { .pricing-grid { grid-template-columns: repeat(2, 1fr); } }
-    .pricing-card {
-      border: 1px solid var(--line);
-      border-radius: var(--radius-lg);
-      background: var(--surface);
-      padding: 2rem 1.75rem;
-      display: grid;
-      gap: 0.75rem;
-      transition: border-color 200ms ease, background 200ms ease;
-    }
-    .pricing-card:hover { border-color: var(--line-strong); background: var(--bg-soft); }
-    .pricing-card--featured { border-color: var(--ink); }
-    .pricing-card__name { font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.01em; color: var(--faint); display: flex; align-items: center; gap: 0.5rem; }
-    .pricing-card__price { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: clamp(1.75rem, 3vw, 2.25rem); font-weight: 500; letter-spacing: -0.03em; color: var(--ink); }
-    .pricing-card__price span { font-size: var(--text-sm); font-weight: 400; color: var(--muted); }
-    .pricing-card__desc { color: var(--muted); font-size: var(--text-sm); line-height: 1.55; }
-    .pricing-card .btn { margin-top: 0.75rem; width: 100%; }
-    .member-perk { display: inline-flex; align-items: center; padding: 0.2rem 0.6rem; border-radius: 999px; background: var(--surface-2); color: var(--ink); font-size: 12px; font-weight: 600; }
-    .pricing-badge--sale { display: inline-flex; align-items: center; padding: 0.2rem 0.6rem; border-radius: 999px; background: #ef4444; color: #fff; font-size: 12px; font-weight: 600; }
-
-    /* FAQ - Subframe style */
-    .faq-section { max-width: 720px; margin-inline: auto; }
-    .faq-heading {
-      font-size: clamp(3.5rem, 8vw, 6rem);
-      font-weight: 500;
-      letter-spacing: -0.03em;
-      line-height: 1;
-      color: var(--ink);
-      margin-bottom: 0.5rem;
-    }
-    .faq-subtitle {
-      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
-      font-weight: 400;
-      
-      color: var(--faint);
-      margin-bottom: clamp(2rem, 5vw, 3.5rem);
-    }
-    .faq-list { display: grid; gap: 0.5rem; }
-    .faq-item {
-      border-radius: var(--radius-md);
-      background: var(--bg-soft);
-      overflow: hidden;
-      transition: background 200ms ease;
-    }
-    .faq-item:hover { background: var(--surface-2); }
-    .faq-item.open { background: var(--surface-2); }
-    .faq-q {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      text-align: left;
-      padding: 1.25rem 1.5rem;
-      font-size: clamp(0.95rem, 2vw, 1.1rem);
-      font-weight: 500;
-      letter-spacing: -0.01em;
-      color: var(--ink);
-    }
-    .faq-q svg {
-      width: 16px; height: 16px;
-      color: var(--faint);
-      flex: 0 0 auto;
-      transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .faq-item.open .faq-q svg { transform: rotate(180deg); }
-    .faq-a { max-height: 0; overflow: hidden; transition: max-height 320ms cubic-bezier(0.22, 1, 0.36, 1); }
-    .faq-item.open .faq-a { max-height: 300px; }
-    .faq-a-text {
-      padding: 0 1.5rem 1.25rem;
-      color: var(--muted);
-      font-size: var(--text-sm);
-      line-height: 1.65;
-      max-width: 62ch;
-    }
-    .faq-more { margin-top: var(--gap-lg); font-size: var(--text-sm); color: var(--faint); text-align: left; }
-
-    /* Final CTA */
-    .final-cta-wrap { text-align: center; max-width: 40rem; margin-inline: auto; }
-    .final-cta-title { font-size: clamp(2.1rem, 4.5vw, 3.2rem); font-weight: 500; letter-spacing: -0.03em; line-height: 1.08; margin: 0 0 1rem; }
-    .final-cta-lede { margin-inline: auto; }
-    .final-cta-actions { justify-content: center; margin-top: 1.75rem; }
-
-    /* Footer */
-    .site-footer { background: var(--bg); color: var(--muted); padding: clamp(2.5rem, 5vw, 4rem) 0 0; margin-top: 1rem; }
-    .footer-top { display: grid; gap: 2rem; grid-template-columns: 1fr; padding-bottom: clamp(2rem, 4vw, 3rem); border-bottom: 1px solid var(--line); }
-    @media (min-width: 700px) { .footer-top { grid-template-columns: 26ch 1fr; } }
-    .footer-brand .logo { color: var(--ink); margin-bottom: 0.9rem; }
-    .footer-brand p { color: var(--muted); font-size: var(--text-sm); line-height: 1.55; }
-    .footer-grid { display: grid; gap: 2rem; grid-template-columns: repeat(2, 1fr); }
-    @media (min-width: 700px) { .footer-grid { grid-template-columns: repeat(4, 1fr); } }
-    .footer-col h4 { font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.01em; color: var(--faint); margin-bottom: 0.9rem; }
-    .footer-col a { display: block; color: var(--muted); font-size: var(--text-sm); padding: 0.25rem 0; transition: color 150ms ease; }
-    .footer-col a:hover { color: var(--ink); }
-    .footer-bottom { margin-top: 2rem; padding: 1.25rem 0; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; color: var(--faint); font-size: var(--text-xs); }
-    .footer-giant { width: 100%; padding-top: clamp(0.75rem, 2vw, 2rem); text-align: center; overflow: hidden; }
-    .footer-giant__text { font-family: "Gevora", "Arial Black", Impact, sans-serif; font-size: clamp(2rem, 7.5vw, 10rem); line-height: 0.85; letter-spacing: 0.01em; white-space: nowrap; color: var(--ink); -webkit-user-select: none; user-select: none; display: inline-block; max-width: 100%; }
-
-/* Reveal on scroll */
-    .reveal { opacity: 0; transform: translateY(8px); transition: opacity 400ms ease, transform 400ms cubic-bezier(0.22, 1, 0.36, 1); }
-    .reveal.is-visible { opacity: 1; transform: none; }
-
-    /* Heading fall from above — hidden by default via CSS (no JS flash) */
-    h1:not(.no-heading-fall),
-    h2:not(.no-heading-fall),
-    h3:not(.no-heading-fall) {
-      opacity: 0; transform: translateY(-8px);
-      transition: opacity 400ms ease, transform 400ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    /* Inside .reveal sections: parent reveal triggers heading fall automatically */
-    .reveal h1:not(.no-heading-fall),
-    .reveal h2:not(.no-heading-fall),
-    .reveal h3:not(.no-heading-fall) {
-      transition: opacity 400ms ease 120ms, transform 400ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
-    }
-    .reveal.is-visible h1:not(.no-heading-fall),
-    .reveal.is-visible h2:not(.no-heading-fall),
-    .reveal.is-visible h3:not(.no-heading-fall),
-    h1.is-visible:not(.no-heading-fall),
-    h2.is-visible:not(.no-heading-fall),
-    h3.is-visible:not(.no-heading-fall) {
-      opacity: 1; transform: none;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
-      .reveal { opacity: 1; transform: none; }
-      .reveal h1, .reveal h2, .reveal h3,
-      h1, h2, h3 { opacity: 1; transform: none; }
-      .niche { opacity: 1; transform: none; }
-    }
-      /* Gevora Font */
-    @font-face { font-family: "Gevora"; src: url("public/Gevora font.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
-</style>
-  <link rel="stylesheet" href="/assets/css/large-screens.css">
-  <link rel="stylesheet" href="/assets/css/footer-reveal.css">
-
-  <script src="/assets/js/pricing-data.js"></script>
-  <script src="/assets/js/pricing-apply.js"></script>
+  <script src="assets/js/pricing-data.js"></script>
+  <script src="assets/js/pricing-apply.js"></script>
 <script>!function(w,d,s,u,n,a,b){if(w[n])return;a=w[n]={q:[],t:+new Date,s:[],o:u,track:function(){a.q.push([+new Date].concat([].slice.call(arguments)))},setScope:function(){a.s=[].slice.call(arguments).filter(function(x){return typeof x==="string"});a.q.push([+new Date,"setScope"].concat(a.s))},scope:function(){var c=[].slice.call(arguments);return{track:function(){a.q.push([+new Date].concat([].slice.call(arguments)).concat([{__scope:c}]))}}}};b=d.createElement(s);b.async=1;b.src=u+"/s.js";d.getElementsByTagName(s)[0].parentNode.insertBefore(b,d.getElementsByTagName(s)[0])}(window,document,"script","https://t.whop.tw","whop");whop.setScope("biz_8edR5WnbIzX35t");whop.track("page");</script>
+  <link rel="stylesheet" href="assets/css/refine.css">
+  <link rel="stylesheet" href="/assets/css/popup.css">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PWP5C6SP"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-  <script src="/assets/js/splash.js"></script>
+  <script src="assets/js/splash.js"></script>
   <header class="site-header" id="top">
     <div class="wrap nav">
       <a class="header-logo" href="#top" aria-label="LeadsPitch home"><img src="public/logo.png" alt="" class="header-logo-img"><span class="header-logo-text">LeadsPitch</span></a>
       <nav class="nav-pill" aria-label="Primary">
         <a href="#top" class="active">Home</a>
-        <a href="about">About</a>
+        <a href="about.html">About</a>
         <div class="nav-dropdown">
           <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
             Niches
             <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="nav-dropdown-menu" role="menu">
-            <a href="industries/accounting-finance" role="menuitem">Accounting &amp; Finance</a>
-            <a href="industries/agencies-business" role="menuitem">Agencies &amp; Businesses</a>
-            <a href="industries/automotive" role="menuitem">Automotive</a>
-            <a href="industries/beauty-wellness" role="menuitem">Beauty &amp; Wellness</a>
-            <a href="industries/clinics" role="menuitem">Clinics</a>
-            <a href="industries/construction" role="menuitem">Construction</a>
-            <a href="industries/dentists" role="menuitem">Dentists</a>
-            <a href="industries/education" role="menuitem">Education &amp; Training</a>
-            <a href="industries/events-leisure" role="menuitem">Events &amp; Leisure</a>
-            <a href="industries/food-restaurants" role="menuitem">Food &amp; Restaurants</a>
-            <a href="industries/home-services" role="menuitem">Home Services</a>
-            <a href="industries/hotels-hospitality" role="menuitem">Hotels &amp; More</a>
-            <a href="industries/legal" role="menuitem">Lawyers &amp; Attorneys</a>
-            <a href="industries/logistics" role="menuitem">Logistics</a>
-            <a href="industries/real-estate" role="menuitem">Real Estate</a>
-            <a href="industries/travel-hospitality" role="menuitem">Travel &amp; Hospitality</a>
+            <a href="industries/accounting-finance.html" role="menuitem">Accounting &amp; Finance</a>
+            <a href="industries/agencies-business.html" role="menuitem">Agencies &amp; Businesses</a>
+            <a href="industries/automotive.html" role="menuitem">Automotive</a>
+            <a href="industries/beauty-wellness.html" role="menuitem">Beauty &amp; Wellness</a>
+            <a href="industries/clinics.html" role="menuitem">Clinics</a>
+            <a href="industries/construction.html" role="menuitem">Construction</a>
+            <a href="industries/dentists.html" role="menuitem">Dentists</a>
+            <a href="industries/education.html" role="menuitem">Education &amp; Training</a>
+            <a href="industries/events-leisure.html" role="menuitem">Events &amp; Leisure</a>
+            <a href="industries/food-restaurants.html" role="menuitem">Food &amp; Restaurants</a>
+            <a href="industries/home-services.html" role="menuitem">Home Services</a>
+            <a href="industries/hotels-hospitality.html" role="menuitem">Hotels &amp; More</a>
+            <a href="industries/legal.html" role="menuitem">Lawyers &amp; Attorneys</a>
+            <a href="industries/logistics.html" role="menuitem">Logistics</a>
+            <a href="industries/real-estate.html" role="menuitem">Real Estate</a>
+            <a href="industries/travel-hospitality.html" role="menuitem">Travel &amp; Hospitality</a>
           </div>
         </div>
-        <a href="bundles">Bundles</a>
-        <a href="faq">FAQs</a>
-        <a href="contact">Contact</a>
+        <a href="bundles.html">Bundles</a>
+        <a href="faq.html">FAQs</a>
+        <a href="contact.html">Contact</a>
         <div class="nav-dropdown">
           <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
             Legal
             <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="nav-dropdown-menu" role="menu">
-            <a href="privacy" role="menuitem">Privacy Policy</a>
-            <a href="terms" role="menuitem">Terms of Service</a>
-            <a href="refund" role="menuitem">Refund Policy</a>
+            <a href="privacy.html" role="menuitem">Privacy Policy</a>
+            <a href="terms.html" role="menuitem">Terms of Service</a>
+            <a href="refund.html" role="menuitem">Refund Policy</a>
           </div>
         </div>
       </nav>
-      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
+      
       <div class="nav-right">
         <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
           <span></span>
@@ -1546,28 +260,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
     <div class="mobile-nav-links">
       <a href="#top">Home</a>
-      <a href="about">About</a>
+      <a href="about.html">About</a>
       <button class="mobile-niches-btn" type="button">Niches</button>
-      <a href="bundles">Bundles</a>
-      <a href="faq">FAQs</a>
-      <a href="contact">Contact</a>
+      <a href="bundles.html">Bundles</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Contact</a>
       <button class="mobile-dropdown-toggle" type="button" aria-expanded="false">
         Legal
         <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <div class="mobile-dropdown-panel">
-        <a href="privacy">Privacy Policy</a>
-        <a href="terms">Terms of Service</a>
-        <a href="refund">Refund Policy</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="refund.html">Refund Policy</a>
       </div>
-      <button class="mobile-theme-toggle" type="button" aria-label="Toggle dark mode">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        <span>Dark mode</span>
-      </button>
+      
     </div>
     <div class="mobile-nav-cta">
-      <a class="btn btn-primary" href="bundles">See Bundles</a>
+      <a class="btn btn-primary" href="bundles.html">See Bundles</a>
     </div>
   </div>
   <main>
@@ -1577,7 +287,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h1 id="hero-heading">Get verified<br><span class="muted-word">B2B leads</span></h1>
           <p class="hero-description">
             Verified business leads by industry. Pick a niche, choose a volume,
-            and get a CSV — no software to learn.
+            and get a CSV, no software to learn.
           </p>
           <div class="hero-actions reveal">
             <button class="btn btn-primary" type="button" id="open-industry-popup">Browse all industries <span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
@@ -1595,50 +305,73 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div class="hero-marquee reveal" aria-label="Browse industries">
         <div class="hero-marquee__track">
-          <a class="hero-marquee__pill" href="industries/home-services">Home Services</a>
-          <a class="hero-marquee__pill" href="industries/automotive">Automotive</a>
-          <a class="hero-marquee__pill" href="industries/construction">Construction</a>
-          <a class="hero-marquee__pill" href="industries/agencies-business">Agencies &amp; Businesses</a>
-          <a class="hero-marquee__pill" href="industries/clinics">Clinics</a>
-          <a class="hero-marquee__pill" href="industries/dentists">Dentists</a>
-          <a class="hero-marquee__pill" href="industries/legal">Lawyers &amp; Attorneys</a>
-          <a class="hero-marquee__pill" href="industries/beauty-wellness">Beauty &amp; Wellness</a>
-          <a class="hero-marquee__pill" href="industries/real-estate">Real Estate</a>
-          <a class="hero-marquee__pill" href="industries/accounting-finance">Accounting &amp; Finance</a>
-          <a class="hero-marquee__pill" href="industries/food-restaurants">Food &amp; Restaurants</a>
-          <a class="hero-marquee__pill" href="industries/travel-hospitality">Travel &amp; Hospitality</a>
-          <a class="hero-marquee__pill" href="industries/hotels-hospitality">Hotels &amp; More</a>
-          <a class="hero-marquee__pill" href="industries/education">Education &amp; Training</a>
-          <a class="hero-marquee__pill" href="industries/logistics">Logistics</a>
-          <a class="hero-marquee__pill" href="industries/events-leisure">Events &amp; Leisure</a>
-          <a class="hero-marquee__pill" href="industries/home-services">Home Services</a>
-          <a class="hero-marquee__pill" href="industries/automotive">Automotive</a>
-          <a class="hero-marquee__pill" href="industries/construction">Construction</a>
-          <a class="hero-marquee__pill" href="industries/agencies-business">Agencies &amp; Businesses</a>
-          <a class="hero-marquee__pill" href="industries/clinics">Clinics</a>
-          <a class="hero-marquee__pill" href="industries/dentists">Dentists</a>
-          <a class="hero-marquee__pill" href="industries/legal">Lawyers &amp; Attorneys</a>
-          <a class="hero-marquee__pill" href="industries/beauty-wellness">Beauty &amp; Wellness</a>
-          <a class="hero-marquee__pill" href="industries/real-estate">Real Estate</a>
-          <a class="hero-marquee__pill" href="industries/accounting-finance">Accounting &amp; Finance</a>
-          <a class="hero-marquee__pill" href="industries/food-restaurants">Food &amp; Restaurants</a>
-          <a class="hero-marquee__pill" href="industries/travel-hospitality">Travel &amp; Hospitality</a>
-          <a class="hero-marquee__pill" href="industries/hotels-hospitality">Hotels &amp; More</a>
-          <a class="hero-marquee__pill" href="industries/education">Education &amp; Training</a>
-          <a class="hero-marquee__pill" href="industries/logistics">Logistics</a>
-          <a class="hero-marquee__pill" href="industries/events-leisure">Events &amp; Leisure</a>
+          <a class="hero-marquee__pill" href="industries/home-services.html">Home Services</a>
+          <a class="hero-marquee__pill" href="industries/automotive.html">Automotive</a>
+          <a class="hero-marquee__pill" href="industries/construction.html">Construction</a>
+          <a class="hero-marquee__pill" href="industries/agencies-business.html">Agencies &amp; Businesses</a>
+          <a class="hero-marquee__pill" href="industries/clinics.html">Clinics</a>
+          <a class="hero-marquee__pill" href="industries/dentists.html">Dentists</a>
+          <a class="hero-marquee__pill" href="industries/legal.html">Lawyers &amp; Attorneys</a>
+          <a class="hero-marquee__pill" href="industries/beauty-wellness.html">Beauty &amp; Wellness</a>
+          <a class="hero-marquee__pill" href="industries/real-estate.html">Real Estate</a>
+          <a class="hero-marquee__pill" href="industries/accounting-finance.html">Accounting &amp; Finance</a>
+          <a class="hero-marquee__pill" href="industries/food-restaurants.html">Food &amp; Restaurants</a>
+          <a class="hero-marquee__pill" href="industries/travel-hospitality.html">Travel &amp; Hospitality</a>
+          <a class="hero-marquee__pill" href="industries/hotels-hospitality.html">Hotels &amp; More</a>
+          <a class="hero-marquee__pill" href="industries/education.html">Education &amp; Training</a>
+          <a class="hero-marquee__pill" href="industries/logistics.html">Logistics</a>
+          <a class="hero-marquee__pill" href="industries/events-leisure.html">Events &amp; Leisure</a>
+          <a class="hero-marquee__pill" href="industries/home-services.html">Home Services</a>
+          <a class="hero-marquee__pill" href="industries/automotive.html">Automotive</a>
+          <a class="hero-marquee__pill" href="industries/construction.html">Construction</a>
+          <a class="hero-marquee__pill" href="industries/agencies-business.html">Agencies &amp; Businesses</a>
+          <a class="hero-marquee__pill" href="industries/clinics.html">Clinics</a>
+          <a class="hero-marquee__pill" href="industries/dentists.html">Dentists</a>
+          <a class="hero-marquee__pill" href="industries/legal.html">Lawyers &amp; Attorneys</a>
+          <a class="hero-marquee__pill" href="industries/beauty-wellness.html">Beauty &amp; Wellness</a>
+          <a class="hero-marquee__pill" href="industries/real-estate.html">Real Estate</a>
+          <a class="hero-marquee__pill" href="industries/accounting-finance.html">Accounting &amp; Finance</a>
+          <a class="hero-marquee__pill" href="industries/food-restaurants.html">Food &amp; Restaurants</a>
+          <a class="hero-marquee__pill" href="industries/travel-hospitality.html">Travel &amp; Hospitality</a>
+          <a class="hero-marquee__pill" href="industries/hotels-hospitality.html">Hotels &amp; More</a>
+          <a class="hero-marquee__pill" href="industries/education.html">Education &amp; Training</a>
+          <a class="hero-marquee__pill" href="industries/logistics.html">Logistics</a>
+          <a class="hero-marquee__pill" href="industries/events-leisure.html">Events &amp; Leisure</a>
         </div>
       </div>
+      <aside class="lp-sample" aria-label="Sample rows from a LeadsPitch CSV file">
+        <div class="lp-sample__bar">
+          <span class="lp-sample__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="lp-sample__file">leadspitch_sample.csv</span>
+          <span class="lp-sample__meta">sample preview</span>
+        </div>
+        <div class="lp-sample__scroll">
+          <table class="lp-sample__table">
+            <thead>
+              <tr><th scope="col">Business Name</th><th scope="col">Phone</th><th scope="col">Website</th><th scope="col">Verified Status</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Brightsmile Dental</td><td>(415) 555-0132</td><td>brightsmile.co</td><td><span class="lp-sample__ok">Verified</span></td></tr>
+              <tr><td>Northgate Auto Care</td><td>(206) 555-0178</td><td>northgateauto.com</td><td><span class="lp-sample__ok">Verified</span></td></tr>
+              <tr><td>Cedar &amp; Stone Realty</td><td>(312) 555-0146</td><td>cedarstonehomes.com</td><td><span class="lp-sample__ok">Verified</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="lp-sample__foot">
+          <span>CSV &middot; one-time purchase</span>
+          <span>Business Name &middot; Phone &middot; Website &middot; Location &middot; Rating &middot; Reviews</span>
+        </div>
+      </aside>
     </section>
 
-    <!-- GEO: Self-contained definition block for AI citation (134-167 words) -->
+    <!-- Definition block -->
     <section class="band" id="what-is-leadspitch" aria-labelledby="what-is-title">
       <div class="wrap">
         <div class="section-head">
           <h2 id="what-is-title">What is LeadsPitch?</h2>
         </div>
         <div class="geo-definition" style="max-width:65ch;">
-          <p><strong>LeadsPitch is a B2B data platform that sells verified business lead datasets as downloadable CSV files.</strong> Unlike subscription-based tools like Apollo or ZoomInfo, LeadsPitch offers one-time purchases with no credits, no per-seat fees, and no software to learn. Each dataset includes verified business names, phone numbers, websites, locations, business descriptions, ratings, and review counts across 16 industry verticals including automotive, clinics, construction, real estate, legal, dentists, education, and home services. Pricing starts at $34.99 per dataset. Bundles combine related industries in a one-time purchase from $49.99. All data is provided as CSV files compatible with Excel, Google Sheets, and any CRM.</p>
+          <p><strong>LeadsPitch sells verified business lead data as CSV files you download and keep.</strong> There is no subscription, no credit system, and no per-seat fee, and nothing to install. Every record is checked before it ships: business names, phone numbers, websites, locations, descriptions, ratings, and review counts, covering 16 verticals from automotive and clinics to real estate, legal, and dentists. A single dataset starts at $34.99, and bundles of related industries start at $49.99. The files open in Excel, Google Sheets, or any CRM.</p>
         </div>
       </div>
     </section>
@@ -1660,7 +393,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span class="pricing-card__name">Bundles <span class="member-perk">Best value</span></span>
             <span class="pricing-card__price">From $49.99</span>
             <p class="pricing-card__desc">Buy related industry datasets together in one one-time purchase.</p>
-            <a class="btn btn-primary" href="bundles">See Bundles</a>
+            <a class="btn btn-primary" href="bundles.html">See Bundles</a>
           </div>
         </div>
       </div>
@@ -1712,7 +445,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <tr style="border-bottom:1px solid var(--line);"><td style="padding:0.6rem 1rem;font-weight:500;">Pricing model</td><td style="padding:0.6rem 1rem;">One-time packs, no subscription</td><td style="padding:0.6rem 1rem;">Per-seat subscriptions with credits</td><td style="padding:0.6rem 1rem;">Usage-based, pay per extraction</td></tr>
               <tr style="border-bottom:1px solid var(--line);"><td style="padding:0.6rem 1rem;font-weight:500;">Data verification</td><td style="padding:0.6rem 1rem;">Verified contacts included</td><td style="padding:0.6rem 1rem;">Verification often an add-on</td><td style="padding:0.6rem 1rem;">You verify everything yourself</td></tr>
               <tr style="border-bottom:1px solid var(--line);"><td style="padding:0.6rem 1rem;font-weight:500;">Setup time</td><td style="padding:0.6rem 1rem;">CSV / Excel, ready to use</td><td style="padding:0.6rem 1rem;">Onboarding, tools, integrations</td><td style="padding:0.6rem 1rem;">Infrastructure and code required</td></tr>
-              <tr style="border-bottom:1px solid var(--line);"><td style="padding:0.6rem 1rem;font-weight:500;">Minimum commitment</td><td style="padding:0.6rem 1rem;">None — buy what you need</td><td style="padding:0.6rem 1rem;">Annual contracts are common</td><td style="padding:0.6rem 1rem;">Time and technical effort</td></tr>
+              <tr style="border-bottom:1px solid var(--line);"><td style="padding:0.6rem 1rem;font-weight:500;">Minimum commitment</td><td style="padding:0.6rem 1rem;">None. Buy what you need</td><td style="padding:0.6rem 1rem;">Annual contracts are common</td><td style="padding:0.6rem 1rem;">Time and technical effort</td></tr>
               <tr style="border-bottom:1px solid var(--line);"><td style="padding:0.6rem 1rem;font-weight:500;">Format</td><td style="padding:0.6rem 1rem;">CSV / Excel, ready to use</td><td style="padding:0.6rem 1rem;">API and CRM focused</td><td style="padding:0.6rem 1rem;">Raw unverified data</td></tr>
             </tbody>
           </table>
@@ -1729,28 +462,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <!-- HERO: 4 largest niches â€” dark cards, massive numbers -->
         <div class="niche-hero-grid">
-          <a class="niche-hero reveal" href="industries/home-services" data-tiers="5,25,50,175">
+          <a class="niche-hero reveal" href="industries/home-services.html" data-tiers="5,25,50,175">
             <span class="niche-hero__content">
               <span class="niche-hero__num">0</span>
               <span class="niche-hero__name">Home Services</span>
               <span class="niche-hero__meta">business records <span class="lp-dot" aria-hidden="true"></span> Verified</span>
             </span>
           </a>
-          <a class="niche-hero reveal" href="industries/automotive" data-tiers="5,25,50,155">
+          <a class="niche-hero reveal" href="industries/automotive.html" data-tiers="5,25,50,155">
             <span class="niche-hero__content">
               <span class="niche-hero__num">0</span>
               <span class="niche-hero__name">Automotive</span>
               <span class="niche-hero__meta">business records <span class="lp-dot" aria-hidden="true"></span> Verified</span>
             </span>
           </a>
-          <a class="niche-hero reveal" href="industries/construction" data-tiers="5,25,50,180">
+          <a class="niche-hero reveal" href="industries/construction.html" data-tiers="5,25,50,180">
             <span class="niche-hero__content">
               <span class="niche-hero__num">0</span>
               <span class="niche-hero__name">Construction</span>
               <span class="niche-hero__meta">business records <span class="lp-dot" aria-hidden="true"></span> Verified</span>
             </span>
           </a>
-          <a class="niche-hero reveal" href="industries/agencies-business" data-tiers="5,25,50,130">
+          <a class="niche-hero reveal" href="industries/agencies-business.html" data-tiers="5,25,50,130">
             <span class="niche-hero__content">
               <span class="niche-hero__num">0</span>
               <span class="niche-hero__name">Agencies &amp; Businesses</span>
@@ -1761,37 +494,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <!-- STANDARD: 8 mid-tier niches â€” clean number-forward cards -->
         <div class="niche-std-grid">
-          <a class="niche-std reveal" href="industries/clinics" data-tiers="5,25,50,86">
+          <a class="niche-std reveal" href="industries/clinics.html" data-tiers="5,25,50,86">
             <span class="niche-std__num">0</span>
             <span class="niche-std__name">Clinics</span>
             <span class="niche-std__foot"><span>Verified business records</span><span class="niche-std__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
           </a>
-          <a class="niche-std reveal" href="industries/dentists" data-tiers="5,25,76">
+          <a class="niche-std reveal" href="industries/dentists.html" data-tiers="5,25,76">
             <span class="niche-std__num">0</span>
             <span class="niche-std__name">Dentists</span>
             <span class="niche-std__foot"><span>Verified business records</span><span class="niche-std__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
           </a>
-          <a class="niche-std reveal" href="industries/legal" data-tiers="5,25,50">
+          <a class="niche-std reveal" href="industries/legal.html" data-tiers="5,25,50">
             <span class="niche-std__num">0</span>
             <span class="niche-std__name">Lawyers &amp; Attorneys</span>
             <span class="niche-std__foot"><span>Verified business records</span><span class="niche-std__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
           </a>
-          <a class="niche-std reveal" href="industries/beauty-wellness" data-tiers="5,25,50,170">
+          <a class="niche-std reveal" href="industries/beauty-wellness.html" data-tiers="5,25,50,170">
             <span class="niche-std__num">0</span>
             <span class="niche-std__name">Beauty &amp; Wellness</span>
             <span class="niche-std__foot"><span>Verified business records</span><span class="niche-std__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
           </a>
-          <a class="niche-std reveal" href="industries/real-estate" data-tiers="5,25,50">
+          <a class="niche-std reveal" href="industries/real-estate.html" data-tiers="5,25,50">
             <span class="niche-std__num">0</span>
             <span class="niche-std__name">Real Estate</span>
             <span class="niche-std__foot"><span>Verified business records</span><span class="niche-std__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
           </a>
-          <a class="niche-std reveal" href="industries/accounting-finance" data-tiers="5,25,75">
+          <a class="niche-std reveal" href="industries/accounting-finance.html" data-tiers="5,25,75">
             <span class="niche-std__num">0</span>
             <span class="niche-std__name">Accounting &amp; Finance</span>
             <span class="niche-std__foot"><span>Verified business records</span><span class="niche-std__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
           </a>
-          <a class="niche-std reveal" href="industries/food-restaurants" data-tiers="5,25,50,100">
+          <a class="niche-std reveal" href="industries/food-restaurants.html" data-tiers="5,25,50,100">
             <span class="niche-std__num">0</span>
             <span class="niche-std__name">Food &amp; Restaurants</span>
             <span class="niche-std__foot"><span>Verified business records</span><span class="niche-std__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
@@ -1800,34 +533,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <!-- COMPACT: 6 smaller niches â€” horizontal strips, fast scan -->
         <div class="niche-strip-grid">
-          <a class="niche-strip reveal" href="industries/hotels-hospitality" data-tiers="5,25,65">
+          <a class="niche-strip reveal" href="industries/hotels-hospitality.html" data-tiers="5,25,65">
             <span class="niche-strip__name">Hotels &amp; More</span>
             <span class="niche-strip__num">0</span>
             <span class="niche-strip__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </a>
-          <a class="niche-strip reveal" href="industries/education" data-tiers="5,25,140">
+          <a class="niche-strip reveal" href="industries/education.html" data-tiers="5,25,140">
             <span class="niche-strip__name">Education &amp; Training</span>
             <span class="niche-strip__num">0</span>
             <span class="niche-strip__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </a>
-          <a class="niche-strip reveal" href="industries/logistics" data-tiers="5,25,50,58">
+          <a class="niche-strip reveal" href="industries/logistics.html" data-tiers="5,25,50,58">
             <span class="niche-strip__name">Logistics</span>
             <span class="niche-strip__num">0</span>
             <span class="niche-strip__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </a>
-          <a class="niche-strip reveal" href="industries/events-leisure" data-tiers="5,25,50,125">
+          <a class="niche-strip reveal" href="industries/events-leisure.html" data-tiers="5,25,50,125">
             <span class="niche-strip__name">Events &amp; Leisure</span>
             <span class="niche-strip__num">0</span>
             <span class="niche-strip__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </a>
-          <a class="niche-strip reveal" href="industries/travel-hospitality" data-tiers="5,25,65">
+          <a class="niche-strip reveal" href="industries/travel-hospitality.html" data-tiers="5,25,65">
             <span class="niche-strip__name">Travel &amp; Hospitality</span>
             <span class="niche-strip__num">0</span>
             <span class="niche-strip__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </a>
         </div>
 
-        <p class="muted niches-note">More niches added regularly. Don't see yours? <a class="link-inline" href="contact">Ask us</a>.</p>
+        <p class="muted niches-note">More niches added regularly. Don't see yours? <a class="link-inline" href="contact.html">Ask us</a>.</p>
       </div>
     </section>
 
@@ -1900,19 +633,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div></div>
           </div>
         </div>
-        <p class="muted faq-more">More questions? <a class="link-inline" href="faq">See all FAQs</a> or <a class="link-inline" href="contact">contact us</a>.</p>
+        <p class="muted faq-more">More questions? <a class="link-inline" href="faq.html">See all FAQs</a> or <a class="link-inline" href="contact.html">contact us</a>.</p>
       </div>
     </section>
 
     <section class="band reveal">
       <div class="wrap final-cta-wrap">
-        <h2 class="display final-cta-title">Your next <span class="text-fade">verified dataset</span> is ready to download</h2>
+        <h2 class="display final-cta-title">Find your niche, <span class="text-fade">download the CSV</span></h2>
         <p class="lede final-cta-lede">Pick a niche, choose a plan, and get a CSV ready to use in any spreadsheet or CRM.</p>
         <div class="hero-actions final-cta-actions">
           <button class="btn btn-primary" type="button" id="open-industry-popup-cta">Browse B2B datasets</button>
-          <a class="btn btn-ghost" href="contact">Contact us</a>
+          <a class="btn btn-ghost" href="contact.html">Contact us</a>
         </div>
-        <p class="final-cta-lede">Or email us directly at <a href="mailto:contact@leadspitch.com">contact@leadspitch.com</a></p>
+        <p class="final-cta-lede">Or email us directly at <a href="mailto:contact@leadspitch.com">contact@leadspitch.com</a> or <a href="mailto:mail.leadspitch@gmail.com">mail.leadspitch@gmail.com</a></p>
       </div>
     </section>
   </main>
@@ -1922,327 +655,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="footer-brand">
         <p class="logo">LeadsPitch</p>
         <p>Verified B2B lead data, provided as CSV. One-time purchases across 16 niches.</p>
-        <p class="footer-email"><a href="mailto:contact@leadspitch.com">contact@leadspitch.com</a></p>
+        <p class="footer-email"><a href="mailto:contact@leadspitch.com">contact@leadspitch.com</a><br><a href="mailto:mail.leadspitch@gmail.com">mail.leadspitch@gmail.com</a></p>
       </div>
       <div class="footer-grid">
         <div class="footer-col">
           <h4>Product</h4>
           <a href="#how-it-works">How it works</a>
           <a href="#niches">Niches</a>
-          <a href="bundles">B2B datasets</a>
+          <a href="bundles.html">B2B datasets</a>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
-          <a href="about">About</a>
-          <a href="contact">Contact</a>
-          <a href="faq">FAQ</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="faq.html">FAQ</a>
         </div>
         <div class="footer-col">
           <h4>Legal</h4>
-          <a href="privacy">Privacy Policy</a>
-          <a href="terms">Terms of Service</a>
-          <a href="refund">Refund Policy</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="refund.html">Refund Policy</a>
         </div>
         <div class="footer-col">
           <h4>Popular</h4>
-          <a href="industries/real-estate">Real Estate leads</a>
-          <a href="industries/clinics">Clinics leads</a>
-          <a href="industries/dentists">Dentists leads</a>
-          <a href="industries/legal">Lawyers leads</a>
+          <a href="industries/real-estate.html">Real Estate leads</a>
+          <a href="industries/clinics.html">Clinics leads</a>
+          <a href="industries/dentists.html">Dentists leads</a>
+          <a href="industries/legal.html">Lawyers leads</a>
         </div>
       </div>
     </div>
     <div class="wrap footer-bottom">
       <span>&copy; <span id="y"></span> LeadsPitch</span>
-      <span>Verified B2B data, ready to use.</span>
+      <span>Verified B2B data, one flat price.</span>
     </div>
     <div class="footer-giant" id="footer-giant">
       <span class="footer-giant__text" id="giant-text">LEADSPITCH</span>
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var header = document.querySelector(".site-header");
-      var year = document.getElementById("y");
-      if (year) year.textContent = String(new Date().getFullYear());
-
-      function onScroll() {
-        if (!header) return;
-        header.classList.toggle("is-scrolled", window.scrollY > 8);
-      }
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-
-      var toggle = document.querySelector(".nav-toggle");
-      var panel = document.getElementById("mobile-nav");
-      if (toggle && panel) {
-        var closeBtn = panel.querySelector(".mobile-close");
-        function openNav() {
-          toggle.setAttribute("aria-expanded", "true");
-          toggle.setAttribute("aria-label", "Close menu");
-          panel.classList.add("open");
-          document.body.style.overflow = "hidden";
-        }
-        function closeNav() {
-          toggle.setAttribute("aria-expanded", "false");
-          toggle.setAttribute("aria-label", "Open menu");
-          panel.classList.remove("open");
-          document.body.style.overflow = "";
-        }
-        toggle.addEventListener("click", function () {
-          if (toggle.getAttribute("aria-expanded") === "true") closeNav(); else openNav();
-        });
-        if (closeBtn) closeBtn.addEventListener("click", closeNav);
-        panel.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeNav); });
-      }
-
-      document.querySelectorAll(".faq-item").forEach(function (item) {
-        var btn = item.querySelector(".faq-q");
-        if (!btn) return;
-        btn.addEventListener("click", function () {
-          var isOpen = item.classList.contains("open");
-          document.querySelectorAll(".faq-item.open").forEach(function (el) {
-            el.classList.remove("open");
-            var b = el.querySelector(".faq-q");
-            if (b) b.setAttribute("aria-expanded", "false");
-          });
-          if (!isOpen) {
-            item.classList.add("open");
-            btn.setAttribute("aria-expanded", "true");
-          }
-        });
-      });
-
-      document.querySelectorAll(".nav-dropdown").forEach(function (dropdown) {
-        var t = dropdown.querySelector(".nav-dropdown-toggle");
-        if (!t) return;
-        t.addEventListener("click", function (e) {
-          e.stopPropagation();
-          var wasOpen = dropdown.classList.contains("open");
-          document.querySelectorAll(".nav-dropdown.open").forEach(function (d) {
-            d.classList.remove("open");
-            d.querySelector(".nav-dropdown-toggle").setAttribute("aria-expanded", "false");
-          });
-          if (!wasOpen) {
-            dropdown.classList.add("open");
-            t.setAttribute("aria-expanded", "true");
-          }
-        });
-      });
-      document.addEventListener("click", function () {
-        document.querySelectorAll(".nav-dropdown.open").forEach(function (d) {
-          d.classList.remove("open");
-          d.querySelector(".nav-dropdown-toggle").setAttribute("aria-expanded", "false");
-        });
-      });
-
-      document.querySelectorAll(".mobile-dropdown-toggle").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var p = btn.nextElementSibling;
-          if (!p) return;
-          var isOpen = btn.getAttribute("aria-expanded") === "true";
-          btn.setAttribute("aria-expanded", isOpen ? "false" : "true");
-          p.classList.toggle("open");
-        });
-      });
-
-      var revealEls = document.querySelectorAll(".reveal");
-      if ("IntersectionObserver" in window) {
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-visible");
-              io.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12 });
-        revealEls.forEach(function (el) { io.observe(el); });
-      } else {
-        revealEls.forEach(function (el) { el.classList.add("is-visible"); });
-      }
-
-      /* Heading fall — standalone headings outside .reveal get their own observer */
-      (function () {
-        if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-        if (!("IntersectionObserver" in window)) return;
-        var hIo = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-visible");
-              hIo.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12 });
-        document.querySelectorAll("h1:not(#hero-heading):not(.no-heading-fall), h2:not(.no-heading-fall), h3:not(.no-heading-fall)").forEach(function (h) {
-          if (!h.closest(".reveal") && !h.closest(".site-footer")) hIo.observe(h);
-        });
-      })();
-
-      (function () {
-        function parseList(v) {
-          return v.split(",").map(function (s) { return parseFloat(s.trim()); });
-        }
-        function fmtK(v) {
-          if (v >= 1000) {
-            return (v / 1000).toFixed(2).replace(/0+$/, "").replace(/\.$/, "") + "M";
-          }
-          if (Number.isInteger(v)) return v + "K";
-          return v.toFixed(1).replace(/\.0$/, "") + "K";
-        }
-
-        var allCards = Array.prototype.slice.call(document.querySelectorAll("[data-tiers]"));
-        if (!allCards.length) return;
-
-        var globalMax = 0;
-        allCards.forEach(function (c) {
-          var tiers = parseList(c.getAttribute("data-tiers"));
-          c._tiers = tiers;
-          var top = Math.max.apply(null, tiers);
-          if (top > globalMax) globalMax = top;
-        });
-
-        var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-        /* Hero cards: build sparkline bars + animate number */
-        var heroes = Array.prototype.slice.call(document.querySelectorAll(".niche-hero[data-tiers]"));
-        heroes.forEach(function (card) {
-          var tiers = card._tiers;
-          var top = Math.max.apply(null, tiers);
-
-          var num = card.querySelector(".niche-hero__num");
-
-          if (reduced || !("IntersectionObserver" in window)) {
-            if (num) num.textContent = fmtK(top);
-            return;
-          }
-
-          var started = false;
-          var io = new IntersectionObserver(function (entries) {
-            if (started) return;
-            entries.forEach(function (entry) {
-              if (!entry.isIntersecting) return;
-              started = true;
-              io.disconnect();
-              if (!num) return;
-              var start = null;
-              function step(ts) {
-                if (start === null) start = ts;
-                var p = Math.min(1, (ts - start) / 1000);
-                var eased = 1 - Math.pow(1 - p, 3);
-                num.textContent = fmtK(top * eased);
-                if (p < 1) requestAnimationFrame(step);
-              }
-              requestAnimationFrame(step);
-            });
-          }, { threshold: 0.25 });
-          io.observe(card);
-        });
-
-        /* Standard cards: animate number + email */
-        var stds = Array.prototype.slice.call(document.querySelectorAll(".niche-std[data-tiers]"));
-        stds.forEach(function (card) {
-          var tiers = card._tiers;
-          var top = Math.max.apply(null, tiers);
-
-          var num = card.querySelector(".niche-std__num");
-
-          if (reduced || !("IntersectionObserver" in window)) {
-            if (num) num.textContent = fmtK(top);
-            card.classList.add("is-visible");
-            return;
-          }
-
-          var started = false;
-          var io = new IntersectionObserver(function (entries) {
-            if (started) return;
-            entries.forEach(function (entry) {
-              if (!entry.isIntersecting) return;
-              started = true;
-              io.disconnect();
-              card.classList.add("is-visible");
-              if (!num) return;
-              var start = null;
-              function step(ts) {
-                if (start === null) start = ts;
-                var p = Math.min(1, (ts - start) / 1000);
-                var eased = 1 - Math.pow(1 - p, 3);
-                num.textContent = fmtK(top * eased);
-                if (p < 1) requestAnimationFrame(step);
-              }
-              requestAnimationFrame(step);
-            });
-          }, { threshold: 0.25 });
-          io.observe(card);
-        });
-
-        /* Compact strips: just set the final number */
-        var strips = Array.prototype.slice.call(document.querySelectorAll(".niche-strip[data-tiers]"));
-        strips.forEach(function (card) {
-          var tiers = card._tiers;
-          var top = Math.max.apply(null, tiers);
-          var num = card.querySelector(".niche-strip__num");
-          if (num) num.textContent = fmtK(top);
-        });
-      })();
-
-      (function () {
-        var container = document.getElementById("footer-giant");
-        var text = document.getElementById("giant-text");
-        if (!container || !text) return;
-        var MAX_PX = 192;
-        function fit() {
-          var avail = container.offsetWidth;
-          if (!avail) return;
-          text.style.fontSize = "100px";
-          var textW = text.offsetWidth;
-          if (!textW) return;
-          var size = Math.floor((avail / textW) * 100);
-          text.style.fontSize = Math.min(size, MAX_PX) + "px";
-        }
-        fit(); setTimeout(fit,100); setTimeout(fit,300); setTimeout(fit,600); setTimeout(fit,1000);
-        var rt; window.addEventListener("resize",function(){ if(rt) clearTimeout(rt); rt=setTimeout(fit,100); });
-      })();
-
-          /* Theme Toggle */
-    (function () {
-      var root = document.documentElement;
-      var toggles = document.querySelectorAll(".theme-toggle, .mobile-theme-toggle");
-      var mql = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
-      var hasSaved = (function () { try { return localStorage.getItem("theme") !== null; } catch (e) { return false; } })();
-      function current() { return root.getAttribute("data-theme") === "light" ? "light" : "dark"; }
-      function updateToggleLabel() {
-        var isLight = current() === "light";
-        for (var i = 0; i < toggles.length; i++) {
-          var span = toggles[i].querySelector("span");
-          if (span) span.textContent = isLight ? "Light mode" : "Dark mode";
-          toggles[i].setAttribute("aria-label", isLight ? "Switch to dark mode" : "Switch to light mode");
-        }
-      }
-      function setTheme(theme) {
-        root.setAttribute("data-theme", theme);
-        try { localStorage.setItem("theme", theme); } catch (e) {}
-        hasSaved = true;
-        updateToggleLabel();
-      }
-      function toggleTheme() { setTheme(current() === "light" ? "dark" : "light"); }
-      function onSystemChange() {
-        if (hasSaved) return;
-        root.setAttribute("data-theme", mql.matches ? "light" : "dark");
-        updateToggleLabel();
-      }
-      updateToggleLabel();
-      for (var i = 0; i < toggles.length; i++) {
-        toggles[i].addEventListener("click", toggleTheme);
-      }
-      if (mql) {
-        if (mql.addEventListener) mql.addEventListener("change", onSystemChange);
-        else if (mql.addListener) mql.addListener(onSystemChange);
-      }
-    })();
-
-    })();
-  </script>
+  <script src="assets/js/pages/index.js"></script>
 
   <!-- Industry Popup -->
   <div class="industry-popup-overlay" id="industry-popup" role="dialog" aria-modal="true" aria-label="Browse all industries">
@@ -2254,78 +706,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </button>
       </div>
       <div class="industry-popup__list">
-        <a class="industry-popup__link" href="industries/accounting-finance">Accounting &amp; Finance</a>
-        <a class="industry-popup__link" href="industries/agencies-business">Agencies &amp; Businesses</a>
-        <a class="industry-popup__link" href="industries/automotive">Automotive</a>
-        <a class="industry-popup__link" href="industries/beauty-wellness">Beauty &amp; Wellness</a>
-        <a class="industry-popup__link" href="industries/clinics">Clinics</a>
-        <a class="industry-popup__link" href="industries/construction">Construction</a>
-        <a class="industry-popup__link" href="industries/dentists">Dentists</a>
-        <a class="industry-popup__link" href="industries/education">Education &amp; Training</a>
-        <a class="industry-popup__link" href="industries/events-leisure">Events &amp; Leisure</a>
-        <a class="industry-popup__link" href="industries/food-restaurants">Food &amp; Restaurants</a>
-        <a class="industry-popup__link" href="industries/home-services">Home Services</a>
-        <a class="industry-popup__link" href="industries/hotels-hospitality">Hotels &amp; More</a>
-        <a class="industry-popup__link" href="industries/legal">Lawyers &amp; Attorneys</a>
-        <a class="industry-popup__link" href="industries/logistics">Logistics</a>
-        <a class="industry-popup__link" href="industries/real-estate">Real Estate</a>
-        <a class="industry-popup__link" href="industries/travel-hospitality">Travel &amp; Hospitality</a>
+        <a class="industry-popup__link" href="industries/accounting-finance.html">Accounting &amp; Finance</a>
+        <a class="industry-popup__link" href="industries/agencies-business.html">Agencies &amp; Businesses</a>
+        <a class="industry-popup__link" href="industries/automotive.html">Automotive</a>
+        <a class="industry-popup__link" href="industries/beauty-wellness.html">Beauty &amp; Wellness</a>
+        <a class="industry-popup__link" href="industries/clinics.html">Clinics</a>
+        <a class="industry-popup__link" href="industries/construction.html">Construction</a>
+        <a class="industry-popup__link" href="industries/dentists.html">Dentists</a>
+        <a class="industry-popup__link" href="industries/education.html">Education &amp; Training</a>
+        <a class="industry-popup__link" href="industries/events-leisure.html">Events &amp; Leisure</a>
+        <a class="industry-popup__link" href="industries/food-restaurants.html">Food &amp; Restaurants</a>
+        <a class="industry-popup__link" href="industries/home-services.html">Home Services</a>
+        <a class="industry-popup__link" href="industries/hotels-hospitality.html">Hotels &amp; More</a>
+        <a class="industry-popup__link" href="industries/legal.html">Lawyers &amp; Attorneys</a>
+        <a class="industry-popup__link" href="industries/logistics.html">Logistics</a>
+        <a class="industry-popup__link" href="industries/real-estate.html">Real Estate</a>
+        <a class="industry-popup__link" href="industries/travel-hospitality.html">Travel &amp; Hospitality</a>
       </div>
     </div>
   </div>
-  <script>
-    (function () {
-      var overlay = document.getElementById("industry-popup");
-      var openBtn = document.getElementById("open-industry-popup");
-      var openBtnCta = document.getElementById("open-industry-popup-cta");
-      var openBtnPricing = document.getElementById("open-industry-popup-pricing");
-      var closeBtn = document.getElementById("close-industry-popup");
-      if (!overlay || !openBtn || !closeBtn) return;
-      function openPopup() {
-        overlay.classList.add("open");
-        document.body.style.overflow = "hidden";
-        closeBtn.focus();
-      }
-      function closePopup() {
-        overlay.classList.remove("open");
-        document.body.style.overflow = "";
-      }
-      openBtn.addEventListener("click", openPopup);
-      if (openBtnCta) openBtnCta.addEventListener("click", openPopup);
-      if (openBtnPricing) openBtnPricing.addEventListener("click", openPopup);
-      var mobileNichesBtn = document.querySelector(".mobile-niches-btn");
-      if (mobileNichesBtn) {
-        mobileNichesBtn.addEventListener("click", function () {
-          var mobilePanel = document.getElementById("mobile-nav");
-          var mobileToggle = document.querySelector(".nav-toggle");
-          if (mobilePanel) mobilePanel.classList.remove("open");
-          if (mobileToggle) {
-            mobileToggle.setAttribute("aria-expanded", "false");
-            mobileToggle.setAttribute("aria-label", "Open menu");
-          }
-          document.body.style.overflow = "";
-          setTimeout(openPopup, 100);
-        });
-      }
-      closeBtn.addEventListener("click", closePopup);
-      overlay.addEventListener("click", function (e) { if (e.target === overlay) closePopup(); });
-      document.addEventListener("keydown", function (e) { if (e.key === "Escape" && overlay.classList.contains("open")) closePopup(); });
-    })();
-  </script>
-  <script src="/assets/js/search-data.js"></script>
-  <script src="/assets/js/search.js"></script>
-  <script>
-    // Hero heading fall animation
-    (function() {
-      var heading = document.getElementById('hero-heading');
-      if (!heading) return;
-      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        heading.classList.add('hero-visible');
-        return;
-      }
-      setTimeout(function() { heading.classList.add('hero-visible'); }, 100);
-    })();
-  </script>
+  <script src="assets/js/pages/index.2.js"></script>
+  <script src="assets/js/search-data.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/pages/index.3.js"></script>
   <script type="module">
     import * as THREE from 'three';
     import { OrbitControls }      from 'three/addons/controls/OrbitControls.js';
@@ -2773,7 +1176,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       new ResizeObserver(onResize).observe(container);
     }
   </script>
-  <script src="/assets/js/footer-reveal.js" defer></script>
-  <script src="/assets/js/construction.js" defer></script>
+  <script src="assets/js/footer-reveal.js" defer></script>
+  <script src="assets/js/construction.js" defer></script>
+  <script src="/assets/js/packs.js"></script>
+  <script src="/assets/js/popup.js" defer></script>
 </body>
 </html>

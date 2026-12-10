@@ -1,0 +1,20 @@
+window.PACKS = {
+  'accounting-finance': { name: 'Accounting & Finance' },
+  'agencies-business': { name: 'Agencies & Businesses' },
+  'automotive': { name: 'Automotive' },
+  'beauty-wellness': { name: 'Beauty & Wellness' },
+  'clinics': { name: 'Clinics' },
+  'construction': { name: 'Construction' },
+  'dentists': { name: 'Dentists' },
+  'education': { name: 'Education & Training' },
+  'events-leisure': { name: 'Events & Leisure' },
+  'food-beverage': { name: 'Food & Beverage' },
+  'food-restaurants': { name: 'Food & Restaurants' },
+  'home-services': { name: 'Home Services' },
+  'hotels-hospitality': { name: 'Hotels & More' },
+  'legal': { name: 'Lawyers & Attorneys' },
+  'logistics': { name: 'Logistics' },
+  'real-estate': { name: 'Real Estate' },
+  'restaurants-cafes': { name: 'Restaurants & Cafes' },
+  'travel-hospitality': { name: 'Travel & Hospitality' }
+};

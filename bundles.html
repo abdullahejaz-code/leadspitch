@@ -8,24 +8,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-PWP5C6SP');</script>
 <!-- End Google Tag Manager -->
   <meta charset="utf-8">
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem("theme");
-        if (t !== "light" && t !== "dark") {
-          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-        }
-        document.documentElement.setAttribute("data-theme", t);
-      } catch (e) {}
-    })();
-  </script>
+  
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="public/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="public/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="public/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="public/apple-touch-icon.png">
   <link rel="manifest" href="public/site.webmanifest">
-  <title>Industry Bundles | LeadsPitch – Leads Pitch</title>
+  <title>Industry Bundles | LeadsPitch</title>
   <meta name="description" content="Four industry bundles with seven one-time options from $49.99. Choose 10K, 25K, or 50K business records per industry, with 11 data fields per record.">
   <meta name="keywords" content="business data bundles, buy multiple lead lists, bulk B2B contact data, multi-industry lead package, bulk lead records, B2B data bundle, industry data pack, 10K business database, 25K business database, 50K business database, leads pitch, lead pitch, leadspitch, leadspitch.com">
   <meta property="og:title" content="Industry Bundles | LeadsPitch">
@@ -64,769 +54,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     ]
   }
   </script>
-  <style>
-    :root {
-      --bg: #ffffff;
-      --bg-elevated: #fafafa;
-      --surface: #ffffff;
-      --surface-2: #f4f4f5;
-      --fg: #171717;
-      --muted: #525252;
-      --faint: #737373;
-      --border: #e4e4e7;
-      --border-soft: #f4f4f5;
-      --accent: #171717;
-      --accent-soft: rgba(17, 17, 17, 0.05);
-      --accent-text: #171717;
-      --accent-green: #39FF14;
-      --success: #10b981;
-      --warning: #f59e0b;
-      --error: #ef4444;
-      --font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace;
-      --radius: 999px;
-      --max: 1120px;
-      --gutter: clamp(1.25rem, 4vw, 2.5rem);
-      --nav-h: 72px;
-      --section-gap: clamp(4rem, 8vw, 6rem);
-    }
+  <link rel="stylesheet" href="assets/css/pages/bundles.css">
+  <link rel="stylesheet" href="assets/css/design-base.css">
+  <link rel="stylesheet" href="assets/css/design-chrome.css">
+  <link rel="stylesheet" href="assets/css/design-components.css">
+  <link rel="stylesheet" href="assets/css/large-screens.css">
+  <link rel="stylesheet" href="assets/css/footer-reveal.css">
 
-    [data-theme="dark"] {
-      --bg: #141415;
-      --bg-elevated: #19191b;
-      --surface: #19191b;
-      --surface-2: #232325;
-      --fg: #ededed;
-      --muted: #a1a1a6;
-      --faint: #85858b;
-      --border: #2c2c2f;
-      --border-soft: #232325;
-      --accent: #f0f0f2;
-      --accent-soft: rgba(240, 240, 242, 0.08);
-      --accent-text: #f0f0f2;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: var(--font-body);
-      font-size: 16px;
-      line-height: 1.6;
-      color: var(--fg);
-      background: var(--bg);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      text-rendering: optimizeLegibility;
-    }
-    img, svg { display: block; max-width: 100%; }
-    a { color: inherit; text-decoration: none; }
-    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
-    ul { list-style: none; }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-    /* --- Layout --- */
-    .wrap { width: min(100% - var(--gutter) * 2, var(--max)); margin-inline: auto; }
-    .wrap--narrow { max-width: var(--max); }
-    /* --- Nav --- */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      height: var(--nav-h);
-      background: transparent;
-      transition: background 200ms ease;
-    }
-    .site-header.is-scrolled {
-      background: rgba(255, 255, 255, 0.92);
-      -webkit-backdrop-filter: blur(20px);
-      backdrop-filter: blur(20px);
-    }
-    .nav {
-      height: var(--nav-h);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      gap: 1rem;
-      position: relative;
-    }
-    .logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.65rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      font-size: 1.05rem;
-      flex-shrink: 0;
-    }
-    .logo img { height: 36px; width: auto; }
-
-    .nav-pill {
-      display: none;
-      align-items: center;
-      gap: 0.125rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 100px;
-      padding: 0.375rem 0.5rem;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-    }
-    .nav-pill a,
-    .nav-pill .nav-dropdown-toggle {
-      font-size: 0.8125rem;
-      font-weight: 500;
-      color: var(--muted);
-      padding: 0.5rem 0.875rem;
-      border-radius: 100px;
-      white-space: nowrap;
-      transition: color 180ms ease, background 180ms ease;
-      text-decoration: none;
-      position: relative;
-    }
-    .nav-pill a:hover,
-    .nav-pill .nav-dropdown-toggle:hover {
-      color: var(--fg);
-      background: var(--surface-2);
-    }
-    .nav-pill a.active {
-      color: var(--fg);
-      background: var(--surface-2);
-      font-weight: 600;
-    }
-
-    .header-logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      text-decoration: none;
-      color: var(--ink);
-      flex-shrink: 0;
-      margin-left: 0.35rem;
-    }
-    .header-logo:hover { opacity: 0.7; }
-    .header-logo-img {
-      width: 48px;
-      height: 48px;
-      border-radius: 10px;
-    }
-    .header-logo-text {
-      font-family: "Gevora", "Arial Black", Impact, sans-serif;
-      font-size: 1.1rem;
-      letter-spacing: 0.04em;
-      font-weight: 400;
-      text-transform: uppercase;
-    }
-
-    .nav-dropdown { position: relative; }
-    .nav-dropdown-toggle {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-      background: none;
-      border: none;
-      cursor: pointer;
-      font: inherit;
-    }
-    .nav-dropdown-toggle svg {
-      width: 10px;
-      height: 10px;
-      transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .nav-dropdown-toggle[aria-expanded="true"] svg {
-      transform: rotate(180deg);
-    }
-
-    .nav-dropdown-menu {
-      position: absolute;
-      top: calc(100% + 12px);
-      left: 50%;
-      max-width: 480px;
-      width: 90vw;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.06);
-      padding: 0.5rem;
-      z-index: 100;
-      opacity: 0;
-      transform: translateX(-50%) scale(0.9) translateY(-8px);
-      transform-origin: top center;
-      pointer-events: none;
-      transition: opacity 250ms cubic-bezier(0.22, 1, 0.36, 1),
-                  transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-    }
-    .nav-dropdown.open .nav-dropdown-menu {
-      opacity: 1;
-      transform: translateX(-50%) scale(1) translateY(0);
-      pointer-events: auto;
-    }
-    .nav-dropdown-menu a {
-      display: flex;
-      align-items: center;
-      padding: 0.55rem 0.75rem;
-      font-size: 0.8rem;
-      font-weight: 500;
-      color: var(--muted);
-      border-radius: 10px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      transition: color 160ms ease, background 160ms ease;
-      text-decoration: none;
-    }
-    .nav-dropdown-menu a:hover {
-      color: var(--fg);
-      background: var(--surface-2);
-    }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      margin-left: auto;
-    }
-
-    .nav-toggle {
-      width: 40px;
-      height: 40px;
-      display: grid;
-      place-items: center;
-      border: none;
-      border-radius: 100px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      transition: background 150ms ease;
-    }
-    .nav-toggle:hover { background: var(--surface-2); }
-    .nav-toggle span {
-      display: block;
-      width: 16px;
-      height: 1.5px;
-      background: var(--fg);
-      position: relative;
-      transition: background 180ms ease;
-    }
-    .nav-toggle span::before,
-    .nav-toggle span::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      width: 100%;
-      height: 1.5px;
-      background: var(--fg);
-      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), opacity 180ms ease;
-    }
-    .nav-toggle span::before { top: -5px; }
-    .nav-toggle span::after { top: 5px; }
-    .nav-toggle[aria-expanded="true"] span { background: transparent; }
-    .nav-toggle[aria-expanded="true"] span::before {
-      top: 0;
-      transform: rotate(45deg);
-    }
-    .nav-toggle[aria-expanded="true"] span::after {
-      top: 0;
-      transform: rotate(-45deg);
-    }
-
-    /* --- Mobile overlay --- */
-    .mobile-panel {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: var(--bg);
-      flex-direction: column;
-      justify-content: center;
-      padding: 5rem var(--gutter) 3rem;
-    }
-    .mobile-panel.open { display: flex; }
-    .mobile-panel .mobile-nav-links {
-      position: relative;
-      z-index: 1;
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-      width: 100%;
-      max-width: 320px;
-    }
-    .mobile-panel .mobile-nav-links a {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      padding: 1.1rem 0;
-      font-size: 1.5rem;
-      font-family: var(--font-display);
-      font-weight: 400;
-      color: var(--muted);
-      letter-spacing: -0.02em;
-      border-bottom: 1px solid var(--border-soft);
-      width: 100%;
-      text-decoration: none;
-      transition: color 200ms ease, padding-left 200ms ease;
-    }
-    .mobile-panel .mobile-nav-links a:hover,
-    .mobile-panel .mobile-nav-links a:active {
-      color: var(--fg);
-      padding-left: 0.75rem;
-    }
-    .mobile-dropdown-toggle {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 1.1rem 0;
-      font-size: 1.5rem;
-      font-family: var(--font-display);
-      font-weight: 400;
-      color: var(--muted);
-      letter-spacing: -0.02em;
-      border: none;
-      background: none;
-      cursor: pointer;
-      width: 100%;
-      text-align: left;
-      border-bottom: 1px solid var(--border-soft);
-      transition: color 200ms ease, padding-left 200ms ease;
-    }
-    .mobile-dropdown-toggle svg {
-      width: 16px;
-      height: 16px;
-      transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .mobile-dropdown-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
-    .mobile-dropdown-toggle:hover { color: var(--fg); padding-left: 0.75rem; }
-    .mobile-dropdown-panel {
-      display: none;
-      flex-direction: column;
-      padding-left: 1rem;
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 350ms cubic-bezier(0.22, 1, 0.36, 1),
-                  opacity 250ms ease;
-      opacity: 0;
-    }
-    .mobile-dropdown-panel.open {
-      display: flex;
-      max-height: 600px;
-      opacity: 1;
-    }
-    .mobile-dropdown-panel a {
-      display: flex;
-      align-items: center;
-      padding: 0.7rem 0;
-      font-size: 1.1rem;
-      font-family: var(--font-display);
-      font-weight: 400;
-      color: var(--faint);
-      border-bottom: 1px solid var(--border-soft);
-      text-decoration: none;
-      transition: color 200ms ease, padding-left 200ms ease;
-    }
-    .mobile-dropdown-panel a:hover { color: var(--fg); padding-left: 0.5rem; }
-    .mobile-panel .mobile-nav-cta {
-      position: relative;
-      z-index: 1;
-      margin-top: 2rem;
-      width: 100%;
-      max-width: 320px;
-    }
-    .mobile-panel .mobile-nav-cta .btn {
-      width: 100%;
-      background: #39FF14;
-      color: #000000;
-      border: none;
-    }
-    .mobile-panel .mobile-nav-cta .btn:hover { background: #2de010; }
-    .mobile-close {
-      position: absolute;
-      top: 1.25rem;
-      right: var(--gutter);
-      z-index: 2;
-      width: 44px;
-      height: 44px;
-      display: grid;
-      place-items: center;
-      border: none;
-      border-radius: 100px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--fg);
-      transition: background 150ms ease;
-    }
-    .mobile-close:hover { background: var(--surface-2); }
-    .mobile-close svg { width: 18px; height: 18px; }
-    @media (min-width: 768px) {
-      .nav-pill { display: inline-flex; margin: 0 auto; }
-      .nav-right { display: none !important; }
-      .mobile-panel { display: none !important; }
-    }
-
-    /* --- Shared --- */
-    .eyebrow {
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      color: var(--faint);
-      margin-bottom: 1.25rem;
-    }
-    .divider {
-      border: none;
-      border-top: 1px solid var(--border-soft);
-      max-width: var(--max);
-      margin: 0 auto;
-    }
-    .divider--wide { max-width: var(--max-wide); }
-
-    /* --- Buttons --- */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.75rem 1.5rem;
-      font-size: 0.9375rem;
-      font-weight: 500;
-      border-radius: var(--radius);
-      cursor: pointer;
-      text-decoration: none;
-      transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
-    }
-    .btn-primary {
-      background: #39FF14;
-      color: #000000;
-      border: 1px solid #39FF14;
-      font-weight: 700;
-    }
-    .btn-primary:hover { background: #2de010; border-color: #2de010; }
-    .btn-outline {
-      background: transparent;
-      color: var(--fg);
-      border: 1px solid var(--border);
-    }
-    .btn-outline:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
-
-    /* --- Breadcrumbs --- */
-    .breadcrumbs {
-      padding: 1.5rem 0 0;
-      font-size: 0.8125rem;
-      color: var(--faint);
-    }
-    .breadcrumbs a { color: var(--muted); transition: color 150ms ease; }
-    .breadcrumbs a:hover { color: var(--fg); }
-    .breadcrumbs .sep { margin: 0 0.4rem; }
-
-    /* --- Hero --- */
-    .hero {
-      padding: clamp(2.5rem, 6vw, 4rem) 0 clamp(5rem, 10vw, 8rem);
-      text-align: center;
-    }
-    .hero h1 {
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: clamp(2rem, 4vw, 3.25rem);
-      font-weight: 700;
-      line-height: 1.12;
-      letter-spacing: -0.025em;
-      color: var(--fg);
-      max-width: 28ch; margin-inline: auto;
-    }
-    .hero-subtitle {
-      margin-top: 1.5rem;
-      font-size: 1.0625rem;
-      line-height: 1.7;
-      color: var(--muted);
-      max-width: 18ch; margin-inline: auto;
-    }
-    .hero--compact { padding: clamp(2rem, 5vw, 3.5rem) 0 clamp(3rem, 6vw, 5rem); }
-    .hero--compact h1 {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 4vw, 3rem);
-      font-weight: 600;
-      line-height: 1.12;
-      letter-spacing: -0.02em;
-      max-width: 28ch; margin: 0.75rem auto;
-    }
-    .hero--compact .hero-sub {
-      font-size: clamp(0.95rem, 1.3vw, 1.05rem);
-      line-height: 1.65;
-      color: var(--muted);
-      max-width: 52ch;
-      margin-inline: auto;
-    }
-
-    /* --- How it works --- */
-    .how-it-works { background: var(--bg-elevated); padding: var(--section-gap) 0; }
-    .how-it-works .wrap { max-width: 720px; text-align: center; }
-    .how-it-works h2 {
-      font-family: var(--font-display);
-      font-size: clamp(1.5rem, 2.8vw, 2.2rem);
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-      margin: 0.75rem 0 1.5rem;
-    }
-    .how-steps { display: grid; gap: 1.5rem; text-align: left; }
-    .how-step { display: flex; gap: 1rem; align-items: start; }
-    .how-step-num {
-      flex-shrink: 0;
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      background: var(--accent);
-      color: #fff;
-      display: grid;
-      place-items: center;
-      font-size: 0.8rem;
-      font-weight: 700;
-    }
-    .how-step strong { display: block; }
-    .how-step p { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
-
-    /* --- Bundles --- */
-    main > section:first-of-type { padding: var(--section-gap) 0; }
-    .bundles-grid {
-      display: grid; gap: 1.5rem;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    }
-    .bundle-card {
-      border: 1px solid var(--border); border-radius: 14px;
-      background: var(--surface); overflow: hidden;
-      display: grid;
-      transition: transform 240ms ease, box-shadow 240ms ease;
-    }
-    .bundle-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 40px -12px rgba(0,0,0,0.25);
-    }
-    .bundle-card-top {
-      padding: 1.5rem 1.5rem 0;
-    }
-    .bundle-name {
-      font-family: var(--font-display); font-size: 1.3rem;
-      font-weight: 700; letter-spacing: -0.02em; color: var(--text);
-      margin: 0; line-height: 1.2;
-    }
-    .bundle-save {
-      display: inline-block; width: fit-content;
-      font-size: 0.78rem; font-weight: 700; color: var(--accent-green, #39FF14);
-      margin-top: 0.5rem; letter-spacing: 0.01em;
-      background: rgba(57, 255, 20, 0.1); padding: 0.2rem 0.6rem;
-      border-radius: 6px;
-    }
-    [data-theme="light"] .bundle-save {
-      color: #16a34a; background: rgba(22, 163, 74, 0.08);
-    }
-    .bundle-tags {
-      display: flex; flex-wrap: wrap; gap: 0.35rem;
-      padding: 0.75rem 1.5rem 0;
-    }
-    .bundle-tag {
-      font-size: 0.7rem; font-weight: 500; color: var(--faint);
-      background: var(--surface-2); padding: 0.2rem 0.55rem;
-      border-radius: 5px; border: 1px solid var(--border-soft);
-    }
-    .bundle-body {
-      padding: 1rem 1.5rem 1.5rem;
-      display: grid; gap: 0.75rem;
-    }
-    .bundle-tiers { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.5rem; }
-    .bundle-tier {
-      display: grid; gap: 0.3rem; padding: 0.9rem 0.6rem;
-      border: 1px solid var(--border-soft); border-radius: 10px; text-align: center;
-      background: var(--bg-elevated);
-      transition: border-color 200ms ease;
-    }
-    .bundle-tier:hover { border-color: var(--border); }
-    .bundle-tier--featured {
-      border-color: var(--accent-green, #39FF14);
-      background: var(--surface);
-      position: relative;
-    }
-    [data-theme="light"] .bundle-tier--featured {
-      border-color: #16a34a;
-    }
-    .bundle-tier-label { font-size: 0.7rem; color: var(--faint); font-weight: 500; letter-spacing: 0.02em; line-height: 1.3; }
-    .bundle-tier-price { display: flex; align-items: baseline; justify-content: center; gap: 0.3rem; }
-    .bundle-old-price { font-size: 0.78rem; color: var(--faint); text-decoration: line-through; }
-    .bundle-new-price { font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; letter-spacing: -0.02em; color: var(--text); }
-    .bundle-tier .btn { margin-top: 0.4rem; }
-    .bundle-industries { font-size: 0.72rem; color: var(--faint); text-align: center; line-height: 1.5; margin: 0; padding-top: 0.25rem; border-top: 1px solid var(--border-soft); }
-    .btn-sm { min-height: 36px; padding: 0.45rem 0.9rem; font-size: 0.8125rem; }
-    @media (max-width: 699px) { .bundles-grid { grid-template-columns: 1fr; } .bundle-tiers { grid-template-columns: 1fr 1fr; } }
-    @media (max-width: 420px) { .bundle-tiers { grid-template-columns: 1fr; } }
-
-    /* --- CTA --- */
-    .bottom-cta {
-      padding: var(--section-gap) 0;
-      text-align: center;
-    }
-    .bottom-cta .cta-center h2 {
-      font-family: var(--font-display);
-      font-size: clamp(1.5rem, 2.5vw, 2rem);
-      font-weight: 600;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.75rem;
-    }
-    .bottom-cta .cta-center p {
-      font-size: 1rem;
-      line-height: 1.7;
-      color: var(--muted);
-      margin-bottom: 1.75rem;
-      max-width: 42ch;
-      margin-inline: auto;
-    }
-    .bottom-cta .cta-actions-row {
-      display: flex;
-      gap: 0.75rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    /* Checkout Modal */
-    .checkout-modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.85);backdrop-filter:blur(8px);z-index:99999;display:none;align-items:center;justify-content:center;padding:1rem;opacity:0;transition:opacity .25s ease;isolation:isolate}
-    .checkout-modal-overlay.active{display:flex;opacity:1}
-    .checkout-modal{background:#1a1a1e;border:1px solid rgba(255,255,255,0.1);border-radius:16px;width:100%;max-width:520px;height:auto;max-height:90vh;display:flex;flex-direction:column;overflow:hidden;position:relative;box-shadow:0 25px 80px rgba(0,0,0,0.6),0 0 0 1px rgba(255,255,255,0.05);transform:translateY(20px);transition:transform .3s cubic-bezier(0.22,1,0.36,1);z-index:1}
-    .checkout-modal-overlay.active .checkout-modal{transform:translateY(0)}
-    .checkout-modal-header{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid rgba(255,255,255,0.1);background:#1a1a1e;position:relative;z-index:2;flex-shrink:0}
-    .checkout-modal-header h3{margin:0;font-size:1rem;font-weight:600;color:#fff}
-    .checkout-modal-close{width:32px;height:32px;border-radius:8px;border:none;background:rgba(255,255,255,0.1);color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .15s,color .15s}
-    .checkout-modal-close:hover{background:rgba(255,255,255,0.2)}
-    .checkout-modal-body{padding:0;flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;background:#1a1a1e}
-    .checkout-modal-body iframe{width:100%!important;min-height:600px!important;border:none!important}
-    .whop-checkout-container{width:100%;min-height:600px;background:#1a1a1e}
-    @media(max-width:520px){.checkout-modal{max-width:100%;max-height:100vh;border-radius:0;height:100%}.checkout-modal-overlay{padding:0}.checkout-modal-body iframe{min-height:500px!important}}
-    @media(min-height:800px){.checkout-modal{max-height:85vh}}
-
-    /* Footer */
-    .site-footer { background: #ffffff; color: #374151; padding: clamp(2.5rem, 5vw, 4rem) 0 0; margin-top: 1rem; }
-    .footer-top { display: grid; gap: 2rem; grid-template-columns: 1fr; padding-bottom: clamp(2rem, 4vw, 3rem); border-bottom: 1px solid #e5e7eb; }
-    @media (min-width: 700px) { .footer-top { grid-template-columns: 26ch 1fr; } }
-    .footer-brand .logo { font-family: "Gevora", "Arial Black", Impact, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; color: #0a0a0c; margin-bottom: 0.9rem; }
-    .footer-brand p { color: #6b7280; font-size: var(--text-sm); line-height: 1.55; }
-    .footer-grid { display: grid; gap: 2rem; grid-template-columns: repeat(2, 1fr); }
-    @media (min-width: 700px) { .footer-grid { grid-template-columns: repeat(4, 1fr); } }
-    .footer-col h4 { font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.01em; color: #9ca3af; margin-bottom: 0.9rem; }
-    .footer-col a { display: block; color: #6b7280; font-size: var(--text-sm); padding: 0.25rem 0; transition: color 150ms ease; }
-    .footer-col a:hover { color: #0a0a0c; }
-    .footer-bottom { margin-top: 2rem; padding: 1.25rem 0; border-top: 1px solid #e5e7eb; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; color: #9ca3af; font-size: var(--text-xs); }
-    .footer-giant { width: 100%; padding-top: clamp(0.75rem, 2vw, 2rem); text-align: center; }
-    .footer-giant__text { font-family: "Gevora", "Arial Black", Impact, sans-serif; font-size: clamp(2rem, 7.5vw, 12rem); line-height: 0.85; letter-spacing: 0.01em; white-space: nowrap; color: #0a0a0c; user-select: none; }
-
-    /* --- Reveal --- */
-    @media (prefers-reduced-motion: no-preference) {
-      .reveal {
-        opacity: 0;
-        transform: translateY(8px);
-        transition: opacity 400ms ease, transform 400ms ease;
-      }
-      .reveal.is-in { opacity: 1; transform: none; }
-    }
-    /* Heading fall from above — hidden by default via CSS (no JS flash) */
-    h1:not(.no-heading-fall), h2:not(.no-heading-fall), h3:not(.no-heading-fall) {
-      opacity: 0; transform: translateY(-8px);
-      transition: opacity 400ms ease, transform 400ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal h1:not(.no-heading-fall), .reveal h2:not(.no-heading-fall), .reveal h3:not(.no-heading-fall) {
-      transition: opacity 400ms ease 120ms, transform 400ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
-    }
-    .reveal.is-in h1:not(.no-heading-fall), .reveal.is-in h2:not(.no-heading-fall), .reveal.is-in h3:not(.no-heading-fall),
-    h1.is-in:not(.no-heading-fall), h2.is-in:not(.no-heading-fall), h3.is-in:not(.no-heading-fall) {
-      opacity: 1; transform: none;
-    }
-
-    /* --- Mobile --- */
-    @media (max-width: 767px) {
-      .cta-actions { flex-direction: column; }
-      .cta-actions .btn { width: 100%; justify-content: center; }
-      .hero h1 { max-width: 100%; }
-    }
-    
-  /* Theme Toggle */
-    .theme-toggle {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      border-radius: 999px;
-      transition: background 180ms ease, color 180ms ease;
-      flex-shrink: 0;
-      color: var(--muted);
-    }
-    .theme-toggle:hover { background: var(--surface-2); color: var(--fg); }
-    .theme-toggle svg { width: 16px; height: 16px; }
-    .theme-toggle .icon-moon { display: block; }
-    .theme-toggle .icon-sun { display: none; }
-    [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
-    [data-theme="dark"] .theme-toggle .icon-sun { display: block; }
-    @media (max-width: 767px) {
-      .header-logo + .nav-pill + .theme-toggle { display: none; }
-      .header-logo-img { display: block; }
-      .header-logo-text { display: none; }
-    }
-    .mobile-theme-toggle {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      padding: 1.1rem 0;
-      font-size: 1.5rem;
-      font-family: var(--font-display);
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      color: var(--muted);
-      border-bottom: 1px solid var(--border-soft);
-      width: 100%;
-      text-align: left;
-      transition: color 200ms ease, padding-left 200ms ease;
-    }
-    .mobile-theme-toggle:hover, .mobile-theme-toggle:active { color: var(--fg); padding-left: 0.75rem; }
-    .mobile-theme-toggle .icon-moon { display: block; }
-    .mobile-theme-toggle .icon-sun { display: none; }
-    [data-theme="dark"] .mobile-theme-toggle .icon-moon { display: none; }
-    [data-theme="dark"] .mobile-theme-toggle .icon-sun { display: block; }
-
-    /* Dark Theme Overrides */
-    [data-theme="dark"] .site-header.is-scrolled { background: rgba(0, 0, 0, 0.86); }
-    [data-theme="dark"] .nav-pill { background: var(--surface); border-color: var(--border); }
-    [data-theme="dark"] .site-footer { background: var(--bg); color: #d1d5db; border-color: var(--border); }
-    [data-theme="dark"] .footer-top { border-bottom-color: var(--border); }
-    [data-theme="dark"] .footer-brand .logo { color: #ffffff; }
-    [data-theme="dark"] .footer-brand p { color: #9ca3af; }
-    [data-theme="dark"] .footer-col h4 { color: #9ca3af; }
-    [data-theme="dark"] .footer-col a { color: #9ca3af; }
-    [data-theme="dark"] .footer-col a:hover { color: #ffffff; }
-    [data-theme="dark"] .footer-bottom { border-top-color: var(--border); color: #6b7280; }
-    [data-theme="dark"] .footer-giant__text { color: #ffffff; }
-    [data-theme="dark"] .btn-primary,
-    [data-theme="dark"] .btn-primary:hover,
-    [data-theme="dark"] .mobile-nav-cta .btn,
-    [data-theme="dark"] .mobile-nav-cta .btn:hover { background: #39FF14; color: #000000; border-color: #39FF14; }
-    [data-theme="dark"] .btn-primary:hover,
-    [data-theme="dark"] .mobile-nav-cta .btn:hover { background: #2de010; border-color: #2de010; }
-      /* Gevora Font */
-    @font-face { font-family: "Gevora"; src: url("public/Gevora font.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
-
-    /* Hero Marquee */
-    .hero-marquee { overflow: hidden; position: relative; padding: 0.85rem 0; margin-top: 2rem; }
-    .hero-marquee::before, .hero-marquee::after { content: ''; position: absolute; top: 0; bottom: 0; width: 60px; z-index: 2; pointer-events: none; }
-    .hero-marquee::before { left: 0; background: linear-gradient(to right, var(--bg), transparent); }
-    .hero-marquee::after { right: 0; background: linear-gradient(to left, var(--bg), transparent); }
-    .hero-marquee__track { display: flex; gap: 2rem; width: max-content; animation: marquee-scroll 40s linear infinite; }
-    .hero-marquee:hover .hero-marquee__track { animation-play-state: paused; }
-    .hero-marquee__pill { flex-shrink: 0; font-size: 15px;  font-weight: 400; letter-spacing: 0.06em; color: var(--faint); text-decoration: none; white-space: nowrap; transition: color 0.2s; }
-    .hero-marquee__pill:hover { color: var(--fg); }
-    @keyframes marquee-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-    @media (prefers-reduced-motion: reduce) {
-      .hero-marquee__track { animation: none !important; }
-      .reveal h1, .reveal h2, .reveal h3, h1, h2, h3 { opacity: 1; transform: none; }
-    }
-</style>
-  <link rel="stylesheet" href="/assets/css/large-screens.css">
-  <link rel="stylesheet" href="/assets/css/footer-reveal.css">
-
-  <script src="/assets/js/pricing-data.js"></script>
-  <script src="/assets/js/pricing-apply.js"></script>
+  <script src="assets/js/pricing-data.js"></script>
+  <script src="assets/js/pricing-apply.js"></script>
 <script>!function(w,d,s,u,n,a,b){if(w[n])return;a=w[n]={q:[],t:+new Date,s:[],o:u,track:function(){a.q.push([+new Date].concat([].slice.call(arguments)))},setScope:function(){a.s=[].slice.call(arguments).filter(function(x){return typeof x==="string"});a.q.push([+new Date,"setScope"].concat(a.s))},scope:function(){var c=[].slice.call(arguments);return{track:function(){a.q.push([+new Date].concat([].slice.call(arguments)).concat([{__scope:c}]))}}}};b=d.createElement(s);b.async=1;b.src=u+"/s.js";d.getElementsByTagName(s)[0].parentNode.insertBefore(b,d.getElementsByTagName(s)[0])}(window,document,"script","https://t.whop.tw","whop");whop.setScope("biz_8edR5WnbIzX35t");whop.track("page");</script>
   <style id="bundle-catalog-css">
     /* Bundle catalog extras */
@@ -834,8 +70,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .bundle-tier-cta { width: 100%; }
     .bundle-tier-note { font-size: 0.7rem; color: var(--faint); }
     .bundle-tier-total { font-size: 0.68rem; color: var(--muted); line-height: 1.35; }
-    .bundle-tier-badge { font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #16a34a; }
-    [data-theme="dark"] .bundle-tier-badge { color: #39FF14; }
+    .bundle-tier-badge { font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
     .bundle-tiers--1 { grid-template-columns: 1fr; }
     @media (min-width: 421px) { .bundle-tiers--2 { grid-template-columns: repeat(2, 1fr); } }
     .bundle-fields { border-top: 1px solid var(--border-soft); padding-top: 0.75rem; }
@@ -848,63 +83,72 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .bundle-fields li::before { content: "\2713"; position: absolute; left: 0; color: var(--success); font-size: 0.65rem; }
     @media (max-width: 420px) { .bundle-fields ul { grid-template-columns: 1fr; } }
   </style>
+  <link rel="stylesheet" href="assets/css/refine.css">
+  <link rel="stylesheet" href="/assets/css/popup.css">
+  <style>
+    /* Selection summary from the lead popup */
+    #lp-selection { margin-top: 1.5rem; }
+    .lp-selection { border: 1px solid var(--border-soft, #e4e4e7); border-radius: 14px; padding: 20px 24px; background: #fff; }
+    .lp-selection-label { margin: 0 0 10px; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted, #525252); }
+    .lp-selection-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .lp-selection-list li { padding: 5px 12px; border: 1px solid #2536E0; border-radius: 999px; color: #2536E0; font-size: 0.8rem; font-weight: 600; }
+    .lp-selection-size { margin: 12px 0 0; color: var(--muted, #525252); font-size: 0.85rem; }
+    .lp-selection .btn { margin-top: 14px; }
+  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PWP5C6SP"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-  <script src="/assets/js/splash.js"></script>
+  <script src="assets/js/splash.js"></script>
 
   <header class="site-header" id="top">
     <div class="wrap nav">            
-      <a class="header-logo" href="/" aria-label="LeadsPitch home"><img src="public/logo.png" alt="" class="header-logo-img"><span class="header-logo-text">LeadsPitch</span></a>
+      <a class="header-logo" href="index.html" aria-label="LeadsPitch home"><img src="public/logo.png" alt="" class="header-logo-img"><span class="header-logo-text">LeadsPitch</span></a>
               <nav class="nav-pill" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="about">About</a>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
         <div class="nav-dropdown">
           <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
             Niches
             <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="nav-dropdown-menu" role="menu">
-            <a href="industries/accounting-finance" role="menuitem">Accounting &amp; Finance</a>
-            <a href="industries/agencies-business" role="menuitem">Agencies &amp; Businesses</a>
-            <a href="industries/automotive" role="menuitem">Automotive</a>
-            <a href="industries/beauty-wellness" role="menuitem">Beauty &amp; Wellness</a>
-            <a href="industries/clinics" role="menuitem">Clinics</a>
-            <a href="industries/construction" role="menuitem">Construction</a>
-            <a href="industries/dentists" role="menuitem">Dentists</a>
-            <a href="industries/education" role="menuitem">Education &amp; Training</a>
-            <a href="industries/events-leisure" role="menuitem">Events &amp; Leisure</a>
-            <a href="industries/food-restaurants" role="menuitem">Food &amp; Restaurants</a>
-            <a href="industries/home-services" role="menuitem">Home Services</a>
-            <a href="industries/hotels-hospitality" role="menuitem">Hotels &amp; More</a>
-            <a href="industries/legal" role="menuitem">Lawyers &amp; Attorneys</a>
-            <a href="industries/logistics" role="menuitem">Logistics</a>
-            <a href="industries/real-estate" role="menuitem">Real Estate</a>
-            <a href="industries/travel-hospitality" role="menuitem">Travel &amp; Hospitality</a>
+            <a href="industries/accounting-finance.html" role="menuitem">Accounting &amp; Finance</a>
+            <a href="industries/agencies-business.html" role="menuitem">Agencies &amp; Businesses</a>
+            <a href="industries/automotive.html" role="menuitem">Automotive</a>
+            <a href="industries/beauty-wellness.html" role="menuitem">Beauty &amp; Wellness</a>
+            <a href="industries/clinics.html" role="menuitem">Clinics</a>
+            <a href="industries/construction.html" role="menuitem">Construction</a>
+            <a href="industries/dentists.html" role="menuitem">Dentists</a>
+            <a href="industries/education.html" role="menuitem">Education &amp; Training</a>
+            <a href="industries/events-leisure.html" role="menuitem">Events &amp; Leisure</a>
+            <a href="industries/food-restaurants.html" role="menuitem">Food &amp; Restaurants</a>
+            <a href="industries/home-services.html" role="menuitem">Home Services</a>
+            <a href="industries/hotels-hospitality.html" role="menuitem">Hotels &amp; More</a>
+            <a href="industries/legal.html" role="menuitem">Lawyers &amp; Attorneys</a>
+            <a href="industries/logistics.html" role="menuitem">Logistics</a>
+            <a href="industries/real-estate.html" role="menuitem">Real Estate</a>
+            <a href="industries/travel-hospitality.html" role="menuitem">Travel &amp; Hospitality</a>
           </div>
         </div>
-        <a href="bundles">Bundles</a>
-        <a href="faq">FAQs</a>
-        <a href="contact">Contact</a>
+        <a href="bundles.html">Bundles</a>
+        <a href="faq.html">FAQs</a>
+        <a href="contact.html">Contact</a>
         <div class="nav-dropdown">
           <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
             Legal
             <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="nav-dropdown-menu" role="menu">
-            <a href="privacy" role="menuitem">Privacy Policy</a>
-            <a href="terms" role="menuitem">Terms of Service</a>
-            <a href="refund" role="menuitem">Refund Policy</a>
+            <a href="privacy.html" role="menuitem">Privacy Policy</a>
+            <a href="terms.html" role="menuitem">Terms of Service</a>
+            <a href="refund.html" role="menuitem">Refund Policy</a>
           </div>
         </div>
       </nav>
-      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.05 8.05 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.14 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
+      
       <div class="nav-right">
 <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
           <span></span>
@@ -918,50 +162,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg>
     </button>
         <div class="mobile-nav-links">
-      <a href="/">Home</a>
-      <a href="about">About</a>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
       <button class="mobile-dropdown-toggle" type="button" aria-expanded="false">
         Niches
         <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <div class="mobile-dropdown-panel">
-        <a href="industries/accounting-finance">Accounting &amp; Finance</a>
-        <a href="industries/agencies-business">Agencies &amp; Businesses</a>
-        <a href="industries/automotive">Automotive</a>
-        <a href="industries/beauty-wellness">Beauty &amp; Wellness</a>
-        <a href="industries/clinics">Clinics</a>
-        <a href="industries/construction">Construction</a>
-        <a href="industries/dentists">Dentists</a>
-        <a href="industries/education">Education &amp; Training</a>
-        <a href="industries/events-leisure">Events &amp; Leisure</a>
-        <a href="industries/food-restaurants">Food &amp; Restaurants</a>
-        <a href="industries/home-services">Home Services</a>
-        <a href="industries/hotels-hospitality">Hotels &amp; More</a>
-        <a href="industries/legal">Lawyers &amp; Attorneys</a>
-        <a href="industries/logistics">Logistics</a>
-        <a href="industries/real-estate">Real Estate</a>
-        <a href="industries/travel-hospitality">Travel &amp; Hospitality</a>
+        <a href="industries/accounting-finance.html">Accounting &amp; Finance</a>
+        <a href="industries/agencies-business.html">Agencies &amp; Businesses</a>
+        <a href="industries/automotive.html">Automotive</a>
+        <a href="industries/beauty-wellness.html">Beauty &amp; Wellness</a>
+        <a href="industries/clinics.html">Clinics</a>
+        <a href="industries/construction.html">Construction</a>
+        <a href="industries/dentists.html">Dentists</a>
+        <a href="industries/education.html">Education &amp; Training</a>
+        <a href="industries/events-leisure.html">Events &amp; Leisure</a>
+        <a href="industries/food-restaurants.html">Food &amp; Restaurants</a>
+        <a href="industries/home-services.html">Home Services</a>
+        <a href="industries/hotels-hospitality.html">Hotels &amp; More</a>
+        <a href="industries/legal.html">Lawyers &amp; Attorneys</a>
+        <a href="industries/logistics.html">Logistics</a>
+        <a href="industries/real-estate.html">Real Estate</a>
+        <a href="industries/travel-hospitality.html">Travel &amp; Hospitality</a>
       </div>
-      <a href="bundles">Bundles</a>
-      <a href="faq">FAQs</a>
-      <a href="contact">Contact</a>
+      <a href="bundles.html">Bundles</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Contact</a>
       <button class="mobile-dropdown-toggle" type="button" aria-expanded="false">
         Legal
         <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <div class="mobile-dropdown-panel">
-        <a href="privacy">Privacy Policy</a>
-        <a href="terms">Terms of Service</a>
-        <a href="refund">Refund Policy</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="refund.html">Refund Policy</a>
       </div>
-      <button class="mobile-theme-toggle" type="button" aria-label="Toggle dark mode">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.05 8.05 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.14 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        <span>Dark mode</span>
-      </button>
+      
     </div>
     <div class="mobile-nav-cta">
-      <a class="btn-primary" href="bundles">See Bundles</a>
+      <a class="btn-primary" href="bundles.html">See Bundles</a>
     </div>
   </div>
 
@@ -970,11 +210,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- Breadcrumbs -->
     <div class="wrap">
       <nav class="breadcrumbs reveal" aria-label="Breadcrumb">
-        <a href="/">Home</a>
+        <a href="index.html">Home</a>
         <span class="sep" aria-hidden="true">/</span>
         <span aria-current="page">Bundles</span>
       </nav>
     </div>
+
+    <!-- Selection from the lead popup -->
+    <section class="wrap" id="lp-selection" hidden>
+      <div class="lp-selection">
+        <p class="lp-selection-label">Your selection</p>
+        <ul class="lp-selection-list" id="lp-selection-list"></ul>
+        <p class="lp-selection-size" id="lp-selection-size" hidden></p>
+        <a class="btn btn-outline btn-sm" href="/">Back to home</a>
+      </div>
+    </section>
 
     <!-- Hero -->
     <section class="hero hero--compact">
@@ -983,40 +233,63 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="reveal hero-sub">Four bundles, seven one-time options from $49.99. Buy related industry datasets together, with 10K, 25K, or 50K business records per industry and 11 data fields per record.</p>
         <div class="hero-marquee reveal" aria-label="Browse industries">
         <div class="hero-marquee__track">
-          <a class="hero-marquee__pill" href="industries/home-services">Home Services</a>
-          <a class="hero-marquee__pill" href="industries/automotive">Automotive</a>
-          <a class="hero-marquee__pill" href="industries/construction">Construction</a>
-          <a class="hero-marquee__pill" href="industries/agencies-business">Agencies &amp; Businesses</a>
-          <a class="hero-marquee__pill" href="industries/clinics">Clinics</a>
-          <a class="hero-marquee__pill" href="industries/dentists">Dentists</a>
-          <a class="hero-marquee__pill" href="industries/legal">Lawyers &amp; Attorneys</a>
-          <a class="hero-marquee__pill" href="industries/beauty-wellness">Beauty &amp; Wellness</a>
-          <a class="hero-marquee__pill" href="industries/real-estate">Real Estate</a>
-          <a class="hero-marquee__pill" href="industries/accounting-finance">Accounting &amp; Finance</a>
-          <a class="hero-marquee__pill" href="industries/food-restaurants">Food &amp; Restaurants</a>
-          <a class="hero-marquee__pill" href="industries/travel-hospitality">Travel &amp; Hospitality</a>
-          <a class="hero-marquee__pill" href="industries/hotels-hospitality">Hotels &amp; More</a>
-          <a class="hero-marquee__pill" href="industries/education">Education &amp; Training</a>
-          <a class="hero-marquee__pill" href="industries/logistics">Logistics</a>
-          <a class="hero-marquee__pill" href="industries/events-leisure">Events &amp; Leisure</a>
-          <a class="hero-marquee__pill" href="industries/home-services">Home Services</a>
-          <a class="hero-marquee__pill" href="industries/automotive">Automotive</a>
-          <a class="hero-marquee__pill" href="industries/construction">Construction</a>
-          <a class="hero-marquee__pill" href="industries/agencies-business">Agencies &amp; Businesses</a>
-          <a class="hero-marquee__pill" href="industries/clinics">Clinics</a>
-          <a class="hero-marquee__pill" href="industries/dentists">Dentists</a>
-          <a class="hero-marquee__pill" href="industries/legal">Lawyers &amp; Attorneys</a>
-          <a class="hero-marquee__pill" href="industries/beauty-wellness">Beauty &amp; Wellness</a>
-          <a class="hero-marquee__pill" href="industries/real-estate">Real Estate</a>
-          <a class="hero-marquee__pill" href="industries/accounting-finance">Accounting &amp; Finance</a>
-          <a class="hero-marquee__pill" href="industries/food-restaurants">Food &amp; Restaurants</a>
-          <a class="hero-marquee__pill" href="industries/travel-hospitality">Travel &amp; Hospitality</a>
-          <a class="hero-marquee__pill" href="industries/hotels-hospitality">Hotels &amp; More</a>
-          <a class="hero-marquee__pill" href="industries/education">Education &amp; Training</a>
-          <a class="hero-marquee__pill" href="industries/logistics">Logistics</a>
-          <a class="hero-marquee__pill" href="industries/events-leisure">Events &amp; Leisure</a>
+          <a class="hero-marquee__pill" href="industries/home-services.html">Home Services</a>
+          <a class="hero-marquee__pill" href="industries/automotive.html">Automotive</a>
+          <a class="hero-marquee__pill" href="industries/construction.html">Construction</a>
+          <a class="hero-marquee__pill" href="industries/agencies-business.html">Agencies &amp; Businesses</a>
+          <a class="hero-marquee__pill" href="industries/clinics.html">Clinics</a>
+          <a class="hero-marquee__pill" href="industries/dentists.html">Dentists</a>
+          <a class="hero-marquee__pill" href="industries/legal.html">Lawyers &amp; Attorneys</a>
+          <a class="hero-marquee__pill" href="industries/beauty-wellness.html">Beauty &amp; Wellness</a>
+          <a class="hero-marquee__pill" href="industries/real-estate.html">Real Estate</a>
+          <a class="hero-marquee__pill" href="industries/accounting-finance.html">Accounting &amp; Finance</a>
+          <a class="hero-marquee__pill" href="industries/food-restaurants.html">Food &amp; Restaurants</a>
+          <a class="hero-marquee__pill" href="industries/travel-hospitality.html">Travel &amp; Hospitality</a>
+          <a class="hero-marquee__pill" href="industries/hotels-hospitality.html">Hotels &amp; More</a>
+          <a class="hero-marquee__pill" href="industries/education.html">Education &amp; Training</a>
+          <a class="hero-marquee__pill" href="industries/logistics.html">Logistics</a>
+          <a class="hero-marquee__pill" href="industries/events-leisure.html">Events &amp; Leisure</a>
+          <a class="hero-marquee__pill" href="industries/home-services.html">Home Services</a>
+          <a class="hero-marquee__pill" href="industries/automotive.html">Automotive</a>
+          <a class="hero-marquee__pill" href="industries/construction.html">Construction</a>
+          <a class="hero-marquee__pill" href="industries/agencies-business.html">Agencies &amp; Businesses</a>
+          <a class="hero-marquee__pill" href="industries/clinics.html">Clinics</a>
+          <a class="hero-marquee__pill" href="industries/dentists.html">Dentists</a>
+          <a class="hero-marquee__pill" href="industries/legal.html">Lawyers &amp; Attorneys</a>
+          <a class="hero-marquee__pill" href="industries/beauty-wellness.html">Beauty &amp; Wellness</a>
+          <a class="hero-marquee__pill" href="industries/real-estate.html">Real Estate</a>
+          <a class="hero-marquee__pill" href="industries/accounting-finance.html">Accounting &amp; Finance</a>
+          <a class="hero-marquee__pill" href="industries/food-restaurants.html">Food &amp; Restaurants</a>
+          <a class="hero-marquee__pill" href="industries/travel-hospitality.html">Travel &amp; Hospitality</a>
+          <a class="hero-marquee__pill" href="industries/hotels-hospitality.html">Hotels &amp; More</a>
+          <a class="hero-marquee__pill" href="industries/education.html">Education &amp; Training</a>
+          <a class="hero-marquee__pill" href="industries/logistics.html">Logistics</a>
+          <a class="hero-marquee__pill" href="industries/events-leisure.html">Events &amp; Leisure</a>
         </div>
         </div>
+        <aside class="lp-sample" aria-label="Sample rows from a LeadsPitch CSV file">
+          <div class="lp-sample__bar">
+            <span class="lp-sample__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="lp-sample__file">leadspitch_sample.csv</span>
+            <span class="lp-sample__meta">sample preview</span>
+          </div>
+          <div class="lp-sample__scroll">
+            <table class="lp-sample__table">
+              <thead>
+                <tr><th scope="col">Business Name</th><th scope="col">Phone</th><th scope="col">Website</th><th scope="col">Verified Status</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Brightsmile Dental</td><td>(415) 555-0132</td><td>brightsmile.co</td><td><span class="lp-sample__ok">Verified</span></td></tr>
+                <tr><td>Northgate Auto Care</td><td>(206) 555-0178</td><td>northgateauto.com</td><td><span class="lp-sample__ok">Verified</span></td></tr>
+                <tr><td>Cedar &amp; Stone Realty</td><td>(312) 555-0146</td><td>cedarstonehomes.com</td><td><span class="lp-sample__ok">Verified</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="lp-sample__foot">
+            <span>CSV &middot; one-time purchase</span>
+            <span>Business Name &middot; Phone &middot; Website &middot; Location &middot; Rating &middot; Reviews</span>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -1035,15 +308,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <span class="bundle-tag">Home Services</span>
             </div>
             <div class="bundle-body">
-              <div class="bundle-tiers bundle-tiers--3">
-                <div class="bundle-tier">
+              <div class="bundle-tabs">
+                <div class="bundle-tabs__list" role="tablist" aria-label="Starter Duo Pack: records per industry">
+                  <button class="bundle-tab" type="button" role="tab" aria-selected="false" data-tier="0">10K<span>Starter</span></button>
+                  <button class="bundle-tab is-active" type="button" role="tab" aria-selected="true" data-tier="1" data-featured="true">25K<span>Growth</span></button>
+                  <button class="bundle-tab" type="button" role="tab" aria-selected="false" data-tier="2">50K<span>Professional</span></button>
+                </div>
+                <div class="bundle-panel" role="tabpanel" data-tier="0">
                   <span class="bundle-tier-label">Starter · 10K per industry</span>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$49.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">20,000 business records total</span>
                   <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="starter-duo-starter" type="button">Get Starter</button>
                 </div>
-                <div class="bundle-tier bundle-tier--featured">
+                <div class="bundle-panel is-active" role="tabpanel" data-tier="1" data-featured="true">
                   <span class="bundle-tier-label">Growth · 25K per industry</span>
                   <span class="bundle-tier-badge">Most Popular</span>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$99.99</span></div>
@@ -1051,7 +329,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <span class="bundle-tier-total">50,000 business records total</span>
                   <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="starter-duo-growth" type="button">Get Growth</button>
                 </div>
-                <div class="bundle-tier">
+                <div class="bundle-panel" role="tabpanel" data-tier="2">
                   <span class="bundle-tier-label">Professional · 50K per industry</span>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$169.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
@@ -1129,15 +407,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <span class="bundle-tag">Travel &amp; Hospitality</span>
             </div>
             <div class="bundle-body">
-              <div class="bundle-tiers bundle-tiers--2">
-                <div class="bundle-tier">
+              <div class="bundle-tabs">
+                <div class="bundle-tabs__list" role="tablist" aria-label="Hospitality &amp; Food Pack: records per industry">
+                  <button class="bundle-tab" type="button" role="tab" aria-selected="false" data-tier="0">10K<span>Starter</span></button>
+                  <button class="bundle-tab is-active" type="button" role="tab" aria-selected="true" data-tier="1" data-featured="true">25K<span>Growth</span></button>
+                </div>
+                <div class="bundle-panel" role="tabpanel" data-tier="0">
                   <span class="bundle-tier-label">Starter · 10K per industry</span>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$49.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">20,000 business records total</span>
                   <button class="btn btn-outline btn-sm bundle-tier-cta" data-plan="hospitality-food-starter" type="button">Get Starter</button>
                 </div>
-                <div class="bundle-tier bundle-tier--featured">
+                <div class="bundle-panel is-active" role="tabpanel" data-tier="1" data-featured="true">
                   <span class="bundle-tier-label">Growth · 25K per industry</span>
                   <span class="bundle-tier-badge">Most Popular</span>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$99.99</span></div>
@@ -1205,6 +487,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <p class="bundle-industries">Includes: Lawyers &amp; Attorneys + Agencies &amp; Businesses + Accounting &amp; Finance</p>
             </div>
           </article>
+
+    <script>
+      (function () {
+        document.addEventListener("click", function (e) {
+          var tab = e.target && e.target.closest ? e.target.closest(".bundle-tab") : null;
+          if (!tab) return;
+          var root = tab.closest(".bundle-tabs");
+          if (!root) return;
+          var idx = tab.getAttribute("data-tier");
+          root.querySelectorAll(".bundle-tab").forEach(function (b) {
+            var on = b.getAttribute("data-tier") === idx;
+            b.classList.toggle("is-active", on);
+            b.setAttribute("aria-selected", on ? "true" : "false");
+          });
+          root.querySelectorAll(".bundle-panel").forEach(function (pl) {
+            pl.classList.toggle("is-active", pl.getAttribute("data-tier") === idx);
+          });
+        });
+      })();
+    </script>
+
           <!-- catalog:end -->
         </div>
       </div>
@@ -1216,15 +519,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h2 class="reveal">Three steps to bundled data</h2>
         <div class="how-steps reveal">
           <div class="how-step">
-            <span class="how-step-num">1</span>
+            <span class="how-step-num">01</span>
             <div><strong>Pick a bundle</strong><p>Choose from four bundles that group related industries.</p></div>
           </div>
           <div class="how-step">
-            <span class="how-step-num">2</span>
+            <span class="how-step-num">02</span>
             <div><strong>Select record volume</strong><p>Pick 10K, 25K, or 50K business records per industry, where available.</p></div>
           </div>
           <div class="how-step">
-            <span class="how-step-num">3</span>
+            <span class="how-step-num">03</span>
             <div><strong>Get your data</strong><p>Receive verified datasets for all industries in one delivery.</p></div>
           </div>
         </div>
@@ -1238,8 +541,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h2>Need a single niche instead?</h2>
           <p>Browse all 16 industries and buy individual datasets.</p>
           <div class="cta-actions-row">
-            <a class="btn btn-primary" href="industries">Browse industries</a>
-            <a class="btn btn-outline" href="contact">Contact us</a>
+            <a class="btn btn-primary" href="industries.html">Browse industries</a>
+            <a class="btn btn-outline" href="contact.html">Contact us</a>
           </div>
         </div>
       </div>
@@ -1252,185 +555,74 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="footer-brand">
         <p class="logo">LeadsPitch</p>
         <p>Verified B2B lead data, provided as CSV. One-time purchases across 16 niches.</p>
-        <p style="margin-top:0.75rem"><a href="mailto:contact@leadspitch.com" style="color:var(--faint);font-size:var(--text-sm);text-decoration:none;transition:color 150ms ease;">contact@leadspitch.com</a></p>
+        <p style="margin-top:0.75rem"><a href="mailto:contact@leadspitch.com" style="color:var(--faint);font-size:var(--text-sm);text-decoration:none;transition:color 150ms ease;">contact@leadspitch.com</a><br><a href="mailto:mail.leadspitch@gmail.com" style="color:var(--faint);font-size:var(--text-sm);text-decoration:none;transition:color 150ms ease;">mail.leadspitch@gmail.com</a></p>
       </div>
       <div class="footer-grid">
         <div class="footer-col">
           <h4>Product</h4>
           <a href="index.html#how-it-works">How it works</a>
-          <a href="industries">Niches</a>
-          <a href="bundles">B2B datasets</a>
+          <a href="industries.html">Niches</a>
+          <a href="bundles.html">B2B datasets</a>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
-          <a href="about">About</a>
-          <a href="contact">Contact</a>
-          <a href="faq">FAQ</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="faq.html">FAQ</a>
         </div>
         <div class="footer-col">
           <h4>Legal</h4>
-          <a href="privacy">Privacy Policy</a>
-          <a href="terms">Terms of Service</a>
-          <a href="refund">Refund Policy</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="refund.html">Refund Policy</a>
         </div>
         <div class="footer-col">
           <h4>Popular</h4>
-          <a href="industries/real-estate">Real Estate leads</a>
-          <a href="industries/clinics">Clinics leads</a>
-          <a href="industries/dentists">Dentists leads</a>
-          <a href="industries/legal">Lawyers leads</a>
+          <a href="industries/real-estate.html">Real Estate leads</a>
+          <a href="industries/clinics.html">Clinics leads</a>
+          <a href="industries/dentists.html">Dentists leads</a>
+          <a href="industries/legal.html">Lawyers leads</a>
         </div>
       </div>
     </div>
     <div class="wrap footer-bottom">
       <span>&copy; <span id="y"></span> LeadsPitch</span>
-      <span>Verified B2B data, ready to use.</span>
+      <span>Verified B2B data, one flat price.</span>
     </div>
     <div class="footer-giant" id="footer-giant">
       <span class="footer-giant__text" id="giant-text">LEADSPITCH</span>
     </div>
   </footer>
 
+  <script src="/assets/js/packs.js"></script>
   <script>
     (function () {
-      var header = document.querySelector(".site-header");
-      var toggle = document.querySelector(".nav-toggle");
-      var panel = document.getElementById("mobile-nav");
-
-      function onScroll() {
-        if (!header) return;
-        header.classList.toggle("is-scrolled", window.scrollY > 8);
-      }
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-
-      if (toggle && panel) {
-        var closeBtn = panel.querySelector(".mobile-close");
-        function openNav() {
-          toggle.setAttribute("aria-expanded", "true");
-          toggle.setAttribute("aria-label", "Close menu");
-          panel.classList.add("open");
-          document.body.style.overflow = "hidden";
-        }
-        function closeNav() {
-          toggle.setAttribute("aria-expanded", "false");
-          toggle.setAttribute("aria-label", "Open menu");
-          panel.classList.remove("open");
-          document.body.style.overflow = "";
-        }
-        toggle.addEventListener("click", function () {
-          var open = toggle.getAttribute("aria-expanded") === "true";
-          if (open) closeNav(); else openNav();
-        });
-        if (closeBtn) closeBtn.addEventListener("click", closeNav);
-        panel.querySelectorAll("a").forEach(function (a) {
-          a.addEventListener("click", closeNav);
-        });
-      }
-
-      document.querySelectorAll(".nav-dropdown").forEach(function(dropdown) {
-        var toggle = dropdown.querySelector(".nav-dropdown-toggle");
-        if (!toggle) return;
-        toggle.addEventListener("click", function(e) {
-          e.stopPropagation();
-          var wasOpen = dropdown.classList.contains("open");
-          document.querySelectorAll(".nav-dropdown.open").forEach(function(d) { d.classList.remove("open"); d.querySelector(".nav-dropdown-toggle").setAttribute("aria-expanded", "false"); });
-          if (!wasOpen) { dropdown.classList.add("open"); toggle.setAttribute("aria-expanded", "true"); }
-        });
+      var box = document.getElementById('lp-selection');
+      if (!box) return;
+      var params = new URLSearchParams(location.search);
+      var slugs = (params.get('industries') || '').split(',').map(function (s) {
+        return s.trim();
+      }).filter(Boolean);
+      if (!slugs.length) return;
+      var size = (params.get('size') || '').trim();
+      var list = document.getElementById('lp-selection-list');
+      slugs.forEach(function (slug) {
+        var pack = window.PACKS && window.PACKS[slug];
+        var li = document.createElement('li');
+        li.textContent = pack && pack.name ? pack.name : slug;
+        list.appendChild(li);
       });
-      document.addEventListener("click", function() {
-        document.querySelectorAll(".nav-dropdown.open").forEach(function(d) { d.classList.remove("open"); d.querySelector(".nav-dropdown-toggle").setAttribute("aria-expanded", "false"); });
-      });
-
-      document.querySelectorAll(".mobile-dropdown-toggle").forEach(function(btn) {
-        btn.addEventListener("click", function() {
-          var panel = btn.nextElementSibling;
-          if (!panel) return;
-          var isOpen = btn.getAttribute("aria-expanded") === "true";
-          btn.setAttribute("aria-expanded", isOpen ? "false" : "true");
-          panel.classList.toggle("open");
-        });
-      });
-
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) entry.target.classList.add("is-in");
-        });
-      }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
-      document.querySelectorAll(".reveal").forEach(function (el) { observer.observe(el); });
-
-      /* Heading fall — standalone headings outside .reveal get their own observer */
-      (function () {
-        if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-        if (!("IntersectionObserver" in window)) return;
-        var hIo = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-in");
-              hIo.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
-        document.querySelectorAll("h1:not(.no-heading-fall), h2:not(.no-heading-fall), h3:not(.no-heading-fall)").forEach(function (h) {
-          if (!h.closest(".reveal") && !h.closest(".site-footer")) hIo.observe(h);
-        });
-      })();
-
-      (function () {
-        var container = document.getElementById("footer-giant");
-        var text = document.getElementById("giant-text");
-        if (!container || !text) return;
-        function fit() {
-          var avail = container.offsetWidth;
-          if (!avail) return;
-          text.style.fontSize = "100px";
-          var textW = text.offsetWidth;
-          if (!textW) return;
-          text.style.fontSize = Math.floor((avail / textW) * 100) + "px";
-        }
-        fit(); setTimeout(fit,100); setTimeout(fit,300); setTimeout(fit,600); setTimeout(fit,1000);
-        var rt; window.addEventListener("resize",function(){ if(rt) clearTimeout(rt); rt=setTimeout(fit,100); });
-      })();
-    })();
-        /* Theme Toggle */
-    (function () {
-      var root = document.documentElement;
-      var toggles = document.querySelectorAll(".theme-toggle, .mobile-theme-toggle");
-      var mql = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
-      var hasSaved = (function () { try { return localStorage.getItem("theme") !== null; } catch (e) { return false; } })();
-      function current() { return root.getAttribute("data-theme") === "light" ? "light" : "dark"; }
-      function updateToggleLabel() {
-        var isLight = current() === "light";
-        for (var i = 0; i < toggles.length; i++) {
-          var span = toggles[i].querySelector("span");
-          if (span) span.textContent = isLight ? "Light mode" : "Dark mode";
-          toggles[i].setAttribute("aria-label", isLight ? "Switch to dark mode" : "Switch to light mode");
-        }
+      if (size) {
+        var sizeNode = document.getElementById('lp-selection-size');
+        sizeNode.textContent = 'Records per industry: ' + size;
+        sizeNode.hidden = false;
       }
-      function setTheme(theme) {
-        root.setAttribute("data-theme", theme);
-        try { localStorage.setItem("theme", theme); } catch (e) {}
-        hasSaved = true;
-        updateToggleLabel();
-      }
-      function toggleTheme() { setTheme(current() === "light" ? "dark" : "light"); }
-      function onSystemChange() {
-        if (hasSaved) return;
-        root.setAttribute("data-theme", mql.matches ? "light" : "dark");
-        updateToggleLabel();
-      }
-      updateToggleLabel();
-      for (var i = 0; i < toggles.length; i++) {
-        toggles[i].addEventListener("click", toggleTheme);
-      }
-      if (mql) {
-        if (mql.addEventListener) mql.addEventListener("change", onSystemChange);
-        else if (mql.addListener) mql.addListener(onSystemChange);
-      }
+      box.hidden = false;
     })();
   </script>
-  <script src="/assets/js/search-data.js"></script>
-  <script src="/assets/js/search.js"></script>
+  <script src="assets/js/pages/bundles.js"></script>
+  <script src="assets/js/search-data.js"></script>
+  <script src="assets/js/search.js"></script>
 
   <!-- Checkout Modal -->
   <div class="checkout-modal-overlay" id="checkout-modal-overlay">
@@ -1515,7 +707,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     })();
   </script>
 
-  <script src="/assets/js/footer-reveal.js" defer></script>
-  <script src="/assets/js/construction.js" defer></script>
+  <script src="assets/js/footer-reveal.js" defer></script>
+  <script src="assets/js/construction.js" defer></script>
 </body>
 </html>
