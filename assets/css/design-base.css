@@ -1,0 +1,169 @@
+/* design-base.css — Tokens, reset, shared primitives, buttons, reveal animations.
+   Source: reference-data/DESIGN.md (Raycast-style, dark-only).
+   Extracted from about.html by tools/apply-design.js — edit here, not in pages. */
+
+/* Design tokens — Raycast-style reference (reference-data/DESIGN.md), dark-only */
+    :root {
+      /* Surfaces */
+      --bg: #040506;              /* void black — page canvas */
+      --bg-elevated: #07080a;     /* ink — card surfaces */
+      --surface: #07080a;
+      --surface-2: #111214;       /* obsidian — recessed wells, pressed states */
+      /* Text */
+      --fg: #ffffff;              /* pure white — headings, high-emphasis */
+      --ink: #ffffff;             /* legacy var — header logo, high-emphasis text */
+      --muted: #9c9c9d;           /* ash — secondary text */
+      --faint: #6a6b6c;           /* smoke — muted labels */
+      /* Lines */
+      --border: #363739;          /* hairline borders */
+      --border-soft: #1b1c1e;     /* graphite — quiet dividers */
+      /* Neutral action system (no chromatic CTAs) */
+      --accent: #e6e6e6;          /* mist — filled action fill */
+      --accent-soft: rgba(230, 230, 230, 0.08);
+      --accent-text: #ffffff;
+      --accent-green: #e6e6e6;    /* legacy var name — now neutral mist */
+      --iron: #454647;            /* text on mist fills */
+      --slate: #2f3031;           /* ghost button borders */
+      --coral: #ff6363;           /* brand mark — hero artwork only */
+      --ember: #452324;           /* warm-tinted brand surface */
+      --success: #10b981;
+      --warning: #f59e0b;
+      --error: #ef4444;
+      --font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace;
+      --radius: 8px;              /* buttons, inputs */
+      --radius-card: 16px;
+      --max: 1120px;
+      --gutter: clamp(1.25rem, 4vw, 2.5rem);
+      --nav-h: 72px;
+      --section-gap: clamp(4rem, 8vw, 6rem);
+      /* Type scale */
+      --text-xs: 12px;
+      --text-sm: 14px;
+      --text-md: 16px;
+      /* Signature 'keyboard key' elevation — no outer drop shadows */
+      --shadow-key: rgba(255, 255, 255, 0.05) 0 1px 0 0 inset,
+                    rgba(255, 255, 255, 0.25) 0 0 0 1px,
+                    rgba(0, 0, 0, 0.2) 0 -1px 0 0 inset;
+      /* Legacy token names index.html still uses — aliased so its light
+         :root defaults can't leak onto the dark canvas. */
+      --bg-soft: var(--bg-elevated);
+      --line: var(--border);
+      --line-strong: var(--iron);
+      --shadow-card: var(--shadow-key);
+      --shadow-menu: var(--shadow-key);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--fg);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+    ul { list-style: none; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    
+/* --- Layout --- */
+    .wrap { width: min(100% - var(--gutter) * 2, var(--max)); margin-inline: auto; }
+    .wrap--narrow { max-width: var(--max); }
+    
+/* --- Shared --- */
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--faint);
+      margin-bottom: 1.25rem;
+    }
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border-soft);
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    .divider--wide { max-width: var(--max-wide); }
+
+    /* --- Buttons --- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      border-radius: var(--radius);
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--iron);
+      border: 1px solid var(--accent);
+      font-weight: 500;
+    }
+    .btn-primary:hover { background: #ffffff; border-color: #ffffff; }
+    .btn-outline {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--slate);
+    }
+    .btn-outline:hover { background: var(--surface-2); color: var(--fg); border-color: var(--iron); }
+    .link-inline {
+      color: var(--fg);
+      text-decoration: underline;
+      text-decoration-color: var(--faint);
+      text-underline-offset: 0.18em;
+      transition: text-decoration-color 160ms ease;
+    }
+    .link-inline:hover { text-decoration-color: var(--fg); }
+
+    /* --- Breadcrumbs --- */
+    .breadcrumbs {
+      padding: 1.5rem 0 0;
+      font-size: 0.8125rem;
+      color: var(--faint);
+    }
+    .breadcrumbs a { color: var(--muted); transition: color 150ms ease; }
+    .breadcrumbs a:hover { color: var(--fg); }
+    .breadcrumbs .sep { margin: 0 0.4rem; }
+
+    
+/* --- Reveal --- */
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal {
+        opacity: 0;
+        transform: translateY(8px);
+        transition: opacity 400ms ease, transform 400ms ease;
+      }
+      .reveal.is-in { opacity: 1; transform: none; }
+    }
+    /* Heading fall from above — hidden by default via CSS (no JS flash) */
+    h1:not(.no-heading-fall), h2:not(.no-heading-fall), h3:not(.no-heading-fall) {
+      opacity: 0; transform: translateY(-8px);
+      transition: opacity 400ms ease, transform 400ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal h1:not(.no-heading-fall), .reveal h2:not(.no-heading-fall), .reveal h3:not(.no-heading-fall) {
+      transition: opacity 400ms ease 120ms, transform 400ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
+    }
+    .reveal.is-in h1:not(.no-heading-fall), .reveal.is-in h2:not(.no-heading-fall), .reveal.is-in h3:not(.no-heading-fall),
+    h1.is-in:not(.no-heading-fall), h2.is-in:not(.no-heading-fall), h3.is-in:not(.no-heading-fall) {
+      opacity: 1; transform: none;
+    }
+
+    
+@media (prefers-reduced-motion: reduce) {
+      .hero-marquee__track { animation: none !important; }
+      .reveal h1, .reveal h2, .reveal h3, h1, h2, h3 { opacity: 1; transform: none; }
+    }

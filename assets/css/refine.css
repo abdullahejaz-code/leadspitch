@@ -1,0 +1,527 @@
+/* ==========================================================================
+   LeadsPitch — targeted UI refinements.
+   Load AFTER each page's inline <style>, large-screens.css and
+   footer-reveal.css so it can override without touching page copy,
+   routes or section order. Nothing here changes content or IA.
+
+   Colour strategy: reuse each page's own tokens (--border, --surface,
+   --fg, --muted, --bg-elevated) so one file stays correct on both the
+   light pages (bundles/index) and the dark-by-default industry pages.
+   Brand lime only ever appears through --lp-brand, which is light-safe.
+   ========================================================================== */
+
+:root {
+  /* Dark-only design system: neutral mist accents (DESIGN.md — no chromatic CTAs). */
+  --lp-brand: #e6e6e6;
+  --lp-brand-ink: #e6e6e6;
+  --lp-brand-tint: rgba(230, 230, 230, 0.06);
+  --lp-brand-line: rgba(230, 230, 230, 0.3);
+  --lp-radius: 10px;
+}
+
+/* ==========================================================================
+   1. FOOTER — one crisp rule, one properly sized watermark
+   Root cause of the duplication: .footer-top carried a border-bottom AND
+   .footer-bottom a border-top (plus a third on .site-footer), so two
+   hairlines sat 32px apart. The watermark was sized to full viewport
+   width with line-height:0.85, so its glyphs overflowed the footer box
+   and were clipped by max-height:100vh.
+   ========================================================================== */
+.site-footer {
+  border-top: 0;
+}
+.footer-top {
+  border-bottom: 1px solid var(--border);
+}
+.footer-bottom {
+  border-top: 0;
+  margin-top: 1.75rem;
+}
+
+.footer-giant {
+  /* Align the wordmark to the same column as the links above it. */
+  width: min(100% - var(--gutter) * 2, var(--max));
+  margin-inline: auto;
+  overflow: hidden;               /* nothing may spill past the footer box */
+  padding-top: clamp(1rem, 2vw, 2rem);
+  container-type: inline-size;    /* enables the accurate cqw sizing below */
+  text-align: center;
+}
+.footer-giant__text {
+  display: block;
+  line-height: 1;                 /* box now contains the glyphs: no clipping */
+  /* Fallback chain: vw if cqw/dvh unsupported, then the accurate fit.
+     The height term keeps the fixed, curtain-reveal footer inside the
+     viewport so the watermark is never cut off. */
+  font-size: max(48px, min(14vw, calc(100vh - 480px))) !important;
+  font-size: max(48px, min(18cqw, calc(100dvh - 480px))) !important;
+}
+
+/* ==========================================================================
+   2. HERO — architectural grid, hairline frame, live CSV sample
+   ========================================================================== */
+.hero {
+  position: relative;
+  isolation: isolate;
+  border-bottom: 1px solid var(--border-soft);
+}
+/* Drafting-grid pattern removed per client request. content: none also keeps
+   the shared blue-wash ::before in design-components.css off these pages. */
+.hero::before { content: none; }
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* --- CSV / dataset sample preview -------------------------------------- */
+.lp-sample {
+  width: min(100%, 60rem);
+  margin: clamp(2rem, 4vw, 3rem) auto;
+  border: 1px solid var(--border);
+  border-radius: var(--lp-radius);
+  background: var(--surface);
+  box-shadow: 0 24px 60px -40px rgba(0, 0, 0, 0.7);
+  overflow: hidden;
+  text-align: left;
+}
+.lp-sample__bar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.85rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-elevated);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+}
+.lp-sample__dots {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+.lp-sample__dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--border);
+}
+.lp-sample__file {
+  color: var(--fg);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.lp-sample__meta {
+  margin-left: auto;
+  color: var(--faint);
+  font-variant-numeric: tabular-nums;
+}
+.lp-sample__scroll {
+  overflow-x: auto;
+}
+.lp-sample__table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+}
+.lp-sample__table th,
+.lp-sample__table td {
+  padding: 0.6rem 0.85rem;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border-soft);
+}
+.lp-sample__table thead th {
+  background: var(--bg-elevated);
+  color: var(--faint);
+  font-weight: 600;
+  font-size: 0.64rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.lp-sample__table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.lp-sample__table tbody tr:hover td {
+  background: var(--bg-elevated);
+}
+.lp-sample__table td:first-child {
+  color: var(--fg);
+  font-weight: 600;
+}
+.lp-sample__table td {
+  color: var(--muted);
+}
+.lp-sample__ok {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--lp-brand-ink);
+}
+.lp-sample__ok::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.lp-sample__foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  justify-content: space-between;
+  padding: 0.55rem 0.85rem;
+  border-top: 1px solid var(--border);
+  background: var(--bg-elevated);
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--faint);
+  letter-spacing: 0.02em;
+}
+@media (max-width: 640px) {
+  .lp-sample__meta { display: none; }
+}
+
+/* ==========================================================================
+   3. BUNDLE CARDS — tier selector replaces the 3 cramped nested columns
+   ========================================================================== */
+.bundle-tabs {
+  display: grid;
+  gap: 0.85rem;
+}
+.bundle-tabs__list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-elevated);
+}
+.bundle-tab {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  display: grid;
+  gap: 0.15rem;
+  place-items: center;
+  padding: 0.5rem 0.35rem;
+  border-radius: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+  color: var(--muted);
+  transition: background 160ms ease, color 160ms ease, box-shadow 160ms ease;
+}
+.bundle-tab span {
+  font-family: var(--font-body);
+  font-size: 0.5625rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--faint);
+}
+.bundle-tab:hover {
+  color: var(--fg);
+}
+.bundle-tab:focus-visible {
+  outline: 2px solid var(--lp-brand);
+  outline-offset: -2px;
+}
+.bundle-tab.is-active {
+  background: var(--surface);
+  color: var(--fg);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+.bundle-tab.is-active[data-featured="true"] {
+  color: var(--lp-brand-ink);
+  box-shadow: inset 0 0 0 1px var(--lp-brand-line);
+}
+.bundle-panel {
+  display: none;
+}
+.bundle-panel.is-active {
+  display: grid;
+  gap: 0.3rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-elevated);
+  text-align: center;
+}
+.bundle-panel.is-active[data-featured="true"] {
+  border-color: var(--lp-brand-line);
+  background: var(--surface);
+}
+.bundle-panel .bundle-tier-label { font-size: 0.72rem; }
+.bundle-panel .bundle-tier-price { display: flex; align-items: baseline; justify-content: center; gap: 0.3rem; }
+.bundle-panel .bundle-tier-note { font-size: 0.7rem; color: var(--faint); }
+.bundle-panel .bundle-tier-total {
+  font-size: 0.68rem;
+  color: var(--muted);
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+.bundle-panel .bundle-tier-cta { width: 100%; margin-top: 0.4rem; }
+
+/* Industry pages reuse the same tab shell with their own tier classes. */
+.bundle-panel .industry-bundle-tier-label {
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-weight: 500;
+  line-height: 1.3;
+}
+.bundle-panel .industry-bundle-tier-price {
+  display: block;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--fg);
+}
+.bundle-panel .industry-bundle-tier-note { font-size: 0.68rem; color: var(--faint); }
+.bundle-panel .industry-bundle-cta { width: 100%; margin-top: 0.4rem; }
+
+/* Most Popular label: uniform type + AA-safe colour on every page. */
+.bundle-tier-badge {
+  font-size: 0.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--lp-brand-ink);
+}
+
+/* Single-tier packs keep their existing block, just align it. */
+.bundle-tiers--1 .bundle-tier { text-align: center; }
+
+/* ==========================================================================
+   4. PRICING / TIER NUMBERS — tabular monospace throughout
+   ========================================================================== */
+.bundle-new-price,
+.bundle-tier-price .bundle-new-price,
+.product-price,
+.industry-bundle-tier-price,
+.pricing-card__price {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+/* ==========================================================================
+   5. THREE STEPS — horizontal process strip with 01 / 02 / 03 badges
+   ========================================================================== */
+.how-it-works .wrap {
+  max-width: 68rem;
+}
+.how-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--lp-radius);
+  background: var(--border);      /* the 1px gaps read as dividers */
+  overflow: hidden;
+  text-align: left;
+}
+.how-step {
+  display: grid;
+  gap: 0.5rem;
+  align-content: start;
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  background: var(--bg-elevated);
+}
+.how-step-num {
+  display: block;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  color: var(--lp-brand-ink);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  font-variant-numeric: tabular-nums;
+}
+.how-step strong {
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+}
+.how-step p {
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+@media (max-width: 760px) {
+  .how-steps { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   6. INDUSTRY PRICING CARDS — drop the off-brand blue, sharpen the craft
+   ========================================================================== */
+.product-card {
+  border-radius: var(--lp-radius);
+  border-color: var(--border);
+  background: var(--surface);
+}
+.product-card:hover {
+  background: var(--bg-elevated);
+  border-color: var(--border);
+}
+.product-card--featured,
+.product-card--featured:hover {
+  border-color: var(--lp-brand-line);
+  box-shadow: inset 0 0 0 1px var(--lp-brand-tint);
+}
+[data-theme="light"] .product-card--featured,
+[data-theme="light"] .product-card--featured:hover {
+  border-color: var(--lp-brand-line);
+}
+/* Badge: outlined mono label instead of a solid lime slab. */
+.product-badge,
+[data-theme="light"] .product-badge {
+  background: transparent;
+  color: var(--lp-brand-ink);
+  border: 1px solid var(--lp-brand-line);
+  font-size: 0.5938rem;
+  letter-spacing: 0.1em;
+  padding: 0.1875rem 0.4375rem;
+}
+/* CTA: keep the high-contrast fill, lose the generic pill. */
+.product-cta {
+  border-radius: 8px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.product-subtitle-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+/* ==========================================================================
+   7. COMPARISON TABLE — make the LeadsPitch column scan first
+   ========================================================================== */
+.compare-table thead th:nth-of-type(2),
+.compare-table tbody td:nth-of-type(1) {
+  background: var(--lp-brand-tint);
+  border-left: 1px solid var(--lp-brand-line);
+  border-right: 1px solid var(--lp-brand-line);
+}
+.compare-table thead th:nth-of-type(2) {
+  border-top: 1px solid var(--lp-brand-line);
+  color: var(--fg);
+}
+.compare-table tbody tr:last-child td:nth-of-type(1) {
+  border-bottom: 1px solid var(--lp-brand-line);
+}
+.compare-table tbody tr:hover td:nth-of-type(1) {
+  background: var(--lp-brand-tint);
+}
+
+/* index.html uses an inline-styled table with a different column order. */
+#comparison table th:nth-of-type(2),
+#comparison table td:nth-of-type(2) {
+  background: var(--lp-brand-tint);
+  border-left: 1px solid var(--lp-brand-line);
+  border-right: 1px solid var(--lp-brand-line);
+}
+#comparison table thead th:nth-of-type(2) {
+  border-top: 1px solid var(--lp-brand-line);
+}
+#comparison table tbody tr:last-child td:nth-of-type(2) {
+  border-bottom: 1px solid var(--lp-brand-line);
+}
+
+/* ==========================================================================
+   8. RELATED DATASET PILLS — sharper hover, balanced spacing
+   ========================================================================== */
+.hero-marquee__track { gap: 0.5rem; }
+.explore-marquee__track { gap: 0.5rem; }
+.hero-marquee__pill,
+.explore-pill {
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--muted);
+  transition: border-color 160ms ease, color 160ms ease, background 160ms ease, transform 160ms ease;
+}
+.hero-marquee__pill:hover,
+.explore-pill:hover {
+  border-color: var(--lp-brand-line);
+  background: var(--surface);
+  color: var(--fg);
+  transform: translateY(-1px);
+}
+.hero-marquee__pill:focus-visible,
+.explore-pill:focus-visible {
+  outline: 2px solid var(--lp-brand);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   9. SURFACE ELEVATION — one radius, one hairline, one shadow
+   ========================================================================== */
+.bundle-card,
+.industry-bundle-card,
+.related-card,
+.pricing-card {
+  border-radius: var(--lp-radius);
+  border-color: var(--border);
+}
+.bundle-card {
+  /* Pin the rows: without this, a short card stretches its tag row to fill the
+     tallest sibling's height, turning pills into tall blocks. */
+  grid-template-rows: auto auto 1fr;
+  align-content: start;
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+.bundle-tags {
+  align-items: center;
+}
+
+/* Card meta wraps to two lines in the narrow columns; pretty avoids a lone
+   orphan word ("record") on the last line without rebalancing the break. */
+.bundle-meta,
+.bundle-industries,
+.industry-bundle-niches {
+  text-wrap: pretty;
+}
+.bundle-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border);
+  box-shadow: 0 18px 40px -30px rgba(0, 0, 0, 0.8);
+}
+.industry-bundle-card {
+  background: var(--surface);
+}
+.section-divider {
+  border-top-color: var(--border);
+}
+
+/* ==========================================================================
+   10. MOTION — respect the user's preference everywhere
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .hero-marquee__track,
+  .explore-marquee__track {
+    animation: none !important;
+  }
+  .bundle-card:hover,
+  .hero-marquee__pill:hover,
+  .explore-pill:hover {
+    transform: none;
+  }
+}
