@@ -62,6 +62,7 @@
   var modal = null;
   var stepLabel = null;
   var title = null;
+  var sub = null;
   var options = null;
   var bundleRow = null;
   var bundleInput = null;
@@ -117,7 +118,10 @@
 
   function render(moveFocus) {
     stepLabel.textContent = 'Step ' + step + ' of ' + 3;
-    title.textContent = step === 1 ? 'Who are you?' : step === 2 ? 'Which industries?' : 'How many records do you need?';
+    title.textContent = step === 1 ? 'Tell us who you are' : step === 2 ? 'Which industries do you need?' : 'How many records do you need?';
+    sub.textContent = step === 2 ? 'Select one or more industries, then continue.' : '';
+    sub.hidden = step !== 2;
+    options.className = 'lp-options' + (step === 2 ? ' lp-options--grid' : '');
     options.innerHTML = '';
 
     if (step === 1) {
@@ -173,7 +177,8 @@
       target = '/industries/' + industries[0] + '.html';
     }
     if (size && size !== 'Not sure') params.push('size=' + size);
-    window.location.href = target + (params.length ? '?' + params.join('&') : '');
+    var hash = target === '/bundles.html' ? '#products' : '#pricing';
+    window.location.href = target + (params.length ? '?' + params.join('&') : '') + hash;
   }
 
   function onNext() {
@@ -218,8 +223,11 @@
     stepLabel.className = 'lp-step';
 
     title = document.createElement('h2');
-    title.className = 'lp-title';
+    title.className = 'lp-title no-heading-fall';
     title.id = uid + '-title';
+
+    sub = document.createElement('p');
+    sub.className = 'lp-sub';
 
     options = document.createElement('div');
     options.className = 'lp-options';
@@ -241,6 +249,11 @@
         other.setAttribute('aria-pressed', other === btn ? 'true' : 'false');
       });
       nextBtn.disabled = false;
+      if (step === 1) {
+        window.setTimeout(function () {
+          if (step === 1 && who) onNext();
+        }, 220);
+      }
     });
 
     bundleRow = document.createElement('label');
@@ -290,6 +303,7 @@
     modal.appendChild(closeBtn);
     modal.appendChild(stepLabel);
     modal.appendChild(title);
+    modal.appendChild(sub);
     modal.appendChild(options);
     modal.appendChild(bundleRow);
     modal.appendChild(actions);
