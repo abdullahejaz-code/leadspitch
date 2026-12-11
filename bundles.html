@@ -303,7 +303,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <div class="bundle-panel is-active" role="tabpanel" data-tier="1" data-featured="true">
                   <span class="bundle-tier-label">Growth · 25K per industry</span>
-                  <span class="bundle-tier-badge">Most Popular</span>
+                  <span class="bundle-tier-badge">Recommended</span>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$99.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">50,000 business records total</span>
@@ -401,7 +401,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <div class="bundle-panel is-active" role="tabpanel" data-tier="1" data-featured="true">
                   <span class="bundle-tier-label">Growth · 25K per industry</span>
-                  <span class="bundle-tier-badge">Most Popular</span>
+                  <span class="bundle-tier-badge">Recommended</span>
                   <div class="bundle-tier-price"><span class="bundle-new-price">$99.99</span></div>
                   <span class="bundle-tier-note">one-time</span>
                   <span class="bundle-tier-total">50,000 business records total</span>
@@ -575,6 +575,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </footer>
 
   <script src="assets/js/pages/bundles.js"></script>
+  <script>
+    /* Open the tier matching the visitor's popup answer (5K reads as the 10K tier). */
+    (function () {
+      var size = '';
+      try {
+        size = window.localStorage.getItem('lp_size') || '';
+      } catch (e) {}
+      if (!size) return;
+      var idx = size === '5K' ? 0 : size === '25K' ? 1 : 2;
+      document.querySelectorAll('.bundle-tabs').forEach(function (root) {
+        var tabs = root.querySelectorAll('.bundle-tab');
+        var tab = tabs[Math.min(idx, tabs.length - 1)];
+        if (tab && !tab.classList.contains('is-active')) tab.click();
+      });
+    })();
+  </script>
   <script src="assets/js/search-data.js"></script>
   <script src="assets/js/search.js"></script>
 

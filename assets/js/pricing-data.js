@@ -24,7 +24,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_wJ4JQ9Sjm8afO"
@@ -72,7 +72,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_DUc5gDvyexo1x"
@@ -120,7 +120,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_Rey8Fc0HBY13T"
@@ -168,7 +168,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_se4RZZzN1UXj4"
@@ -216,7 +216,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_TgPzrmf6C4bNH"
@@ -264,7 +264,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_xhxE20lLv4xf3"
@@ -301,7 +301,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_w6nDJkPXPaaYe"
@@ -338,7 +338,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_F1fHIKyXDfP4Q"
@@ -375,7 +375,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_ls2uFYhvAQP5k"
@@ -423,7 +423,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_eBLPwJFcg9PLi"
@@ -471,7 +471,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_ZoET90ujRv9w3"
@@ -508,7 +508,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_umOzOLdLFhyvC"
@@ -545,7 +545,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_lCNBBo1GEI8QD"
@@ -593,7 +593,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_DoeTrUa3Qiuy2"
@@ -630,7 +630,7 @@ window.LP_PRICING = {
           "price": "$99.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_rKVd9wDYDD20q"
@@ -667,7 +667,7 @@ window.LP_PRICING = {
           "price": "$89.99",
           "wasPrice": "",
           "badgeOn": true,
-          "badge": "Most Popular",
+          "badge": "Recommended",
           "badgeTip": "The tier most buyers choose — the best balance of price and volume.",
           "featured": true,
           "planId": "plan_EqX4REbzYQ1Ry"

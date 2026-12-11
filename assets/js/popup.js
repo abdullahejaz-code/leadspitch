@@ -2,6 +2,7 @@
   'use strict';
 
   var DONE_KEY = 'lp_popup_done';
+  var SIZE_KEY = 'lp_size';
   var SOURCE_KEY = 'lp_source';
   var WHO = ['Agency owner', 'Freelancer', 'Business owner', 'Other'];
   var SIZES = ['5K', '25K', '50K', '50K+'];
@@ -166,6 +167,7 @@
 
   function finish() {
     writeStorage(DONE_KEY, '1');
+    if (size) writeStorage(SIZE_KEY, size);
     if (overlay) overlay.hidden = true;
     document.removeEventListener('keydown', onKeydown);
 

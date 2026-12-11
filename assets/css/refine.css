@@ -289,7 +289,7 @@
 .bundle-panel .industry-bundle-tier-note { font-size: 0.68rem; color: var(--faint); }
 .bundle-panel .industry-bundle-cta { width: 100%; margin-top: 0.4rem; }
 
-/* Most Popular label: uniform type + AA-safe colour on every page. */
+/* Recommended label: uniform type + AA-safe colour on every page. */
 .bundle-tier-badge {
   font-size: 0.6rem;
   font-weight: 700;

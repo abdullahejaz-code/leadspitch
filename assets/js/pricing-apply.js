@@ -17,7 +17,11 @@
     '.product-price-row .lp-was{font-family:var(--font-display,inherit);font-size:1.05rem;letter-spacing:-0.02em;}',
     '.industry-bundle-tier .lp-was{font-size:.8rem;}',
     '.bundle-tier .lp-was{font-size:.78rem;}',
-    '.pricing-card__price .lp-was{font-size:.95rem;margin-right:.35rem;}'
+    '.pricing-card__price .lp-was{font-size:.95rem;margin-right:.35rem;}',
+    /* Red hero light: marks the tier that matches the visitor's answer. */
+    '.product-card.is-match{border-color:rgba(198,60,60,.85);box-shadow:0 0 0 1px rgba(198,60,60,.45),0 0 42px rgba(158,38,38,.55),0 0 90px rgba(130,28,28,.22);}',
+    '@media (prefers-reduced-motion:no-preference){.product-card.is-match{animation:lp-match 4.5s ease-in-out infinite;}}',
+    '@keyframes lp-match{0%,100%{box-shadow:0 0 0 1px rgba(198,60,60,.4),0 0 34px rgba(158,38,38,.4),0 0 70px rgba(130,28,28,.16);}50%{box-shadow:0 0 0 1px rgba(198,60,60,.55),0 0 52px rgba(158,38,38,.6),0 0 110px rgba(130,28,28,.28);}}'
   ].join('');
 
   function qsa(sel, root) {
@@ -233,6 +237,35 @@
     });
   }
 
+  /* Highlight the tier matching the visitor's popup answer, defaulting to growth. */
+  function matchPlanKey() {
+    var size = '';
+    try {
+      size = window.localStorage.getItem('lp_size') || '';
+    } catch (e) {}
+    if (size === '5K') return 'starter';
+    if (size === '50K') return 'professional';
+    if (size === '50K+') return 'business';
+    return 'growth';
+  }
+
+  function applySizeMatch() {
+    var cards = qsa('.product-card');
+    if (!cards.length) return;
+    var want = matchPlanKey();
+    var picked = null;
+    var fallback = null;
+    cards.forEach(function (card) {
+      var btn = card.querySelector('[data-plan]');
+      var key = btn && btn.getAttribute('data-plan');
+      card.classList.remove('is-match');
+      if (key === want) picked = card;
+      if (key === 'professional') fallback = card;
+    });
+    /* Industries without a business tier top out at professional. */
+    (picked || fallback || cards[cards.length - 1]).classList.add('is-match');
+  }
+
   function run() {
     injectStyle();
     var slug = currentSlug();
@@ -242,6 +275,7 @@
     applyBundlePrices();
     applyHome();
     applyJsonLd();
+    applySizeMatch();
   }
 
   window.LP_Pricing = { planId: planId, planName: planName, checkout: checkout, config: CFG, refresh: run };

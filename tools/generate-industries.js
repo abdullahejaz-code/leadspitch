@@ -26,7 +26,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_wJ4JQ9Sjm8afO",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -95,7 +95,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_DUc5gDvyexo1x",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -171,7 +171,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_Rey8Fc0HBY13T",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -248,7 +248,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_se4RZZzN1UXj4",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -326,7 +326,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_TgPzrmf6C4bNH",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -402,7 +402,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_xhxE20lLv4xf3",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -479,7 +479,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_w6nDJkPXPaaYe",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -548,7 +548,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_F1fHIKyXDfP4Q",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -616,7 +616,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_ls2uFYhvAQP5k",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -686,7 +686,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_eBLPwJFcg9PLi",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -763,7 +763,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_ZoET90ujRv9w3",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -842,7 +842,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_umOzOLdLFhyvC",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -911,7 +911,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_lCNBBo1GEI8QD",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -980,7 +980,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_DoeTrUa3Qiuy2",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -1056,7 +1056,7 @@ const industries = [
         "vol": "25K",
         "price": "$99.99",
         "planId": "plan_rKVd9wDYDD20q",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -1125,7 +1125,7 @@ const industries = [
         "vol": "25K",
         "price": "$89.99",
         "planId": "plan_EqX4REbzYQ1Ry",
-        "badge": "Most Popular"
+        "badge": "Recommended"
       },
       {
         "plan": "Professional",
@@ -1637,7 +1637,7 @@ function generatePage(data) {
   const badgeTips = {
     "Entry Plan": "A small, affordable sample to test the quality of the dataset.",
     "Great Value": "Low cost per record for entry-level outreach.",
-    "Most Popular": "The tier most buyers choose — the best balance of price and volume.",
+    "Recommended": "The tier most buyers choose — the best balance of price and volume.",
     "Best Value": "The best per-record price for most dataset sizes.",
     "High Volume": "Built for larger datasets and sustained data volume.",
     "Massive Volume": "For high-volume data across a wide audience.",
@@ -1649,7 +1649,7 @@ function generatePage(data) {
   };
   const infoIcon = '<svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor"/><path d="M8 7v4M8 5.5v0" stroke="currentColor" stroke-linecap="round"/></svg>';
   const oneTimeCardsHtml = data.oneTime.map((p, i) => {
-    const isFeatured = p.badge === "Most Popular" || p.badge === "Best Value";
+    const isFeatured = p.badge === "Recommended" || p.badge === "Best Value";
     const isLarge = i < 2;
     const featuredClass = isFeatured ? ' product-card--featured' : '';
     const largeClass = isLarge ? ' product-card--large' : '';

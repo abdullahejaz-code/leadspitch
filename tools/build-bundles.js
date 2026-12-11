@@ -52,7 +52,7 @@ function bundleCard(b, ind) {
   tiers.forEach((t) => {
     out.push(`${p}      <div class="bundle-tier${t.featured ? " bundle-tier--featured" : ""}">`);
     out.push(`${p}        <span class="bundle-tier-label">${esc(t.name)} · ${t.perIndustry} per industry</span>`);
-    if (t.featured) out.push(`${p}        <span class="bundle-tier-badge">Most Popular</span>`);
+    if (t.featured) out.push(`${p}        <span class="bundle-tier-badge">Recommended</span>`);
     out.push(`${p}        <div class="bundle-tier-price"><span class="bundle-new-price">${t.price}</span></div>`);
     out.push(`${p}        <span class="bundle-tier-note">one-time</span>`);
     out.push(`${p}        <span class="bundle-tier-total">${num(t.totalCount)} business records total</span>`);
@@ -86,7 +86,7 @@ function industryBundleCard(b, ind) {
   tiers.forEach((t) => {
     out.push(`${p}    <div class="industry-bundle-tier">`);
     out.push(`${p}      <span class="industry-bundle-tier-label">${esc(t.name)} · ${t.perIndustry} per industry</span>`);
-    if (t.featured) out.push(`${p}      <span class="bundle-tier-badge">Most Popular</span>`);
+    if (t.featured) out.push(`${p}      <span class="bundle-tier-badge">Recommended</span>`);
     out.push(`${p}      <span class="industry-bundle-tier-price">${t.price}</span>`);
     out.push(`${p}      <span class="industry-bundle-tier-note">${num(t.totalCount)} total</span>`);
     out.push(`${p}      <button class="btn btn-outline industry-bundle-cta" data-plan="${b.id}-${t.key}" type="button">Get ${esc(t.name)}</button>`);
